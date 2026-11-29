@@ -716,5 +716,10 @@
     "name": "Identity Designed",
     "url": "https://identitydesigned.com/feed/",
     "category": "BRANDING"
+  },
+  {
+    "name": "Nielsen Norman Group",
+    "url": "https://www.nngroup.com/feed/rss/",
+    "category": "UIUX"
   }
 ]
