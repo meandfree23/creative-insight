@@ -1,0 +1,288 @@
+{
+  "date": "2026-11-29",
+  "focusQ": "알고리즘의 맹목적 추종과 진부한 서사에 지친 창작자들에게 필요한 것은 표면적 트렌드가 아닌 서브컬처의 철저한 재해석이다. 식상한 미학의 껍데기를 벗기고, 브랜드의 목적성과 시네마틱 연출의 집요함이 만나는 지점을 저격해야 한다. 진정성은 뻔한 호소가 아니라 치밀하게 설계된 구조적 전술에서 나온다.",
+  "creator_message": "또 유행하는 템플릿에 브랜드 이름을 얹고 만족하는 중인가? 이번 주 셀렉션은 어설픈 감성주의를 비웃는 냉혹한 전술들의 집합이다. 라인업 없이 지역 자체를 브랜드화한 페스티벌부터 캔햄의 서브컬처 재맥락화, 초자연적 서사를 밀도 있게 압축한 시네마까지. 흉내만 내는 창작은 버리고 진짜 뼈대를 구축하라.",
+  "session": {
+    "timestamp": "2026-11-29T01:17:27.377757",
+    "considered": 40,
+    "selected": 9
+  },
+  "topPicks": [
+    {
+      "title": "[도서 비평] 『진짜가 되는 법』: 감정적 방어기제를 해체하는 진정성의 조건",
+      "content": "상처와 상실을 피하기 위해 인간이 구축하는 심리적 방어기제를 분석하고, 불확실한 현실 속에서 타인과 관계 맺는 진짜 태도를 비평적 시각으로 다룬다.",
+      "url": "https://www.artinsight.co.kr/news/view.php?no=83504",
+      "source": "Art Insight",
+      "domain": "Korean Code",
+      "category": "리뷰",
+      "creator_name": "아트인사이트 편집부",
+      "creator_insight": "감정적 가식을 버리고 자기방어의 허구를 폭로하는 서사 구조를 통해 현대 한국 사회가 소비하는 진정성의 착시를 날카롭게 짚어낸다.",
+      "tags": [
+        "자학적 진정성 마케팅",
+        "한국문화비평",
+        "심리적방어기제"
+      ],
+      "execution_techniques": [
+        "Psychological Narrative",
+        "Deconstructive Essay"
+      ],
+      "why": "뻔한 자기계발식 위로를 거부하고 감정의 솔직한 궤적을 훠이 파헤치는 시각이 인상적이다. 브랜드가 '진정성'이라는 단어를 남발할 때 이 텍스트가 보여주는 냉정한 해체 작업을 귀감 삼아야 한다.",
+      "social_proof": "",
+      "depth": 0.95,
+      "image": "https://www.artinsight.co.kr/data/tmp/2611/20261128230245_rctfvdcf.jpg",
+      "pub_date": "2026-11-29T08:00:00.000000"
+    },
+    {
+      "title": "영화 <You Have Arrived>: 내비게이션이 안내한 유괴범의 정체",
+      "content": "실종된 아이의 엄마가 초자연적 GPS 안내를 따라 낯선 남자의 집에 도달하며 벌어지는 심리적 긴장감과 스릴러 연출을 담은 단편 영화.",
+      "url": "https://filmshortage.com/dailyshortpicks/you-have-arrived/",
+      "source": "Film Shortage",
+      "domain": "Cinema & Narrative",
+      "category": "리뷰",
+      "creator_name": "Film Shortage Curatorial Team",
+      "creator_insight": "제한된 공간과 내비게이션이라는 아날로그/디지털 결합 오브제를 매개로 불쾌한 골짜기와 서스펜스를 극대화하는 미장센을 구현했다.",
+      "tags": [
+        "스릴러미학",
+        "사운드디렉팅",
+        "단편영화"
+      ],
+      "execution_techniques": [
+        "Claustrophobic Framing",
+        "Auditory Suspense"
+      ],
+      "why": "짧은 러닝타임 동안 인물의 의구심과 광기를 시각적 앵글과 톤다운된 칼라레이딩으로 완벽히 통제한다. 상업 광고 연출자라면 미장센으로 분위기를 조율하는 이 둔탁한 칼날을 배워야 한다.",
+      "social_proof": "",
+      "depth": 0.92,
+      "image": "https://filmshortage.com/wp-content/uploads/2026/11/shortpicks-you-have-arrived.jpg",
+      "pub_date": "2026-11-29T08:00:00.000000"
+    },
+    {
+      "title": "넥타 우드 'Only Want You': 레아 오토비치가 연출한 필름 질감의 팝 미학",
+      "content": "싱어송라이터 Nectar Woode의 곡 'Only Want You'의 뮤직비디오로, 70년대 소울풀한 질감과 감성적 프레임 연출이 돋보이는 작품.",
+      "url": "https://www.promonews.tv/videos/2026/11/25/nectar-woode-only-want-you-lea-otovic/97102",
+      "source": "promonews.tv",
+      "domain": "Cinema & Narrative",
+      "category": "리뷰",
+      "creator_name": "Lea Otovic",
+      "creator_insight": "필름 텍스처와 감각적인 카메라 줌인 샷을 적극 활용해 노스탤지어의 색채를 팝 음악 비주얼로 세련되게 재정의했다.",
+      "tags": [
+        "노스탤지어 재맥락화",
+        "뮤직비디오 연출",
+        "아날로그 브랜딩"
+      ],
+      "execution_techniques": [
+        "Retro Grain Grading",
+        "Dynamic Zoom Framing"
+      ],
+      "why": "레트로 질감을 그저 복고풍 흉내에 그치지 않고, 인물의 감정선과 밀착시키는 비주얼 텔링의 교본. 연출 톤앤매너 구축의 정석이다.",
+      "social_proof": "",
+      "depth": 0.88,
+      "image": "https://admin.promonews.tv/sites/default/files/styles/bmvd_content_page/public/webform/Nectar%20Woode0.jpg?itok=ZXYKDosj",
+      "pub_date": "2026-11-29T08:00:00.000000"
+    },
+    {
+      "title": "영화 <Ningún Pájaro en el Cielo>: 남미 스펠바운드 연출의 단편 시네마",
+      "content": "하늘에 새가 존재하지 않는 가상의 시공간을 배경으로 정적이고 아름다운 미장센을 써내려간 몽환적 단편 작품.",
+      "url": "https://www.nowness.com/films/ningun-pajaro-en-el-cielo-cayetano-garcia-sahurie/",
+      "source": "NOWNESS",
+      "domain": "Cinema & Narrative",
+      "category": "리뷰",
+      "creator_name": "Cayetano García Sahurie",
+      "creator_insight": "라틴 아메리카 특유의 마술적 리얼리즘을 절제된 연출과 미니멀한 프레임 구도로 승화시켰다.",
+      "tags": [
+        "시네마틱미학",
+        "마술적리얼리즘",
+        "미니멀프레임"
+      ],
+      "execution_techniques": [
+        "Static Composition",
+        "Atmospheric Lighting"
+      ],
+      "why": "설명적인 대사를 극도로 줄이고 프레임 안의 여백과 빛의 대비만으로 독보적인 분위기를 압도한다. 서사를 시각적 조형으로 대체하는 감각이 탁월하다.",
+      "social_proof": "",
+      "depth": 0.9,
+      "image": "https://www.nowness.com/media/4nrlmgd3/npeelc_still-4.png",
+      "pub_date": "2026-11-29T08:00:00.000000"
+    },
+    {
+      "title": "스팸(SPAM)의 반란: 90년 된 캔햄이 영해지는 서브컬처 재맥락화 마케팅",
+      "content": "헬로키티, 닥터스파크, 닥터수스 등 서브컬처 아이콘과의 대담한 협업을 통해 올드한 캔햄 이미지를 힙한 컬트 브랜드로 변모시킨 브랜딩 전략.",
+      "url": "https://www.fastcompany.com/91633052/spam-brands-that-matter-2026-hormel-hello-kitty-green-egg-seuss-minnesota-vikings-dog-musubi-kroger-ralphs?partner=rss&utm_source=rss&utm_medium=feed&utm_campaign=rss+fastcompany&utm_content=rss",
+      "source": "Fast Company Co.Design",
+      "domain": "Marketing & Brand",
+      "category": "리뷰",
+      "creator_name": "Hormel / Spam Brand Marketing Team",
+      "creator_insight": "보수적인 식품 카테고리의 한계를 자학적 유머와 유기적인 서브컬처 콜라보레이션으로 정면 돌파하며 브랜드 생명력을 연장했다.",
+      "tags": [
+        "노스탤지어 재맥락화",
+        "서브컬처마케팅",
+        "자학적 진정성 마케팅"
+      ],
+      "execution_techniques": [
+        "Kitsch Collaboration",
+        "Cultural Hijacking"
+      ],
+      "why": "제품 본질을 바꾸지 않고 시각적 언어와 파트너십만으로 늙은 브랜드를 신선하게 만드는 방법. 클라이언트가 '트렌디하게 바꿔달라' 할 때 제시해야 할 모범 답안.",
+      "social_proof": "",
+      "depth": 0.94,
+      "image": "https://images.fastcompany.com/image/upload/w_1280,q_auto,f_auto,fl_lossy/f_webp,q_auto,c_fit/wp-cms-2/2026/11/p-1-91633052-spam-brands-that-matter-2026.jpg",
+      "pub_date": "2026-11-29T08:00:00.000000"
+    },
+    {
+      "title": "빅토리어스 페스티벌: 라인업 팔기를 포기하고 도시 전체를 브랜드화한 브랜딩 전략",
+      "content": "특정 헤드라이너에 의존하던 티켓 판매 구조를 탈피하고, 포츠머스 도시 자체의 정체성과 장소성을 전면에 내세워 브랜딩을 재구축한 사례 분석.",
+      "url": "https://www.creativeboom.com/news/why-victorious-festival-stopped-selling-its-headliners-and-started-selling-portsmouth/",
+      "source": "Creative Boom",
+      "domain": "Marketing & Brand",
+      "category": "리뷰",
+      "creator_name": "Wildish & Co.",
+      "creator_insight": "연예인 라인업이라는 일회성 휘발 요소를 제치고, 장소성(Place Branding)이라는 장기적 자산을 브랜드 아이덴티티의 핵심으로 치환했다.",
+      "tags": [
+        "플레이스브랜딩",
+        "브랜드아이덴티티",
+        "감성적 모듈화"
+      ],
+      "execution_techniques": [
+        "Place-Based Identity",
+        "Graphic System Redesign"
+      ],
+      "why": "리소스의 핵심을 유명인 마케팅에서 공간과 도시의 경험 브랜딩으로 전환하는 용감한 패러다임 시프트. 디렉터라면 구조적 기획력을 배울 것.",
+      "social_proof": "",
+      "depth": 0.91,
+      "image": "https://media.creativeboom.com/7c68ddf2-c6a1-4c5c-8edb-4176b4f1a510/conversions/bc5d7ccf6e3b2e6a1ce09c61b5d8de8b1111f2ab-medium.webp",
+      "pub_date": "2026-11-29T08:00:00.000000"
+    },
+    {
+      "title": "크리에이터 콘텐츠 정량화: 숏폼 오가닉 바이럴의 구조적 계량화 체계",
+      "content": "제너럴 밀스를 비롯한 글로벌 브랜드들이 크리에이터 콘텐츠의 공유 가치와 스파크 지수를 시스템화하여 유료 매체 체계와 연동하는 전략.",
+      "url": "https://digiday.com/marketing/brands-race-to-systematize-how-to-know-what-makes-creator-content-worth-paying-for/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss",
+      "source": "Digiday",
+      "domain": "Marketing & Brand",
+      "category": "리뷰",
+      "creator_name": "General Mills Marketing Strategy Unit",
+      "creator_insight": "막연한 감이나 운에 의존하던 숏폼 바이럴 마케팅을 정교한 평가 스코어카드와 결합하여 정량적 시스템으로 정착시켰다.",
+      "tags": [
+        "마케팅엔지니어링",
+        "크리에이터이코노미",
+        "바이럴시스템"
+      ],
+      "execution_techniques": [
+        "Systematic Scoring",
+        "Performance Metric Framework"
+      ],
+      "why": "감성팔이성 크리에이터 마케팅의 거품을 걷어내고 숫자와 구조로 성과를 입증하는 지극히 현실적이고 날카로운 접근 방식.",
+      "social_proof": "",
+      "depth": 0.89,
+      "image": "https://digiday.com/wp-content/uploads/sites/3/2022/02/social-platforms-money.png",
+      "pub_date": "2026-11-29T08:00:00.000000"
+    },
+    {
+      "title": "GoGetta 브랜드 아이덴티티: 구인구직 시장에 던지는 유쾌한 마스코트 그래픽 디자인",
+      "content": "지루하고 격식 차린 인재 채용 브랜딩 판도에서 귀여운 구글리 아이(Googly-eye) 마스코트와 위트 있는 타이포그래피를 적용한 디자인 프로젝트.",
+      "url": "https://bpando.org/2026/11/24/marx-design-gogetta-recruitment-company-brand-identity-design-mascot/",
+      "source": "BP&O - Branding, Packaging and Opinion",
+      "domain": "Design & Space",
+      "category": "리뷰",
+      "creator_name": "Marx Design",
+      "creator_insight": "딱딱한 B2B/채용 산업의 고정관념을 파괴하는 유머러스한 그래픽 모듈과 비주얼 캐릭터 아이덴티티를 완성했다.",
+      "tags": [
+        "구조적 해체주의",
+        "마스코트디자인",
+        "타이포그래피"
+      ],
+      "execution_techniques": [
+        "Playful Character System",
+        "Vibrant Visual Identity"
+      ],
+      "why": "딱딱한 기업 브랜딩에 위트 한 방을 더해 브랜드 이미지를 완전히 역전시키는 미학적 재치.",
+      "social_proof": "",
+      "depth": 0.87,
+      "image": "https://bpando.org/wp-content/uploads/GoGetta-Marx-Design-brand-identity-design-bpo-review-green-wordmark-1024x576.png",
+      "pub_date": "2026-11-29T08:00:00.000000"
+    },
+    {
+      "title": "BYD의 사라지는 스티어링 휠: 자율주행 콘셉트의 유틸리티 미학과 자동차 공간의 재해석",
+      "content": "운전석의 필수 요소였던 운전대를 격납형으로 설계하여 차내 공간 조형을 완전히 재정의한 BYD의 파격적 하드웨어 UX/UI 인터페이스 디자인.",
+      "url": "https://www.fastcompany.com/91645866/byds-new-car-has-a-disappearing-steering-wheel-because-it-can?partner=rss&utm_source=rss&utm_medium=feed&utm_campaign=rss+fastcompany&utm_content=rss",
+      "source": "Fast Company Co.Design",
+      "domain": "Design & Space",
+      "category": "리뷰",
+      "creator_name": "BYD Industrial Design Team",
+      "creator_insight": "전통적 자동차 하드웨어의 미학적 규범을 깨부수고 미래 모빌리티 라이프스타일에 맞춘 가변적 스페셜 조형을 제시했다.",
+      "tags": [
+        "유틸리티 미학",
+        "하드웨어UX",
+        "모빌리티디자인"
+      ],
+      "execution_techniques": [
+        "Retractable Hardware Architecture",
+        "Futuristic Minimal Interior"
+      ],
+      "why": "고정관념화된 제품 형태를 지우고 새로운 공간적 경험을 만들어내는 유틸리티 디자인의 정점.",
+      "social_proof": "",
+      "depth": 0.93,
+      "image": "https://images.fastcompany.com/image/upload/w_1280,q_auto,f_auto,fl_lossy/f_webp,q_auto,c_fit/wp-cms-2/2026/11/p-1-91645866-byd-tuck-in-steering-wheel.jpg",
+      "pub_date": "2026-11-29T08:00:00.000000"
+    }
+  ],
+  "popcorn": [
+    {
+      "title": "3D 커브 스컬프팅 툴: Blender용 유틸리티 3D 조형 익스텐션",
+      "content": "표면 커브 라인을 따라 직관적으로 3D 메시를 스컬프팅하고 Brush 효과를 재가공할 수 있게 돕는 획기적인 블렌더 툴.",
+      "url": "https://80.lv/articles/this-blender-tool-lets-you-sculpt-directly-along-curves-on-3d-surfaces/",
+      "source": "80 Level",
+      "domain": "POPCORN",
+      "category": "스낵/바이럴",
+      "tags": [
+        "3D디자인",
+        "블렌더툴"
+      ],
+      "why": "3D 모션 디자이너와 VFX 연출자들의 작업 시간을 절반으로 줄여줄 현장용 치트키.",
+      "depth": 0.5,
+      "image": "https://cdn.80.lv/api/upload/post/42414/images/6b097dcc8814a/cover_800x800.jpg",
+      "pub_date": "2026-11-29T08:00:00.000000"
+    },
+    {
+      "title": "유럽 캔디 패키징 열풍: 미국 불량식품 패키징의 퇴조와 유러피안 페티시즘",
+      "content": "미국 상업 캔디 패키징의 조잡함에 질린 소비자들이 유럽의 아날로그 감성과 타이포그래피 디자인 캔디에 매료되는 시각 문화 현상 리포트.",
+      "url": "https://thedieline.com/shelf-life-137-american-candy-lost-its-magic-so-were-looking-to-europe/",
+      "source": "The Dieline",
+      "domain": "POPCORN",
+      "category": "스낵/바이럴",
+      "tags": [
+        "패키지디자인",
+        "디자인트렌드"
+      ],
+      "why": "과자 봉지 하나에도 시각적 미학을 요구하는 요즘 소비자들의 유난스러운 취향을 가볍게 훑기 좋다.",
+      "depth": 0.5,
+      "image": "https://thedieline.com/wp-content/uploads/2026/11/Subheading-3.png",
+      "pub_date": "2026-11-29T08:00:00.000000"
+    }
+  ],
+  "macro_keywords": [
+    {
+      "word": "노스탤지어 재맥락화",
+      "is_hot": true
+    },
+    {
+      "word": "자학적 진정성 마케팅",
+      "is_hot": true
+    },
+    {
+      "word": "유틸리티 미학",
+      "is_hot": true
+    },
+    {
+      "word": "구조적 해체주의",
+      "is_hot": false
+    },
+    {
+      "word": "감성적 모듈화",
+      "is_hot": false
+    },
+    {
+      "word": "아날로그 브랜딩",
+      "is_hot": false
+    }
+  ]
+}

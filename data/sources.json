@@ -243,7 +243,7 @@
   {
     "url": "http://smadani.com/feed",
     "category": "DESIGN",
-    "fail_count": 1,
+    "fail_count": 0,
     "name": "Shaz Madani Studio"
   },
   {
@@ -350,7 +350,7 @@
     "name": "Street Art Barcelona",
     "url": "https://streetartbcn.com/feed",
     "category": "ART",
-    "fail_count": 1
+    "fail_count": 0
   },
   {
     "name": "Base Elements Blog",
@@ -378,7 +378,7 @@
     "name": "Berlin Art Link",
     "url": "https://www.berlinartlink.com/feed/",
     "category": "ART",
-    "fail_count": 1
+    "fail_count": 0
   },
   {
     "name": "Art Aurea",
@@ -701,5 +701,20 @@
     "name": "Neural - Critical Digital Culture and Media Art",
     "url": "https://neural.it/feed/",
     "category": "TECH_ART"
+  },
+  {
+    "name": "BP&O - Branding, Packaging and Opinion",
+    "url": "https://bpando.org/feed/",
+    "category": "BRANDING"
+  },
+  {
+    "name": "Mindsparkle Mag",
+    "url": "https://mindsparklemag.com/feed/",
+    "category": "BRANDING"
+  },
+  {
+    "name": "Identity Designed",
+    "url": "https://identitydesigned.com/feed/",
+    "category": "BRANDING"
   }
 ]
