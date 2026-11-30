@@ -5,6 +5,7 @@ import datetime
 import feedparser
 import google.generativeai as genai
 import random
+from concurrent.futures import ThreadPoolExecutor
 
 # Use the environment variable for API Key
 api_key = os.environ.get("GEMINI_API_KEY") or os.environ.get("GEMINI") or os.environ.get("GOOGLE_API_KEY")
@@ -485,6 +486,7 @@ def generate_daily_insight(date_str, articles_subset):
       * MUST be created by Korean creators, design studios, agencies, or brands (e.g., Hyundai, Samsung, Gentle Monster, Korean film/video directors, domestic design studios) OR specifically executed within/for the Korean cultural/commercial landscape (e.g., domestic pop-ups, Korean typography, Seoul brand activations).
       * STRICT NEGATIVE FILTER: Simply being published in the Korean language (e.g., a Naver blog or domestic art webzine reviewing a Japanese photographer, Berlin exhibition, or London festival) DOES NOT QUALIFY as "Korean Code". Classify those by their true subject discipline ("Cinema & Narrative", "Design & Space", "Marketing & Brand").
       * NO RELEASE DROPS: Routine global sneaker/apparel release announcements (e.g., Nike/Jordan drop dates, generic retail restocks on Hypebeast Korea) MUST BE REJECTED unless there is an original Korean creative campaign or editorial angle.
+      * NO GENERIC BOOK/THEATRE BLURBS: Avoid routine book reviews or minor theatre/concert press releases unless they carry a sharp brand strategy, spatial, or visual directing takeaway.
       * Whenever authentic Korean creative work is available in today's candidate pool, prioritize 1-2 sharp Korean Code picks to maintain domestic cultural relevance.
     - "Cinema & Narrative" (~35-45%):
       * Moving images, commercial directing craft, cinematic framing, motion design, VFX, music videos, camera work. This is a core pillar alongside Marketing & Brand.
@@ -519,16 +521,16 @@ def generate_daily_insight(date_str, articles_subset):
       "topPicks": [
         {{
           "title": "(Translate the article title to engaging, sophisticated Korean)",
-          "content": "(Write a 2-3 sentence precise summary of the actual scraped article content in Korean)",
+          "content": "(Write a rich, factual 3-4 sentence summary [200-320 Korean chars] grounded in the full article body: include concrete project details, directing/campaign mechanics, credits, or metrics.)",
           "url": "(The article's original link)",
           "source": "(The source name)",
           "domain": "(MUST BE ONE OF: Korean Code, Cinema & Narrative, Design & Space, Marketing & Brand)",
           "category": "리뷰",
-          "creator_name": "(Specific real-world artist, designer, architect, or creative lead behind this project)",
-          "creator_insight": "(Specific, high-density creative insight in Korean directly connecting this specific figure to their unique project concept. Sharp and cynical tone.)",
+          "creator_name": "(Specific real-world artist, designer, director, or creative lead behind this project)",
+          "creator_insight": "(High-density creative/directing/strategic insight [100-160 Korean chars] directly extracted from the creator's methodology or execution in the article. Sharp and cynical tone.)",
           "tags": ["(tag1)", "(tag2)", "(tag3)"],
           "execution_techniques": ["(Extract 1-2 precise Visual Taxonomy style hashtags)"],
-          "why": "(Write a compelling Curator View in Korean addressing why it matters. Sharp, professional tone.)",
+          "why": "(Compelling Curator View [100-160 Korean chars] explaining the exact tactical lesson for film directors, brand strategists, or creative leads. Sharp, professional tone.)",
           "social_proof": "(ONLY if this exact pick matches one of the cross-source signals listed above, write it in Korean like 'N개 매체 동시 포착: 용어'. Otherwise leave as an empty string. NEVER fabricate a signal that wasn't listed.)",
           "depth": 0.95,
           "image": "(The article's image URL if provided, else empty string)",
@@ -563,7 +565,8 @@ def generate_daily_insight(date_str, articles_subset):
     
     for i, a in enumerate(articles_subset):
         img_str = f"\nImage: {a['image']}" if a.get('image') else ""
-        prompt += f"\n[{i}] Title: {a['title']}\nLink: {a['link']}\nSource: {a['source']}\nCategory: {a.get('category', a.get('domain', 'DESIGN'))}{img_str}\nSummary: {a['summary'][:200]}...\n"
+        body_text = (a.get('body') or a.get('summary') or '').strip()[:1600]
+        prompt += f"\n[{i}] Title: {a['title']}\nLink: {a['link']}\nSource: {a['source']}\nCategory: {a.get('category', a.get('domain', 'DESIGN'))}{img_str}\nBody: {body_text}\n"
 
     supported_models = []
     try:
@@ -627,6 +630,108 @@ def update_manifest(date_str):
         json.dump(manifest, f, indent=2)
 
 import sys
+
+KOREAN_DOMAIN_HINTS = ("madtimes", "opensurvey", "hypebeast.kr", "designtwoply", "artinsight", "blog.naver", "tistory", "korean-design", "korean_design")
+
+
+def _classify_bucket(article):
+    """Map an article into one of 4 balanced curatorial buckets."""
+    cat = (article.get("category") or "").upper()
+    url = (article.get("link") or "").lower()
+    if cat == "KOREAN_TREND" or any(h in url for h in KOREAN_DOMAIN_HINTS):
+        return "KOREAN"
+    if cat in ("MOTION_FILM", "FILM", "TECH_ART"):
+        return "CINEMA"
+    if cat in ("MARKETING", "BRANDING", "TREND_RESEARCH"):
+        return "BRAND"
+    return "DESIGN"
+
+
+def select_candidate_pool(all_articles, target_size=44, max_per_source=2):
+    """
+    Quota-protected candidate sampling instead of blind random.shuffle[:40].
+    Caps high-volume feeds at max_per_source and reserves slots for Cinema, Brand/Trend, and Korean sources.
+    """
+    quotas = {"CINEMA": 17, "BRAND": 13, "KOREAN": 7, "DESIGN": 7}
+    buckets = {k: [] for k in quotas}
+    for a in all_articles:
+        buckets[_classify_bucket(a)].append(a)
+
+    selected = []
+    selected_links = set()
+    source_counts = {}
+
+    for b_name, limit in quotas.items():
+        pool = list(buckets[b_name])
+        random.shuffle(pool)
+        count = 0
+        for a in pool:
+            if count >= limit:
+                break
+            src = a.get("source") or "Unknown"
+            link = (a.get("link") or "").strip().lower()
+            if source_counts.get(src, 0) >= max_per_source or link in selected_links:
+                continue
+            selected.append(a)
+            selected_links.add(link)
+            source_counts[src] = source_counts.get(src, 0) + 1
+            count += 1
+
+    # Top up from remaining diverse articles if any bucket fell short
+    if len(selected) < target_size:
+        rest = [a for a in all_articles if (a.get("link") or "").strip().lower() not in selected_links]
+        random.shuffle(rest)
+        for a in rest:
+            if len(selected) >= target_size:
+                break
+            src = a.get("source") or "Unknown"
+            if source_counts.get(src, 0) >= max_per_source:
+                continue
+            selected.append(a)
+            selected_links.add((a.get("link") or "").strip().lower())
+            source_counts[src] = source_counts.get(src, 0) + 1
+
+    print(f"Selected balanced pool: {len(selected)} articles (Cinema={sum(1 for a in selected if _classify_bucket(a)=='CINEMA')}, Brand={sum(1 for a in selected if _classify_bucket(a)=='BRAND')}, Korean={sum(1 for a in selected if _classify_bucket(a)=='KOREAN')}, Design={sum(1 for a in selected if _classify_bucket(a)=='DESIGN')})")
+    return selected
+
+
+def _fetch_article_body(article):
+    """Fetch clean article body text and real og:image (if placeholder) for deep curation."""
+    url = article.get("link", "")
+    if not url or not url.startswith("http"):
+        return article
+    try:
+        headers = {'User-Agent': 'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36'}
+        resp = requests.get(url, headers=headers, timeout=4)
+        if resp.status_code != 200:
+            return article
+        soup = BeautifulSoup(resp.content, "html.parser")
+        if not article.get("image") or "placehold.co" in article.get("image", ""):
+            og_img = soup.find("meta", property="og:image") or soup.find("meta", attrs={"name": "twitter:image"})
+            if og_img and og_img.get("content", "").strip().startswith("http"):
+                article["image"] = og_img["content"].strip()
+        for tag in soup(["script", "style", "nav", "footer", "header", "aside", "noscript"]):
+            tag.decompose()
+        container = soup.find("article") or soup.find("main") or soup
+        paragraphs = [p.get_text(" ", strip=True) for p in container.find_all("p")]
+        clean_text = " ".join(p for p in paragraphs if len(p) > 25)
+        if len(clean_text) > 150:
+            article["body"] = clean_text[:2000]
+    except Exception:
+        pass
+    return article
+
+
+def enrich_articles_deep_read(batch):
+    """Concurrently fetch full article bodies for the selected candidate pool."""
+    print(f"Deep-reading {len(batch)} candidate articles in parallel...")
+    with ThreadPoolExecutor(max_workers=8) as executor:
+        enriched = list(executor.map(_fetch_article_body, batch))
+    deep_count = sum(1 for a in enriched if a.get("body"))
+    print(f"Deep-read complete: extracted full body for {deep_count}/{len(enriched)} articles.")
+    return enriched
+
+
 def process_date(target_date, sources=None, article_pool=None, used_urls=None):
     out_path = os.path.join(DAILY_DIR, f"{target_date}.json")
     if os.path.exists(out_path) and target_date != "ver.1":
@@ -644,8 +749,8 @@ def process_date(target_date, sources=None, article_pool=None, used_urls=None):
         print(f"Not enough articles fetched for {target_date}! ({len(all_articles)} available)")
         return False
     
-    random.shuffle(all_articles)
-    batch = all_articles[:40]
+    batch = select_candidate_pool(all_articles, target_size=44, max_per_source=2)
+    batch = enrich_articles_deep_read(batch)
         
     daily_json = generate_daily_insight(target_date, batch)
     if daily_json:
