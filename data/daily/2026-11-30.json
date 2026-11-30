@@ -1,0 +1,288 @@
+{
+  "date": "2026-11-30",
+  "focusQ": "Agent's Thought: 스펙 자랑에 목매는 브랜드들이 마케팅을 쇼로 전락시킬 때, 시장은 이미 안티-AI 미학과 아날로그 브랜딩으로 선회했다. 껍데기만 요란한 AI 연출을 버리고 실물 질감과 시각 서사의 밀도를 어떻게 채울 것인가가 오늘 크리에이티브의 핵심이다.",
+  "creator_message": "큐레이터의 메시지: 기술 연출이 진화할수록 소비자들은 손길이 느껴지는 텍스처와 감각적 진정성에 반응한다. 이번 큐레이션은 날것의 유틸리티 미학과 디테일한 미장센으로 브랜드 가치를 빚어낸 사례들만 선별했다. 미학적 훈련 없는 크리에이티브는 한 줄의 뉴스거리도 못 된다.",
+  "session": {
+    "timestamp": "2026-11-30T00:41:27.414420",
+    "considered": 44,
+    "selected": 9
+  },
+  "topPicks": [
+    {
+      "title": "스펙만으론 부족한 이유: BYD 블라인드 테스트가 증명한 브랜드 에퀴티의 잔혹함",
+      "content": "오픈서베이가 진행한 가상 전기차 블라인드 테스트 조사에 따르면, 브랜드를 가렸을 때는 77.3%의 소비자가 BYD 스펙을 선택했으나 브랜드 공개 후 테슬라(47.0%)와 현대 아이오닉(41.6%)으로 대거 이탈했다. 브랜드 공개 후에도 BYD를 유지한 11.5%는 전기차 실보유 경험과 스펙 중심 판단력이 높은 집단으로 분석됐다.",
+      "url": "https://blog.opensurvey.co.kr/article/electric-vehicle-2026-1/",
+      "source": "오픈서베이 블로그",
+      "domain": "Korean Code",
+      "category": "리뷰",
+      "creator_name": "오픈서베이 리서치 팀",
+      "creator_insight": "하드웨어 스펙이 상향 평준화될수록 마케팅의 성패는 단순 성능표가 아닌 브랜드가 구축한 문학적·감성적 렌즈의 두께에서 결정된다.",
+      "tags": [
+        "브랜드에퀴티",
+        "소비심리",
+        "오픈서베이"
+      ],
+      "execution_techniques": [
+        "소비자 블라인드 테스트",
+        "브랜드 밸류 데이터 분석"
+      ],
+      "why": "기술적 우위만으로 소비자를 설득할 수 있다는 공학적 착각을 깨부수는 리서치다. 브랜딩 기획자는 제품 스펙을 넘어 브랜드 서사를 구축하는 데 예산을 투입해야 한다.",
+      "social_proof": "",
+      "depth": 0.95,
+      "image": "https://blog.opensurvey.co.kr/wp-content/uploads/2026/11/26_thumbnail_article_23.png",
+      "pub_date": "2026-11-30T08:00:00.000000"
+    },
+    {
+      "title": "이솝, 앰버 바틀의 아우라를 지키는 미니멀리즘 리필 파우치와 스파이럴 안무 필름",
+      "content": "이솝(Aesop)이 기존 500mL 앰버 보틀 대비 플라스틱 사용량을 66% 줄인 단일 소재 파우치 리필 라인을 론칭했다. 시각적 아이덴티티를 훼손하지 않는 모노크롬 파우치 디자인과 함께 무브먼트 아티스트 찰스 오거스트가 연출한 순환과 연대의 메시지를 담은 원형 안무 필름을 함께 공개했다.",
+      "url": "https://hypebeast.kr/2026/11/aesop-refills-announcement-info",
+      "source": "Hypebeast Korea",
+      "domain": "Design & Space",
+      "category": "리뷰",
+      "creator_name": "Charles Auguste & Matt McCreary",
+      "creator_insight": "지속가능성 마케팅을 요란한 구호 대신 브랜드 본연의 미학적 톤앤매너와 무용 아트를 결합해 럭셔리 디자인 아카이브로 승화시켰다.",
+      "tags": [
+        "이솝",
+        "패키지디자인",
+        "아날로그브랜딩"
+      ],
+      "execution_techniques": [
+        "단일소재 모노크롬 패키징",
+        "원형 피지컬 무브먼트 연출"
+      ],
+      "why": "패키지 절감이라는 리테일 이슈를 시각 예술과 패키징 디자인으로 완벽히 통제한 디렉팅 사례다. 친환경 메시지를 전달할 때 브랜드 고유 미학을 포기할 필요가 없음을 증명한다.",
+      "social_proof": "",
+      "depth": 0.92,
+      "image": "https://image-cdn.hypb.st/https%3A%2F%2Fkr.hypebeast.com%2Ffiles%2F2026%2F11%2FAesop-Refills-Announcement-Info-1.jpg?w=800&cbr=1&q=90&fit=max",
+      "pub_date": "2026-11-30T08:00:00.000000"
+    },
+    {
+      "title": "포르쉐 912의 로드트립을 프레임 단위 유채화로 재구성한 엠 쿠퍼의 핸드페인팅 필름",
+      "content": "감독 엠 쿠퍼(Em Cooper)가 Tonic DNA 및 Adam & Eve와 협력하여 1966년식 포르쉐 912를 복원해 로스앤젤레스에서 샌프란시스코까지 웨딩 로드트립을 떠난 실제 커플의 서사를 유채화 애니메이션으로 완성했다. 디지털 컷 전환 대신 캔버스 위에서 물감을 덧칠하는 레이어링 기법으로 기억의 흐름을 묘사했다.",
+      "url": "https://motionographer.com/news/porsche-the-long-way-to-i-do-em-cooper-tonic-dna/",
+      "source": "Motionographer",
+      "domain": "Cinema & Narrative",
+      "category": "리뷰",
+      "creator_name": "Em Cooper",
+      "creator_insight": "단순 3D 렌더링을 지양하고 프레임마다 질감이 얹어지는 오일 페인팅 기법을 도입해 포르쉐라는 브랜드 아이콘에 노스탤지어적 질감을 입혔다.",
+      "tags": [
+        "포르쉐",
+        "핸드페인팅애니메이션",
+        "디지털물성회복"
+      ],
+      "execution_techniques": [
+        "프레임별 오일 페인팅",
+        "유기적 캔버스 텍스처 모션"
+      ],
+      "why": "자동차 광고의 진부한 주행 샷을 벗어나 예술 영화 수준의 유채화 텍스처로 로맨틱 서사를 시각화했다. 질감 중심의 필름 연출을 원하는 디렉터에게 탁월한 레퍼런스다.",
+      "social_proof": "",
+      "depth": 0.94,
+      "image": "https://i0.wp.com/motionographer.com/wp-content/uploads/2026/11/porsche-the-long-way-to-i-do-film-still.png?fit=700%2C392&ssl=1",
+      "pub_date": "2026-11-30T08:00:00.000000"
+    },
+    {
+      "title": "할리우드의 프랜차이즈 피로감을 깨부수는 스튜디오 지브리의 미학적 정적과 텍스처 연출",
+      "content": "문화 비평가 테드 지오이아(Ted Gioia)가 스튜디오 지브리의 시각적 템포와 서사 구조를 분석하며, 알고리즘과 자극적인 연출로 얼룩진 현대 할리우드 영화 산업의 대안으로 지브리의 미학을 제시한다. 대사 없는 여백(間), 정밀한 손그림 배경, 억지 자극을 배제한 호흡 조절을 핵심 성공 요소로 짚어낸다.",
+      "url": "https://www.honest-broker.com/p/nine-lessons-hollywood-can-learn",
+      "source": "Substack - The Honest Broker",
+      "domain": "Cinema & Narrative",
+      "category": "리뷰",
+      "creator_name": "Ted Gioia",
+      "creator_insight": "관객의 도파민을 쥐어짜는 자극적 편집보다 장면과 장면 사이의 호흡과 시각적 정적(Ma)을 확보하는 것이 장기적 브랜드 팬덤을 구축하는 핵심이다.",
+      "tags": [
+        "스튜디오지브리",
+        "내러티브프레이밍",
+        "안티-AI미학"
+      ],
+      "execution_techniques": [
+        "여백의 미학(Ma) 연출",
+        "Hand-drawn 배경 시노그래피"
+      ],
+      "why": "영상 디렉터와 브랜드 영상 기획자가 숏폼의 속도감에 휩쓸리지 않고 내러티브의 깊이를 유지하는 구조적 템포를 배울 수 있는 에세이다.",
+      "social_proof": "",
+      "depth": 0.91,
+      "image": "https://substackcdn.com/image/fetch/$s_!ku_q!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fc1131978-df67-4f37-8c8b-527860dbec48_1660x940.png",
+      "pub_date": "2026-11-30T08:00:00.000000"
+    },
+    {
+      "title": "로토스코핑과 매치 컷의 정수: MAMMAL이 재해석한 Turner Classic Movies 패밀리 ID",
+      "content": "모션 디자인 스튜디오 MAMMAL이 Turner Classic Movies(TCM)를 위해 제작한 브랜드 ID 시리즈는 대형 알파벳 'C' 로고를 로토스코핑 기술을 통해 명작 영화 속 인물과 배경 사이에 입체적으로 배치했다. 매치 컷 기술을 활용해 아이코닉한 영화 고전 장면과 숨겨진 걸작들을 자연스럽게 교차시킨다.",
+      "url": "https://motionographer.com/quickie/mammal-sequential-momentum/",
+      "source": "Motionographer",
+      "domain": "Cinema & Narrative",
+      "category": "리뷰",
+      "creator_name": "MAMMAL (Robert Burroughs, Michael Sweeney)",
+      "creator_insight": "브랜드 로고를 화면 상단에 띄우는 상투적 방식을 버리고, 프레임 내 오브젝트 뒤로 침투시키는 정교한 로토스코핑으로 로고 자체를 영화적 아티팩트로 전환했다.",
+      "tags": [
+        "MAMMAL",
+        "로토스코핑",
+        "모션디자인"
+      ],
+      "execution_techniques": [
+        "피사체 배후 로토스코핑 레이어링",
+        "액션 기반 매치 컷"
+      ],
+      "why": "그래픽 요소를 영상 미장센 내부로 통합하려는 모션 그래픽 디자이너 및 미디어 아티스트에게 가장 완성도 높은 편집 가이드를 제공한다.",
+      "social_proof": "",
+      "depth": 0.89,
+      "image": "https://i0.wp.com/motionographer.com/wp-content/uploads/2026/11/TCM_SequentialMomentum_06-scaled.jpeg?fit=700%2C394&ssl=1",
+      "pub_date": "2026-11-30T08:00:00.000000"
+    },
+    {
+      "title": "생성형 AI 피로감에 반기: 홀리데이 시즌을 점령한 핸드메이드 크래프트와 수공예 캠페인",
+      "content": "코카콜라, 리바이스, 월마트 등 주요 글로벌 브랜드들이 이번 홀리데이 시즌 마케팅에서 생성형 AI 이미지를 배제하고 실제 수공예 장인 및 아티스트들과의 협업 캠페인으로 회귀하고 있다. 조잡한 AI 슬롭(slop)에 피로감을 느낀 소비자를 겨냥해 핸드메이드 감성과 실물 텍스처를 강조하는 전략이다.",
+      "url": "https://www.marketingdive.com/news/brands-turn-to-handmade-craft-handfuls-of-creators-for-holiday-season/875335/",
+      "source": "Marketing Dive",
+      "domain": "Marketing & Brand",
+      "category": "리뷰",
+      "creator_name": "Marketing Dive Editorial Team",
+      "creator_insight": "기술적 편리함이라는 착각에 빠져 생성형 AI로 광고를 도배하던 브랜드들이 소비자 반발을 맞닥뜨리며 '진정성 마케팅'과 안티-AI 미학으로 선회했다.",
+      "tags": [
+        "안티-AI미학",
+        "자학적진정성마케팅",
+        "핸드크래프트"
+      ],
+      "execution_techniques": [
+        "실물 수공예 오브젝트 디렉팅",
+        "아날로그 텍스처 캡처"
+      ],
+      "why": "트렌드의 최전선에 있는 브랜드 기획자라면 디지털 자동화보다 핸드크래프트 실물 텍스처가 가진 하이엔드 희소성을 재평가해야 함을 일깨운다.",
+      "social_proof": "",
+      "depth": 0.9,
+      "image": "https://imgproxy.divecdn.com/4nOUosW7sPSDeY1xDc2tg-vDfEeC-IcoqfubAHk6R_w/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9HZXR0eUltYWdlcy0xNDQ4MzMwMDg4LmpwZw==.webp",
+      "pub_date": "2026-11-30T08:00:00.000000"
+    },
+    {
+      "title": "핀란드 그래픽 아카이브와 꼼데가르송 실루엣의 결합: Marimekko 백 캡슐",
+      "content": "꼼데가르송이 핀란드 하우스 마리메꼬의 아카이브 프린트 4종을 엄선하여 와이드 토트백과 사선 쇼퍼백 실루엣으로 구성한 캡슐 컬렉션을 선보인다. 화환 모티프부터 손으로 그린 도트, 과일 패턴 등 정교한 패브릭 그래픽을 가방 형태의 와이드 랜드스케이프와 결합했다.",
+      "url": "https://hypebeast.kr/2026/11/comme-des-garcons-marimekko-tote-bag-collaboration-collection-release-info",
+      "source": "Hypebeast Korea",
+      "domain": "Design & Space",
+      "category": "리뷰",
+      "creator_name": "Rei Kawakubo / COMME des GARÇONS",
+      "creator_insight": "형태(Form)를 극도로 단조롭게 제한하고 아카이브 텍스타일 패턴의 비대칭 배치로 강렬한 시각적 대비를 이끌어낸 컬렉팅 기획이다.",
+      "tags": [
+        "꼼데가르송",
+        "마리메꼬",
+        "유틸리티미학"
+      ],
+      "execution_techniques": [
+        "패브릭 그래픽 랜드스케이프 매핑",
+        "비대칭 사선 패널링"
+      ],
+      "why": "그래픽 및 그래픽 패키징 디자이너에게 2D 프린트 아카이브를 3D 유틸리티 제품으로 재맥락화하는 구조적 해체주의의 정석을 보여준다.",
+      "social_proof": "",
+      "depth": 0.88,
+      "image": "https://image-cdn.hypb.st/https%3A%2F%2Fkr.hypebeast.com%2Ffiles%2F2026%2F11%2Fcomme-des-garcons-marimekko-tote-bag-collaboration-collection-release-info-000.jpg?w=800&cbr=1&q=90&fit=max",
+      "pub_date": "2026-11-30T08:00:00.000000"
+    },
+    {
+      "title": "1930년대 종로 지도와 근대 활자 디자인으로 구축한 시각 서사: <경성 활자 미스터리>",
+      "content": "창비 스토리 공모 대상 수상작 <경성 활자 미스터리>는 1930년대 여성 잡지 '모던 경성' 기자를 주인공으로 설정하며, 당시 종로 일대의 '경성시가도'와 폰트 레이아웃, 기사 양식을 시각적 장치로 내세운다. 근대 신여성과 구여성의 대립 및 일상적 풍경을 활자 미학을 통해 입체적으로 재현했다.",
+      "url": "https://www.artinsight.co.kr/news/view.php?no=83524",
+      "source": "Art Insight",
+      "domain": "Korean Code",
+      "category": "리뷰",
+      "creator_name": "이미정 작가",
+      "creator_insight": "단순 시대극 픽션을 넘어, 근대 잡지의 레이아웃 기법과 활자 폰트를 미스터리 추리의 핵심 시각적 단서로 구조화한 디자인 세공력이다.",
+      "tags": [
+        "경성활자미스터리",
+        "타이포그래피",
+        "KoreanCode"
+      ],
+      "execution_techniques": [
+        "근대 활자 아카이빙 복원",
+        "시대적 시가도 시노그래피"
+      ],
+      "why": "한국적 시대 배경(Korean Code)을 현대적 브랜딩 및 서사 콘텐츠로 시각화하려는 콘텐츠 디렉터에게 완성도 높은 레퍼런스를 제공한다.",
+      "social_proof": "",
+      "depth": 0.87,
+      "image": "https://www.artinsight.co.kr/data/tmp/2611/20261129232240_svgzgcib.jpeg",
+      "pub_date": "2026-11-30T08:00:00.000000"
+    },
+    {
+      "title": "하이퍼카와 럭셔리 퍼퓸의 비주얼 언어 융합: Styleframe & V3 Visuals",
+      "content": "프랑크푸르트 3D 스튜디오 Styleframe과 이스탄불 V3 Visuals가 Mercedes-AMG ONE 하이퍼카와 마르크의 Club Black 향수를 결합한 스펙 광고를 선보였다. 자동차 광고의 동적 카메라 웍과 뷰티 패션 광고의 섬세한 라이팅 텍스처를 3D CG(Cinema 4D/Redshift)로 교차 연출했다.",
+      "url": "https://www.stashmedia.tv/styleframe-v3-visuals-blend-performance-with-perfume-in-spec-mercedes-spot/",
+      "source": "Stash Media",
+      "domain": "Cinema & Narrative",
+      "category": "리뷰",
+      "creator_name": "Styleframe & V3 Visuals (Robin Volk)",
+      "creator_insight": "서로 다른 하이엔드 럭셔리 카테고리의 시각적 소통 방식을 번갈아 배치하여, 자동차의 기계적 텍스처와 향수의 유체 미학을 하나로 조화시켰다.",
+      "tags": [
+        "메르세데스벤츠",
+        "3D모션",
+        "스펙광고"
+      ],
+      "execution_techniques": [
+        "하이엔드 카 라이팅 렌더링",
+        "뷰티-오토모티브 콤포지션"
+      ],
+      "why": "제품 라이팅, 액체 및 금속 텍스처 렌더링, 럭셔리 자동차 샷 콤포지션을 단 한 편으로 연구할 수 있는 고난도 3D motion 레퍼런스다.",
+      "social_proof": "",
+      "depth": 0.89,
+      "image": "http://www.stashmedia.tv/wp-content/uploads/Mercedes-Club-Black-Eau-de-Parfum-spec-ad-by-Styleframe-V3-Visuals-STASH-MAGAZINE7-1920x1080.jpg",
+      "pub_date": "2026-11-30T08:00:00.000000"
+    }
+  ],
+  "popcorn": [
+    {
+      "title": "3D 아티스트 Heatwers의 Blender 애니메이션 '외로운 못난이 블롭피시의 퇴근길'",
+      "content": "인간화된 못난이 블롭피시의 쓸쓸한 지하철 퇴근길을 Blender로 제작한 감성 3D 숏폼 미니시리즈 첫 번째 에피소드.",
+      "url": "https://80.lv/articles/painterly-blender-animation-of-a-sad-blobfish-s-subway-ride-home/",
+      "source": "80 Level",
+      "domain": "POPCORN",
+      "category": "스낵/바이럴",
+      "tags": [
+        "Blender",
+        "3D애니메이션"
+      ],
+      "why": "파스텔 톤 그림책 텍스처를 3D 캐릭터 모션으로 구현하여 인스타그램 바이럴 콘텐츠 제작 시 유용한 미학 레퍼런스다.",
+      "depth": 0.5,
+      "image": "https://cdn.80.lv/api/upload/post/42415/images/6b097cef2d03d/cover_800x800.jpg",
+      "pub_date": "2026-11-30T08:00:00.000000"
+    },
+    {
+      "title": "덴마크의 39kg 초소형 아쿠스틱 피아노 'Keybird L1'",
+      "content": "장난감 피아노가 아닌 실제 현과 펠트가 내장된 39kg 휴대용 덴마크산 실물 아쿠스틱 피아노.",
+      "url": "https://cdm.link/the-gentle-sounds-of-a-tiny-acoustic-piano-from-denmark/",
+      "source": "CDM",
+      "domain": "POPCORN",
+      "category": "스낵/바이럴",
+      "tags": [
+        "제품디자인",
+        "악기공학"
+      ],
+      "why": "거대한 클래식 악기를 모듈러하고 컴팩트하게 재해석한 유틸리티 프로덕트 디자인 신제품 사례다.",
+      "depth": 0.5,
+      "image": "https://cdm.link/app/uploads/2026/11/keybird-l1-open-crop.jpg",
+      "pub_date": "2026-11-30T08:00:00.000000"
+    }
+  ],
+  "macro_keywords": [
+    {
+      "word": "안티-AI 미학",
+      "is_hot": true
+    },
+    {
+      "word": "아날로그 브랜딩",
+      "is_hot": true
+    },
+    {
+      "word": "디지털 물성 회복",
+      "is_hot": false
+    },
+    {
+      "word": "자학적 진정성 마케팅",
+      "is_hot": false
+    },
+    {
+      "word": "유틸리티 미학",
+      "is_hot": false
+    },
+    {
+      "word": "구조적 해체주의",
+      "is_hot": false
+    }
+  ]
+}
