@@ -1,0 +1,322 @@
+{
+  "date": "2026-12-01",
+  "focusQ": "기술적 과시가 범람하는 시대일수록 브랜드와 창작자는 본질적인 프레이밍과 감각적 물성에 집중해야 한다. 껍데기만 화려한 비주얼에 피로감을 느낀 대중은 철저히 계산된 아날로그 브랜딩과 밀도 높은 서사 연출에 비로소 마음을 연다. 오늘 큐레이션은 허식에 찬 구호를 배제하고 구조적 완성도와 구체적 전략을 증명한 작업들만 골라냈다.",
+  "creator_message": "큐레이터의 메시지: 미학적 결함이나 전략적 명분조차 없는 평범한 기획물들이 마케팅이란 이름으로 포장되는 현상을 경멸합니다. 겉포장만 요란한 미디어 아트보다 정확한 타깃 심리를 찌르는 알림톡 데이터 파이프라인 하나가 브랜드를 살리는 법입니다. 비주얼 텍스처와 금융 전략의 뼈대를 제대로 읽어내십시오.",
+  "session": {
+    "timestamp": "2026-12-01T04:08:40.978733",
+    "considered": 44,
+    "selected": 10
+  },
+  "topPicks": [
+    {
+      "title": "29CM 검색량 23배 폭증, 일상적 휴식으로 재맥락화된 목욕 웰니스 트렌드",
+      "content": "성수동과 남대문 시장을 중심으로 젊은 소비층의 목욕 및 사우나 관련 용품 소비가 급증하고 있다. 29CM에 따르면 사우나 관련 키워드 검색량이 전년 대비 23배 이상 폭증했으며 단순 둔감한 세안을 넘어 괄사, 바디브러시, 풋스톤 등을 활용한 철저한 루틴형 웰니스 문화로 정착했다. 자극적인 스마트폰 화면에서 벗어나 디지털 타임아웃을 강제하는 공간적·신체적 리추얼로서의 가치가 재조명받고 있다.",
+      "url": "https://www.artinsight.co.kr/news/view.php?no=83547",
+      "source": "Art Insight",
+      "domain": "Korean Code",
+      "category": "리뷰",
+      "creator_name": "아트인사이트 편집부",
+      "creator_insight": "디지털 과몰입 상태의 현대인에게 '물'이라는 물리적 원초 소재를 매개로 오프라인 감각 회복과 도파민 디톡스 경험을 제품군과 연계해 기획했다.",
+      "tags": [
+        "목욕문화",
+        "웰니스트렌드",
+        "아날로그 브랜딩"
+      ],
+      "execution_techniques": [
+        "Tactile Ritual Experience Design"
+      ],
+      "why": "공간 팝업이나 제품 기획 시 단순 시각적 자극을 넘어 소비자의 오감 리추얼을 강제하는 웰니스 맥락을 어떻게 설계할지 힌트를 준다.",
+      "social_proof": "",
+      "depth": 0.92,
+      "image": "https://www.artinsight.co.kr/data/tmp/2611/20261130164400_pimuztsx.jpg",
+      "pub_date": "2026-12-01T08:00:00.000000"
+    },
+    {
+      "title": "성남문화재단, 카카오 알림톡 데이터 스페이스 구축을 통한 관객 서베이 혁신",
+      "content": "성남문화재단이 오페라하우스와 콘서트홀 관람객의 만족도 조사를 기존 현장 QR 방식에서 공연 종료 30분 후 자동 발송되는 카카오 알림톡 시스템으로 전면 개편했다. 로비의 혼잡을 피하면서 응답 부담을 7개 문항 이하로 축소해 데이터 수집률과 신뢰도를 대폭 끌어올렸다. 클래식, 무용, 뮤지컬 등 장르별 응답 구조를 표준화하여 익년도 공연 예산 편성 및 라인업 기획의 실질적 근거로 활용한다.",
+      "url": "https://blog.opensurvey.co.kr/customer-stories/snart/",
+      "source": "오픈서베이 블로그",
+      "domain": "Korean Code",
+      "category": "리뷰",
+      "creator_name": "성남문화재단 공연기획부",
+      "creator_insight": "관객의 경험 이탈 시점을 정밀하게 계산해 공연 종료 30분 후 알림톡을 발송하는 핀포인트 타이밍 설계로 데이터 수집 효율성을 극대화했다.",
+      "tags": [
+        "데이터기획",
+        "관객인사이트",
+        "감성적 모듈화"
+      ],
+      "execution_techniques": [
+        "Automated CRM Data Pipeline"
+      ],
+      "why": "공공/상업 이벤트 기획자들에게 감정에 의존하는 정성 평가 대신 정밀한 알림톡 기반 CRM 수집 파이프라인 구축의 표준을 보여준다.",
+      "social_proof": "",
+      "depth": 0.94,
+      "image": "https://blog.opensurvey.co.kr/wp-content/uploads/2026/11/26_thumbnail_cs_06-1400x1400.png",
+      "pub_date": "2026-12-01T08:00:00.000000"
+    },
+    {
+      "title": "노마 바 x 배양육 브랜드 업사이드 푸드: 그래픽 노이즈를 덜어낸 푸드테크 모션 필름",
+      "content": "일러스트레이터 노마 바(Noma Bar)와 애니메이터 알레 피셀(Ale Pixel)이 협력하여 세포 배양육 브랜드 업사이드 푸드(UPSIDE Foods)의 브랜드 필름을 제작했다. 이들은 가축 사육 없는 미래 식품 과학의 복잡한 바이오 테크놀로지 개념을 노마 바 특유의 네거티브 스페이스(Negative Space) 그래픽과 기하학적 셰이프 모션으로 시각화했다. 생명공학의 이질감을 친근하고 직관적인 그래픽 미학으로 전환했다.",
+      "url": "https://www.stashmedia.tv/noma-bar-ale-pixel-cultivate-the-upside-of-chicken/",
+      "source": "Stash Media",
+      "domain": "Cinema & Narrative",
+      "category": "리뷰",
+      "creator_name": "Noma Bar, Alejo Accini (Ale Pixel)",
+      "creator_insight": "네거티브 스페이스를 활용한 시각적 반전 기법으로 바이오 테크놀로지의 복잡한 프로세스를 단 몇 초 만에 인지할 수 있도록 단순화했다.",
+      "tags": [
+        "모션디자인",
+        "노마바",
+        "노스탤지어 재맥락화"
+      ],
+      "execution_techniques": [
+        "Negative Space Vector Motion"
+      ],
+      "why": "난해한 기술이나 하이테크 브랜드의 메시지를 전달할 때 과도한 3D 렌더링 대신 극도로 절제된 2D 그래픽 폼이 얼마나 강력한지 입증한다.",
+      "social_proof": "",
+      "depth": 0.95,
+      "image": "http://www.stashmedia.tv/wp-content/uploads/UPSIDE-Foods-Cultivated-Chicken-Brand-Film-by-Noma-Bar-STASH-MAGAZINE7-1920x1080.jpg",
+      "pub_date": "2026-12-01T08:00:00.000000"
+    },
+    {
+      "title": "영화 <The Debut> - 촬영감독 드루 대니얼스의 인상주의적 인물 시점 프레이밍",
+      "content": "제시 아젠버그 감독의 신작 <The Debut>에서 촬영감독 드루 대니얼스(Drew Daniels)는 시골 극단 연극에 참여하며 현실 감각을 잃어가는 주인공 모나(줄리안 무어 분)의 심리적 불안을 인상주의적 렌즈 워크로 포착했다. 인물의 시점이 고조됨에 따라 심도의 깊이와 카메라의 주관적 앵글을 변화시켜 무대 위 열등감과 광기를 시각적으로 연출했다. 현실과 연극적 환상의 경계를 연출 기법으로 허문 수작이다.",
+      "url": "https://filmmakermagazine.com/134805-considerations-the-plays-the-thing/",
+      "source": "Filmmaker Magazine",
+      "domain": "Cinema & Narrative",
+      "category": "리뷰",
+      "creator_name": "Drew Daniels (Cinematographer), Jesse Eisenberg (Director)",
+      "creator_insight": "주인공의 집착 수준에 맞춰 얕은 심도와 인상주의적 포커스 이동을 설계하여 무대와 일상의 경계가 붕괴되는 인지 부조화를 렌즈에 담아냈다.",
+      "tags": [
+        "촬영감독",
+        "인물시점 연출",
+        "구조적 해체주의"
+      ],
+      "execution_techniques": [
+        "Impressionistic POV Shallow Focus"
+      ],
+      "why": "영상 연출가들이 인물의 내면적 붕괴나 주관적 환각 상태를 과도한 CG 없이 오직 렌즈 선택과 포커스 제어만으로 구현하는 정석을 가르쳐준다.",
+      "social_proof": "",
+      "depth": 0.93,
+      "image": "https://cdn.filmmakermagazine.com/uploads/2026/11/image-1-4-940x400.avif",
+      "pub_date": "2026-12-01T08:00:00.000000"
+    },
+    {
+      "title": "아파시(Apashe) 'Pursuit' 뮤직비디오 - 아드리안 비야고메즈의 묵시록적 미장센",
+      "content": "벨기에 출신 프로듀서 아파시(Apashe)의 트랙 'Pursuit' 뮤직비디오에서 감독 아드리안 비야고메즈(Adrian Villagomez)는 오케스트라 트랩 사운드와 대치되는 클래시컬하고도 묵시록적인 비주얼을 연출했다. 거대한 자연 경관과 대칭적 구도, 절제된 색조 톤을 바탕으로 긴장감을 연출하며 단순 비트 스위칭에 맞춘 편집을 뛰어넘는 대서사적 신네마틱 경험을 완성했다.",
+      "url": "https://www.promonews.tv/videos/2026/11/30/apashe-pursuit-adrian-villagomez/97167",
+      "source": "promonews.tv",
+      "domain": "Cinema & Narrative",
+      "category": "리뷰",
+      "creator_name": "Adrian Villagomez",
+      "creator_insight": "웅장한 사운드 트랙의 다이내믹스에 맞춰 하이콘트라스트 프레이밍과 압도적인 공간 스케일을 배치해 시각적 웅장함을 끌어올렸다.",
+      "tags": [
+        "뮤직비디오 연출",
+        "미장센",
+        "안티-AI 미학"
+      ],
+      "execution_techniques": [
+        "Symmetrical Epic Framing"
+      ],
+      "why": "음악과 영상의 결합 시 직관적인 비트 컷팅에 의존하지 않고 거대한 공간감과 톤앤매너 설정만으로 좌중을 압도하는 연출력을 전수한다.",
+      "social_proof": "",
+      "depth": 0.91,
+      "image": "https://admin.promonews.tv/sites/default/files/styles/pickoftheday/public/Apashe%20%27Pursuit%27%20by%20Adrian%20Villagomez.png?itok=aUObOUQZ",
+      "pub_date": "2026-12-01T08:00:00.000000"
+    },
+    {
+      "title": "단편 영화 <Souvenir> - 2000년대 디지털 디바이스의 침해성을 다룬 서사 연출",
+      "content": "르네 마리 페트로풀로스(Renée Marie Petropoulos) 감독의 단편 <Souvenir>는 2008년 보급형 디지카메라 시대의 경계 탐색을 소재로 삼았다. 휴가지에서 연인과의 사적인 순간에 불쑥 개입하는 렌즈를 통해 디지털 기술의 수용 과정에서 발생하는 관계의 균열과 동의의 미묘한 경계를 조명한다. 2000년대 특유의 노스탤직한 Y2K 색감과 불안정한 핸드헬드 연출이 돋보인다.",
+      "url": "https://www.shortoftheweek.com/2026/11/28/souvenir/",
+      "source": "Short of the Week",
+      "domain": "Cinema & Narrative",
+      "category": "리뷰",
+      "creator_name": "Renée Marie Petropoulos",
+      "creator_insight": "초기 디지카메라 화면의 질감과 카메라 프레임 안의 프레임을 이중 구조로 활용해 타인의 시선이 관계를 침해하는 순간의 거친 미학을 구성했다.",
+      "tags": [
+        "디지카메라",
+        "관계서사",
+        "디지털 물성 회복"
+      ],
+      "execution_techniques": [
+        "Diegetic Screen In-Frame Shot"
+      ],
+      "why": "과거 디바이스나 아날로그 매체를 소품으로만 쓰지 않고 인물 간의 권력 관계와 심리적 거리를 드러내는 장치로 승화시키는 연출법을 보여준다.",
+      "social_proof": "",
+      "depth": 0.9,
+      "image": "https://www.shortoftheweek.com/wp-content/uploads/2026/11/souvenir_sxsw_short_film_07-1024x768.jpg",
+      "pub_date": "2026-12-01T08:00:00.000000"
+    },
+    {
+      "title": "Henri & Hélène 프렌치 비스트로 브랜딩: 벨에포크 타이포그래피와 판화의 만남",
+      "content": "디자인 스튜디오 굿사이드(Goodside)가 파리 골목 카페의 낭만을 담은 현대적 프렌치 비스트로 'Henri & Hélène'의 브랜드 아이덴티티를 구축했다. 셰프의 두 자녀 이름에서 따온 브랜드 서사를 바탕으로, 빈티지 프랑스 동화책 일러스트레이션 기법과 벨에포크 시대의 고풍스러운 타이포그래피, 코스트라인의 따뜻한 컬러 팔레트를 결합했다. 성냥갑, 코스터, 메뉴판 전반에 아날로그 목판화 그래픽을 녹여냈다.",
+      "url": "https://identitydesigned.com/henri-helene/",
+      "source": "Identity Designed",
+      "domain": "Design & Space",
+      "category": "리뷰",
+      "creator_name": "Goodside Studio",
+      "creator_insight": "19세기 프랑스 판화 기법 특유의 선형 일러스트를 현대적 타이포그래피 라인과 정교하게 결합해 클래식함과 현대적 감각의 균형을 완성했다.",
+      "tags": [
+        "브랜드디자인",
+        "벨에포크타이포",
+        "아날로그 브랜딩"
+      ],
+      "execution_techniques": [
+        "Engraving Illustration Packaging"
+      ],
+      "why": "클래식한 헤리티지 콘셉트를 표방할 때 구태의연함을 피하고 정교한 판화 텍스처와 그래픽 디테일로 고급스러운 뉴트로 브랜딩을 완성하는 가이드를 제공한다.",
+      "social_proof": "",
+      "depth": 0.94,
+      "image": "https://identitydesigned.com/wp-content/uploads/2026/11/henri-helene-identity-01-scaled.jpg",
+      "pub_date": "2026-12-01T08:00:00.000000"
+    },
+    {
+      "title": "농업 기술 스타트업 Farm Minerals 웹사이트 - ADELT의 스크롤 모션 데이터 시각화",
+      "content": "ADELT 에이전시가 아그리텍 스타트업 팜 미네랄스(Farm Minerals)의 저탄소 영양제 브랜드를 위한 인터랙티브 웹사이트를 제작했다. 이들은 탄소 캡슐 비료 CropTab™의 기술적 원리를 소비자가 직관적으로 이해할 수 있도록 스크롤 트리거 모션 애니메이션을 도입했다. 알약이 물에 녹아 분산되는 과정을 물리학적 애니메이션 기법으로 재현하며 수치 데이터 위주의 지루함을 인터랙티브한 시각 미학으로 탈바꿈시켰다.",
+      "url": "https://mindsparklemag.com/website/farm-minerals",
+      "source": "Mindsparkle Mag",
+      "domain": "Design & Space",
+      "category": "리뷰",
+      "creator_name": "ADELT Agency",
+      "creator_insight": "사용자의 휠 스크롤 인터랙션과 물성 반응 애니메이션을 동기화하여 난해한 친환경 화학 공정을 1초 만에 이해시키는 스토리텔링 레이아웃을 구현했다.",
+      "tags": [
+        "웹디자인",
+        "인터랙션모션",
+        "디지털 물성 회복"
+      ],
+      "execution_techniques": [
+        "Scroll-Triggered Physics Animation"
+      ],
+      "why": "B2B 기반 기술 제품이나 친환경 스타트업의 지루한 데이터를 소비자의 스크롤 감각과 연결해 시각적으로 매력 있게 전달하는 UX 기술을 가르쳐준다.",
+      "social_proof": "",
+      "depth": 0.89,
+      "image": "https://mindsparklemag.com/storage/media/33235/farm-minerals-croptab-agritech-fertilizer-website-design-mindsparkle-mag-1.jpg",
+      "pub_date": "2026-12-01T08:00:00.000000"
+    },
+    {
+      "title": "켈시 형제의 가라지 비어, 지분 희석 없는 2천만 달러 데트 파이낸싱 전략",
+      "content": "트래비스 켈시와 제이슨 켈시가 소유한 독립 맥주 브랜드 가라지 비어(Garage Beer)가 크래프트 맥주 시장의 역성장 악재 속에서 타이거 파이낸스로부터 2,000만 달러 규모의 신용 한도를 확보했다. 벤처 캐피털의 지분 투자가 아닌 자산 담보부 대출 방식을 선택함으로써 경영권과 지분을 완벽히 방어하면서 유통망 확장을 위한 자금을 확보했다. 셀러브리티 마케팅과 정교한 재무 설계가 결합된 브랜드 성장 사례다.",
+      "url": "https://www.fastcompany.com/91647430/travis-jason-kelces-garage-beer-lands-20-million-craft-brewers-pull-back?partner=rss&utm_source=rss&utm_medium=feed&utm_campaign=rss+fastcompany&utm_content=rss",
+      "source": "Fast Company Co.Design",
+      "domain": "Marketing & Brand",
+      "category": "리뷰",
+      "creator_name": "Travis Kelce, Jason Kelce, Brian Amicon",
+      "creator_insight": "침체된 침체기 시장에서 지분을 헐값에 매각하지 않고 자산과 브랜드 가치를 담보로 한 데트 파이낸싱(Debt Financing)을 활용해 공격적 확장의 기반을 다졌다.",
+      "tags": [
+        "브랜드금융",
+        "마케팅전략",
+        "자학적 진정성 마케팅"
+      ],
+      "execution_techniques": [
+        "Non-Dilutive Capital Growth Strategy"
+      ],
+      "why": "브랜드 디렉터와 기획자가 투자 유치 시 단순 스케일업을 넘어 지분 방어와 크래프트 브랜드 고유의 독립성을 유지하는 자금 조달 구조의 모범답안을 보여준다.",
+      "social_proof": "",
+      "depth": 0.93,
+      "image": "https://images.fastcompany.com/image/upload/w_1280,q_auto,f_auto,fl_lossy/f_webp,q_auto,c_fit/wp-cms-2/2026/11/garage-beer-kelce-brothers-inc.jpg",
+      "pub_date": "2026-12-01T08:00:00.000000"
+    },
+    {
+      "title": "KFC x 영화 <듄>: 12번째 스파이스 패키징과 멀티채널 블록버스터 콜라보레이션",
+      "content": "KFC가 영화 <듄(Dune)>의 세계관 속 핵심 자원인 '스파이스'를 자사의 상징적인 11가지 시크릿 스파이스 공식과 결합해 '12th Spice Meal' 한정판 캠페인을 공개했다. 패키징 전면에 영화 아라키스 행성 그래픽을 입히고 팝콘 버킷의 기하학적 형태를 영화 소품 수준으로 끌어올렸다. 단순 영화 로고 인쇄를 넘어 패스트푸드 제품의 핵심 시즈닝 서사까지 IP 세계관과 유기적으로 통합했다.",
+      "url": "https://www.marketingdive.com/news/kfc-sends-the-colonel-to-arrakis-with-multichannel-dune-collaboration/875822/",
+      "source": "Marketing Dive",
+      "domain": "Marketing & Brand",
+      "category": "리뷰",
+      "creator_name": "KFC Global Marketing Team",
+      "creator_insight": "브랜드 고유의 가장 강력한 자산인 '11가지 향신료'라는 미각적 스토리를 영화 속 자원 '스파이스'와 조화롭게 매칭해 브랜드 몰입도를 극대화했다.",
+      "tags": [
+        "콜라보레이션",
+        "IP마케팅",
+        "유틸리티 미학"
+      ],
+      "execution_techniques": [
+        "IP Narrative Co-Branding Integration"
+      ],
+      "why": "대형 엔터테인먼트 IP와의 협업 시 로고만 찍어내는 평범한 콜라보를 벗어나 브랜드의 핵심 제품 서사와 IP 스토리를 미학적으로 엮어내는 기획력을 전수한다.",
+      "social_proof": "",
+      "depth": 0.91,
+      "image": "https://imgproxy.divecdn.com/Yb4Jt4ajhpUVHKZJAeDNXYau3lOUW5WFWrE9TfTlmHM/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9EdW5lX19QYXJ0X1RocmVlX3hfS0ZDXzEydGhfU3BpY2VfTWVhbF9QYWNrYWdpbmcuanBlZw==.webp",
+      "pub_date": "2026-12-01T08:00:00.000000"
+    }
+  ],
+  "popcorn": [
+    {
+      "title": "슈렉 5 티저 공개 후 폭발한 3D 룩뎁 및 캐릭터 리디자인 비주얼 반발",
+      "content": "드림웍스가 16년 만에 공개한 10초짜리 슈렉 5 티저 영상에서 진저브레드맨과 드래곤 등 주요 크리처들의 리디자인 3D 모델링이 팬들 사이에서 성의 없는 게으른 디자인이라는 거센 미학적 비판을 받고 있다.",
+      "url": "https://80.lv/articles/new-shrek-5-teaser-reveals-character-redesign-for-dragon-gingy-other-creatures/",
+      "source": "80 Level",
+      "domain": "POPCORN",
+      "category": "스낵/바이럴",
+      "tags": [
+        "슈렉5",
+        "캐릭터디자인"
+      ],
+      "why": "오랜 팬덤을 지닌 IP의 3D 모델링이나 그래픽 스타일을 함부로 현대화하려다 캐릭터 고유의 정체성을 훼손했을 때 대중의 반발이 얼마나 극심한지 보여준다.",
+      "depth": 0.5,
+      "image": "https://cdn.80.lv/api/upload/post/42441/images/6b0dc667365bd/cover_800x800.jpg",
+      "pub_date": "2026-12-01T08:00:00.000000"
+    },
+    {
+      "title": "킬리언 머피가 닥터 둠을 연기하고 있다는 팬들의 눈동자 분석 가설",
+      "content": "마블 스튜디오의 '어벤져스: 둠스데이' 스폿 영상에서 매그니토가 가면을 벗기는 순간 흉터 진 닥터 둠의 눈동자가 로버트 다우니 주니어가 아닌 킬리언 머피와 흡사하다는 온라인 팬들의 픽셀 단위 비교 가설이 화제다.",
+      "url": "https://hypebeast.kr/2026/11/internet-speculates-cillian-murphy-secretly-playing-doctor-doom-avengers-doomsday",
+      "source": "Hypebeast Korea",
+      "domain": "POPCORN",
+      "category": "스낵/바이럴",
+      "tags": [
+        "마블",
+        "팬이론"
+      ],
+      "why": "단 1초짜리 예고편 속 찰나의 프레임과 배우의 신체적 특성을 캐치해 자발적으로 바이럴을 만들어내는 마블 팬덤 마케팅의 파괴력을 관전할 수 있다.",
+      "depth": 0.5,
+      "image": "https://image-cdn.hypb.st/https%3A%2F%2Fkr.hypebeast.com%2Ffiles%2F2026%2F11%2Finternet-speculates-cillian-murphy-secretly-playing-doctor-doom-avengers-doomsday-000.jpg?w=800&cbr=1&q=90&fit=max",
+      "pub_date": "2026-12-01T08:00:00.000000"
+    },
+    {
+      "title": "오직 코드만으로 빚어낸 Lofi Room의 픽셀 아트 디더링 라이트 맵",
+      "content": "개발자 틸라팟(Thiraphat)이 그래픽 엔진의 이미지를 일절 쓰지 않고 라이브 쉐이더 코드와 디더링 알고리즘만으로 안온한 분위기의 Lofi Room 픽셀 아트 애니메이션 씬을 구현했다.",
+      "url": "https://thiraphat-ps-dev.medium.com/%E0%B8%A7%E0%B8%B2%E0%B8%94%E0%B8%89%E0%B8%B2%E0%B8%81-pixel-art-%E0%B8%94%E0%B9%89%E0%B8%A7%E0%B8%A2%E0%B9%82%E0%B8%84%E0%B9%89%E0%B8%94%E0%B8%A5%E0%B9%89%E0%B8%A7%E0%B8%99-dither-light-map-%E0%B9%81%E0%B8%A5%E0%B8%B0%E0%B8%89%E0%B8%B2%E0%B8%81%E0%B8%97%E0%B8%B5%E0%B9%88%E0%B8%A1%E0%B8%B5%E0%B8%8A%E0%B8%B5%E0%B8%A7%E0%B8%B4%E0%B8%95%E0%B9%83%E0%B8%99-lofi-room-725c02b95d01?source=rss------creative_coding-5",
+      "source": "Medium Creative Coding Tag",
+      "domain": "POPCORN",
+      "category": "스낵/바이럴",
+      "tags": [
+        "크리에이티브코딩",
+        "픽셀아트"
+      ],
+      "why": "이미지 리소스 없이 텍스트 코드와 수학적 디더링 연산만으로 레트로 특유의 빛과 감성 아날로그 미학을 완성해 내는 수공예적 테크 아트를 맛볼 수 있다.",
+      "depth": 0.5,
+      "image": "https://cdn-images-1.medium.com/max/1920/0*ZV0Adm__vWAPN0r_.png",
+      "pub_date": "2026-12-01T08:00:00.000000"
+    }
+  ],
+  "macro_keywords": [
+    {
+      "word": "안티-AI 미학",
+      "is_hot": true
+    },
+    {
+      "word": "아날로그 브랜딩",
+      "is_hot": true
+    },
+    {
+      "word": "디지털 물성 회복",
+      "is_hot": true
+    },
+    {
+      "word": "자학적 진정성 마케팅",
+      "is_hot": false
+    },
+    {
+      "word": "구조적 해체주의",
+      "is_hot": false
+    },
+    {
+      "word": "노스탤지어 재맥락화",
+      "is_hot": true
+    },
+    {
+      "word": "감성적 모듈화",
+      "is_hot": false
+    }
+  ]
+}
