@@ -1,0 +1,265 @@
+{
+  "date": "2026-12-02",
+  "focusQ": "AI가 찍어낸 보편적 미학이 범람하는 시대에 크리에이터들이 선택한 해답은 명확하다. 어설픈 기술 과시를 버리고 아날로그적 질감의 회복과 노골적인 인간의 손맛으로 돌아가는 것이다. 표피적인 트렌드 소음을 쳐내고 브랜드의 본질적 기획과 시네마틱 프레이밍 연출에 집중할 때다.",
+  "creator_message": "자칭 크리에이티브라는 명목하에 완성도 낮은 AI 렌더링을 쏟아내는 기획자들에게 경종을 울린다. 지금 시장을 뒤흔드는 건 계산된 알고리즘이 아니라 거친 필름 입자와 인간의 절박한 연출 감각이다. 뻔한 수식어를 버리고 진짜 소비자를 설득하는 비주얼 구조와 브랜딩 메커니즘을 직시하라.",
+  "session": {
+    "timestamp": "2026-12-02T03:02:48.111354",
+    "considered": 44,
+    "selected": 9
+  },
+  "topPicks": [
+    {
+      "title": "스펙을 이기는 브랜드의 잔여물: 2026 전기차 브랜드 선호도 데이터",
+      "content": "오픈서베이가 발표한 전기차 트렌드 리포트 2026에 따르면 블라인드 스펙 비교 시 응답자의 77.3%가 저렴한 BYD를 선택했으나, 브랜드명을 공개하자 테슬라(47.0%)와 현대 아이오닉(41.6%)으로 선호도가 극적으로 반전되었다. 전기차 구매 의향이 55.5%로 대폭 상승한 가운데 소비자는 단순 사양 표기보다 브랜드가 축적한 정체성과 A/S 네트워크에 직관적인 가치를 부여하고 있다.",
+      "url": "https://blog.opensurvey.co.kr/article/electric-vehicle-2026-2/",
+      "source": "오픈서베이 블로그",
+      "domain": "Korean Code",
+      "category": "트렌드 분석",
+      "creator_name": "오픈서베이 (OpenSurvey)",
+      "creator_insight": "스펙을 숨겼을 때 77.3%가 선택한 BYD는 브랜드가 드러나는 순간 11.5%로 추락한다. 소비자는 기술 표기보다 브랜드가 축적한 정체성과 서비스 망을 소비함을 증명하는 정밀한 데이터다.",
+      "tags": [
+        "전기차",
+        "브랜드선호도",
+        "오픈서베이"
+      ],
+      "execution_techniques": [
+        "데이터 기반 인지 분석"
+      ],
+      "why": "기획자가 기억해야 할 핵심은 스펙 경쟁이 아닌 인지 구조의 점유다. 제품의 기능적 우위가 브랜드의 심리학적 방어벽을 넘어서지 못한다는 사실을 시각화 캠페인에 반영해야 한다.",
+      "social_proof": "",
+      "depth": 0.95,
+      "image": "https://blog.opensurvey.co.kr/wp-content/uploads/2026/11/26_thumbnail_article_22.png",
+      "pub_date": "2026-12-02T08:00:00.000000"
+    },
+    {
+      "title": "차별의 단어를 정면 돌파하는 정치적 서사: 이일하 감독의 다큐멘터리 '호루몽'",
+      "content": "서울독립영화제 관객상과 EIDF 대상을 수상한 이일하 감독의 다큐멘터리 '호루몽'은 재일동포 3세 인권운동가 신숙옥의 삶과 DHC 텔레비전과의 법정 투쟁을 조명한다. 버려지는 내장을 뜻하는 호루몽의 어원처럼 일본 사회의 차별적 언어인 '조선인'이라는 명칭을 스스로 정면 채택하며, 소수자 차별 구조에 맞서는 날카로운 인권 서사를 다큐멘터리 프레임으로 기록했다.",
+      "url": "https://www.artinsight.co.kr/news/view.php?no=83559",
+      "source": "Art Insight",
+      "domain": "Korean Code",
+      "category": "시네마 리프레임",
+      "creator_name": "이일하",
+      "creator_insight": "피해자 프레임에 갇히지 않고 스스로 '조선인'이라는 낙인을 정면으로 채택해 사회적 차별의 구조를 역발상으로 해체하는 날카로운 다큐멘터리 연출 기법을 보여준다.",
+      "tags": [
+        "다큐멘터리",
+        "이일하",
+        "호루몽"
+      ],
+      "execution_techniques": [
+        "정면 돌파형 다큐-서사"
+      ],
+      "why": "브랜드 서사나 필름 연출에서 완곡한 방어막을 치는 대신, 논란의 핵심 어휘를 직접 점유함으로써 메시지의 주도권을 쥐는 정면 돌파형 기획 전략을 전수한다.",
+      "social_proof": "",
+      "depth": 0.92,
+      "image": "https://www.artinsight.co.kr/data/tmp/2611/20261130231938_bzyhbwru.jpg",
+      "pub_date": "2026-12-02T08:00:00.000000"
+    },
+    {
+      "title": "AI 피로도가 불러온 휴먼 크래프트의 반격: 2026 홀리데이 캠페인 분석",
+      "content": "2026년 홀리데이 시즌 광고 판도에서 주요 브랜드들이 지나친 AI 생성 광고에 대한 반발로 휴먼 크래프트와 노스탤지어 서사로 복귀하고 있다. 맥도날드는 맥컬리 컬킨을 다시 소환하고 애플과 L.L.빈은 아날로그적 인간 관계의 진정성을 연출의 핵심으로 내세웠다. 이는 기술적 흥미를 넘어선 실재감과 감성적 몰입을 갈구하는 소비 심리를 과감하게 겨냥한 결과다.",
+      "url": "https://www.campaignlive.com/article/brands-celebrate-holiday-season-nostalgia-hot-santas-ai-hiatus/1976160",
+      "source": "Campaign Live",
+      "domain": "Marketing & Brand",
+      "category": "브랜드 전략",
+      "creator_name": "캠페인 라이브 편집국",
+      "creator_insight": "생성형 AI로 범람하던 광고 판도에서 애플, 프라다 등 주요 브랜드들이 아날로그적 손맛과 노스탤지어 서사로 일탈하며 휴먼 크래프트의 본질적 가치를 증대시켰다.",
+      "tags": [
+        "안티-AI 미학",
+        "노스탤지어 재맥락화",
+        "홀리데이캠페인"
+      ],
+      "execution_techniques": [
+        "노스탤지어 레트로핏",
+        "휴먼 크래프트 연출"
+      ],
+      "why": "단순히 새로운 기술을 집어넣는 복붙형 기획은 마케팅 소음으로 전락한다. 타깃의 감정적 결핍을 건드리는 노스탤지어 재맥락화만이 유효한 전환을 끌어낸다.",
+      "social_proof": "",
+      "depth": 0.94,
+      "image": "https://cached.imagescaler.hbpl.co.uk/resize/scaleHeight/150/cached.offlinehbpl.hbpl.co.uk/news/SUC/Holiday-Collage-CUS-UWP.jpg",
+      "pub_date": "2026-12-02T08:00:00.000000"
+    },
+    {
+      "title": "82세 거장이 입증한 스톱모션의 물리적 프레이밍: 라이카 '와일드우드'",
+      "content": "아카데미 노미네이트 6회의 대성공을 거둔 거장 촬영감독 칼렙 데샤넬이 라이카 스튜디오의 신작 스톱모션 애니메이션 '와일드우드'를 통해 최초로 스톱모션 장르 촬영에 도전했다. 실사 영화에서 축적된 조명 설계와 광학적 카메라 워크를 미니어처 프레임 속에 투사하여 기존 3D 애니메이션이 따라올 수 없는 시각적 미학과 물질적 깊이감을 연출해냈다.",
+      "url": "https://filmmakermagazine.com/134778-considerations-into-the-woods/",
+      "source": "Filmmaker Magazine",
+      "domain": "Cinema & Narrative",
+      "category": "비주얼 연출",
+      "creator_name": "칼렙 데샤넬 (Caleb Deschanel)",
+      "creator_insight": "실사 영화의 거장이 미니어처 스톱모션 조명과 카메라 워크에 침투하여, 피사체의 물리적 질감과 라이팅의 깊이감을 최고조로 끌어올린 연출 기법.",
+      "tags": [
+        "스톱모션",
+        "촬영감독",
+        "와일드우드"
+      ],
+      "execution_techniques": [
+        "실사 광학 렌즈 레이어링"
+      ],
+      "why": "디지털 3D가 주지 못하는 실제 물체와의 광학적 상호작용이 어떻게 화면 전체에 미학적 중량감을 부여하는지 비주얼 리드에게 직관적인 이정표를 제공한다.",
+      "social_proof": "",
+      "depth": 0.91,
+      "image": "https://cdn.filmmakermagazine.com/uploads/2026/11/image-1-940x400.webp",
+      "pub_date": "2026-12-02T08:00:00.000000"
+    },
+    {
+      "title": "80대의 필름 카메라로 재정의한 자연: 에드 세이어스의 'Super Nature'",
+      "content": "스트레이트 8(Straight 8)의 창립자 에드 세이어스가 전 세계 40명의 필름메이커와 협업하여 80대의 빈티지 Super 8 카메라로 촬영한 다큐멘터리 'Super Nature'를 선보였다. 무제한 획득이 가능한 디지털 카메라 대신 컷 수가 극히 제한된 아날로그 필름을 선택함으로써 프레임 하나하나에 의도적인 미학적 밀도를 부여하고 희귀한 자연의 아날로그 질감을 복원했다.",
+      "url": "https://directorsnotes.com/2026/11/30/super-nature-ed-sayers/",
+      "source": "Directors Notes",
+      "domain": "Cinema & Narrative",
+      "category": "시네마 리프레임",
+      "creator_name": "에드 세이어스 (Ed Sayers)",
+      "creator_insight": "40명의 감독과 80대의 빈티지 Super 8 카메라를 동원해, 대용량 디지털 촬영이 줄 수 없는 3분 컷의 한계성을 극적인 아날로그 미학으로 전환했다.",
+      "tags": [
+        "Super8",
+        "디지털 물성 회복",
+        "자연다큐멘터리"
+      ],
+      "execution_techniques": [
+        "아날로그 필름 프레이밍"
+      ],
+      "why": "제약이 곧 창의성의 프레임이 된다. 컷 수의 제한과 아날로그 필름의 물질성을 역으로 이용해 영상의 텐션을 극대화하는 연출적 계산법을 익혀라.",
+      "social_proof": "",
+      "depth": 0.9,
+      "image": "https://directorsnotes.com/wp-content/uploads/2026/11/super_nature_21.jpg",
+      "pub_date": "2026-12-02T08:00:00.000000"
+    },
+    {
+      "title": "3D 애니메이션 생동감의 근원: 데이비드 스토돌니의 실사 연기 연출",
+      "content": "디즈니 애니메이션 슈퍼바이저 데이비드 스토돌니가 신작 'Hexed' 속 캐릭터들의 입체적 모션을 만들기 위해 본인이 연극적 실사 연기를 직접 촬영해 레퍼런스로 활용한 비하인드를 공개했다. 1937년 '백설공주' 시절부터 이어져 온 라이브 액션 레퍼런스 프로세스를 현대 CG 애니메이션 파이프라인에 이식하여 자연스럽고 생생한 퍼포먼스를 구현했다.",
+      "url": "https://80.lv/articles/animation-supervisor-on-disney-s-hexed-shared-a-fun-live-action-reference-for-the-characters/",
+      "source": "80 Level",
+      "domain": "Cinema & Narrative",
+      "category": "모션 디렉팅",
+      "creator_name": "데이비드 스토돌니 (David Stodolny)",
+      "creator_insight": "애니메이터 본인이 직접 연극 무대식 연기를 실사 레퍼런스로 촬영해 3D 캐릭터 프레임에 세밀한 신체적 호흡과 해학적 템포를 이식하는 연출 프로세스.",
+      "tags": [
+        "디즈니",
+        "3D애니메이션",
+        "모션디렉팅"
+      ],
+      "execution_techniques": [
+        "라이브 액션 트레이싱"
+      ],
+      "why": "소프트웨어 툴의 수치 입력에 의존하는 모션 디렉팅을 버리고, 창작자의 실제 신체 움직임에서 출발하는 리얼리티 추출 테크닉을 연출에 이식하라.",
+      "social_proof": "",
+      "depth": 0.88,
+      "image": "https://cdn.80.lv/api/upload/post/42454/images/6b0ed171e8da9/cover_800x800.jpg",
+      "pub_date": "2026-12-02T08:00:00.000000"
+    },
+    {
+      "title": "패배의 서사를 렌즈에 담는 법: 리즈 도레아의 다큐-픽션 'Even If You Don’t Root For Me'",
+      "content": "상오파울루 기반의 리즈 도레아 감독은 올림픽의 꿈이 좌절된 브라질 복서 마테우스가 12년 만에 쿠바 아바나로 돌아가는 과정을 다큐-픽션 형식으로 포착했다. 승자와 1등만을 칭송하는 기존 스포츠 마케팅의 구태의연함을 거부하고, 무너진 꿈과 손실의 서사를 감각적인 톤앤매너로 다루며 묵직한 진정성을 이끌어낸다.",
+      "url": "https://www.nowness.com/films/even-if-you-dont-root-for-me-liz-dorea/",
+      "source": "NOWNESS",
+      "domain": "Cinema & Narrative",
+      "category": "비주얼 연출",
+      "creator_name": "리즈 도레아 (Liz Dorea)",
+      "creator_insight": "승리 중심의 스포츠 클리셰를 뒤집고, 12년 전 올림픽 꿈이 좌절된 복서의 상실감을 쿠바 아바나의 건조한 풍경과 사실적인 픽션 구조로 포착한 시네마토그래피.",
+      "tags": [
+        "NOWNESS",
+        "자학적 진정성 마케팅",
+        "다큐픽션"
+      ],
+      "execution_techniques": [
+        "하이브리드 다큐-프레이밍"
+      ],
+      "why": "성공 신화 일색의 흔해 빠진 브랜드 필름 연출에서 벗어나, 실패와 상실의 진정성 마케팅 요소가 유발하는 깊은 서사적 몰입감을 배울 수 있다.",
+      "social_proof": "",
+      "depth": 0.89,
+      "image": "https://www.nowness.com/media/0ygfeqfw/aqntpm00001.jpg",
+      "pub_date": "2026-12-02T08:00:00.000000"
+    },
+    {
+      "title": "전통 코셔 브랜드의 현대적 파격: M/OTG의 J&J Dairy 리브랜딩",
+      "content": "1940년대 설립된 유대인 전통 코셔 유제품 브랜드 J&J Dairy가 브랜딩 에이전시 M/OTG를 통해 완전한 브랜드 리브랜딩을 단행했다. 종교적 클리셰에 머물던 과거 패키지 디자인에서 탈피해, 과감하고 현대적인 타이포그래피와 원색적인 칼라 블로킹을 적용하여 슈퍼마켓 매대에서 압도적인 시각적 인지도를 확보했다.",
+      "url": "https://bpando.org/2026/11/17/m-otg-visual-identity-packaging-heritage-kosher-brand-jj-dairy/",
+      "source": "BP&O",
+      "domain": "Design & Space",
+      "category": "브랜드 디자인",
+      "creator_name": "M/OTG 스튜디오",
+      "creator_insight": "종교적 규율 중심의 낡은 상징물들을 과감히 배제하고 bold한 타이포그래피와 원색 칼라 블로킹을 도입하여 코셔 제품의 대중적 그래픽 위상을 재정립함.",
+      "tags": [
+        "브랜드리브랜딩",
+        "패키지디자인",
+        "타이포그래피"
+      ],
+      "execution_techniques": [
+        "볼드 타이포그래피 레이아웃"
+      ],
+      "why": "보수적인 헤리티지 브랜드라도 기호학적 타성을 깨뜨리는 강렬한 시각적 쾌감을 부여할 때 비로소 매대 위에서 압도적 인지도를 확보하게 된다.",
+      "social_proof": "",
+      "depth": 0.87,
+      "image": "https://bpando.org/wp-content/uploads/M-OTG-JandJ-brand-identity-design-bpo-review-logo-wordmark-packaging3-1024x576.jpeg",
+      "pub_date": "2026-12-02T08:00:00.000000"
+    },
+    {
+      "title": "명절용 특수를 넘어 일상으로: 코르스하그(Korshags)의 시각 정체성 리뉴얼",
+      "content": "스웨덴의 80년 전통 수산물 브랜드 코르스하그가 절기 중심 소비의 한계를 극복하기 위해 아이덴티티를 대대적으로 리뉴얼했다. 어둡고 클래식한 바다 모티프를 버리고 밝은 옐로우 톤과 간결한 생선 아이콘, 그리고 직관적인 텍스트 메시지를 조합하여 주중 평일 식탁에서도 자연스럽게 어울리는 그래픽 위상을 구축했다.",
+      "url": "https://bpando.org/2026/11/11/swedes-love-fish/",
+      "source": "BP&O",
+      "domain": "Design & Space",
+      "category": "패키지 디자인",
+      "creator_name": "리사 케인 (Lisa Cain)",
+      "creator_insight": "해양 일러스트레이션이라는 업계의 구태의의한 관습을 버리고, 노란색 컬러 배색과 직관적인 폰트 체계로 주중 식탁에 들어맞는 유틸리티 미학을 완성.",
+      "tags": [
+        "유틸리티 미학",
+        "식품브랜딩",
+        "패키지디자인"
+      ],
+      "execution_techniques": [
+        "유틸리티 미학 그래픽스"
+      ],
+      "why": "특정 카테고리에 갇힌 브랜드가 그래픽 레이아웃 하나로 어떻게 소비자의 일상 구매 맥락 속으로 침투할 수 있는지 보여주는 직관적 클래스.",
+      "social_proof": "",
+      "depth": 0.86,
+      "image": "https://bpando.org/wp-content/uploads/korshags-pond-salmon-packs-wide-1024x576.jpg",
+      "pub_date": "2026-12-02T08:00:00.000000"
+    }
+  ],
+  "popcorn": [
+    {
+      "title": "디지털 전용 출시에 맞선 KFC의 프라이드 치킨 디스크",
+      "content": "GTA VI의 디지털 전용 출시 소식에 맞춰 KFC 스페인이 게이머들을 타깃으로 한 프라이드 치킨 모양의 실물 패러디 디스크 캠페인을 선보였다.",
+      "url": "https://thedieline.com/no-gta-vi-disc-no-problem-kfc-has-you-covered/",
+      "source": "The Dieline",
+      "domain": "POPCORN",
+      "category": "스낵/바이럴",
+      "tags": [
+        "KFC",
+        "GTAVI",
+        "바이럴마케팅"
+      ],
+      "why": "디지털 화두에 실물 물성을 위트 있게 대립시켜 유쾌한 브랜드 인지도를 획득하는 전형적인 스낵컬처 마케팅 예시.",
+      "depth": 0.5,
+      "image": "https://thedieline.com/wp-content/uploads/2026/12/chickendisc.png",
+      "pub_date": "2026-12-02T08:00:00.000000"
+    }
+  ],
+  "macro_keywords": [
+    {
+      "word": "안티-AI 미학",
+      "is_hot": true
+    },
+    {
+      "word": "디지털 물성 회복",
+      "is_hot": true
+    },
+    {
+      "word": "노스탤지어 재맥락화",
+      "is_hot": true
+    },
+    {
+      "word": "자학적 진정성 마케팅",
+      "is_hot": false
+    },
+    {
+      "word": "유틸리티 미학",
+      "is_hot": false
+    },
+    {
+      "word": "휴먼 크래프트",
+      "is_hot": true
+    }
+  ]
+}
