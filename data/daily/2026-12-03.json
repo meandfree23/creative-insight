@@ -1,0 +1,402 @@
+{
+  "date": "2026-12-03",
+  "focusQ": "빅테크의 알고리즘 만능주의에 절여진 업계가 마침내 아날로그적 물성과 날것의 인간 노동으로 회귀하고 있다. 브랜드는 더 이상 얄팍한 프롬프트 짜깁기에 감탄하지 않으며, 실체 있는 만듦새와 맥락을 요구한다.",
+  "creator_message": "AI가 모든 걸 대체할 수 있다고 믿던 환상은 끝났다. 오늘 우리가 주목할 것은 땀 흘려 구운 수제 펠트와 16밀리 필름의 결이 살아있는 진짜 레퍼런스들뿐이다.",
+  "session": {
+    "timestamp": "2026-12-02T16:08:28.488964",
+    "selected": 14
+  },
+  "topPicks": [
+    {
+      "title": "맥시코의 유기적 건축과 16mm 필름의 만남: 폴 아구스티의 '니다르'",
+      "content": "스페인 출신 아티스트 폴 아구스티가 멕시코시티 인근의 전설적인 건축가 하비에르 세노시아인의 유기적 건축물 '콩훈토 사텔레'에서 진행한 예술적 레지던시를 담았다. 자연의 생태 구조에서 영감을 받아 천연 소재와 재활용 유리섬유로 제작된 생체모방 조각들이 16mm 아날로그 필름의 거친 결 속에서 건축과 조화로운 대화를 나눈다.",
+      "url": "https://www.nowness.com/films/nidal-pol-agusti-javier-senosiain-conjunto-satelite-mexico/",
+      "source": "NOWNESS",
+      "domain": "Cinema & Narrative",
+      "category": "리뷰",
+      "creator_name": "Sebastian M Aguilar",
+      "creator_insight": "디지털의 매끄러움을 거부하고 16mm 필름을 택한 것은 물질적 깊이를 복원하려는 의도적인 연출적 선택이다.",
+      "tags": [
+        "아날로그 브랜딩",
+        "디지털 물성 회복",
+        "휴먼 크래프트"
+      ],
+      "execution_techniques": [
+        "16mm Analog Film",
+        "Biomorphic Sculpture"
+      ],
+      "why": "공간과 오브제가 어떻게 유기적으로 결합하는지 보여주는 극상의 시각적 레퍼런스다.",
+      "social_proof": "",
+      "depth": 0.95,
+      "image": "https://www.nowness.com/media/ipoegqln/nidal_still_002.png",
+      "pub_date": "2026-12-03T08:00:00.000000"
+    },
+    {
+      "title": "마리나 아브라모비치의 80번째 생일을 위한 80초간의 퍼포먼스 아트",
+      "content": "전 세계의 저명한 퍼포먼스 아티스트 8인이 피에오르 파블로프-안드레예비치를 중심으로 모여 마리나 아브라모비치의 80세 생일을 기념하기 위해 제작한 80초짜리 단편 연작이다. 카메라 앞에서 온전히 마리나를 향해 헌정된 이 극도로 압축된 라이브 작업들은 세대를 관통하는 예술적 유산과 헌사를 증명한다.",
+      "url": "https://www.nowness.com/films/8-performance-artists-80-seconds-marina-abramovic-80th-birthday/",
+      "source": "NOWNESS",
+      "domain": "Cinema & Narrative",
+      "category": "리뷰",
+      "creator_name": "Fyodor Pavlov-Andreevich",
+      "creator_insight": "제한된 80초의 타임라인 안에서 예술가의 존재론적 무게를 압축적으로 전달하는 미학적 절제미를 보여준다.",
+      "tags": [
+        "휴먼 크래프트",
+        "노스탤지어 재맥락화"
+      ],
+      "execution_techniques": [
+        "One-Take Performance",
+        "Minimalist Framing"
+      ],
+      "why": "매체의 형식적 한계를 뛰어넘어 감정적 밀도를 극대화하는 연출의 모범을 제시한다.",
+      "social_proof": "",
+      "depth": 0.92,
+      "image": "https://www.nowness.com/media/nhppld3p/kira_3.png",
+      "pub_date": "2026-12-03T08:00:00.000000"
+    },
+    {
+      "title": "언리얼 엔진 5로 구현한 브리스틀 백 프리로더: '슈퍼블림'의 캡틴 이치",
+      "content": "엘랑코의 어드밴이지 벼룩 치료제 캠페인을 위해 슈퍼블림의 안토니오 밀로가 연출한 캐릭터 중심의 광고다. 귀찮은 불청객인 '캡틴 이치'라는 캐릭터를 통해 위협과 코미디의 경계를 아슬아슬하게 줄타기하며, 언리얼 엔진 5를 활용해 실시간 파이프라인으로 브로드캐스트 표준을 달성했다.",
+      "url": "https://motionographer.com/quickie/superblimp-captain-itch/",
+      "source": "Motionographer",
+      "domain": "Cinema & Narrative",
+      "category": "리뷰",
+      "creator_name": "Antonio Milo",
+      "creator_insight": "리얼타임 엔진의 기술적 한계를 캐릭터의 입체적 서사와 정교한 그루밍 디테일로 돌파했다.",
+      "tags": [
+        "감성적 모듈화",
+        "구조적 해체주의"
+      ],
+      "execution_techniques": [
+        "Unreal Engine 5",
+        "Character Rigging"
+      ],
+      "why": "디지털 기술이 단순한 연출 보조를 넘어 캐릭터 서사의 핵심 동력으로 작동하는 방식을 증명한다.",
+      "social_proof": "",
+      "depth": 0.94,
+      "image": "https://i0.wp.com/motionographer.com/wp-content/uploads/2026/11/superblimp-captain-itch-3099733087-scaled.jpg?fit=700%2C394&quality=89&ssl=1",
+      "pub_date": "2026-12-03T08:00:00.000000"
+    },
+    {
+      "title": "버켄스톡 인도의 여정: AH&Co. 스튜디오의 65개 매장 기록",
+      "content": "인도 전역에 걸쳐 확장된 65개 이상의 매장과 발걸음을 기록한 버켄스톡 인도의 브랜드 필름이다. AH&Co. 스튜디오의 크리에이티브 디렉션 아래 공간과 움직임, 마일스톤을 유기적으로 엮어내어 브랜드가 물리적 영토를 넓혀가는 과정을 시각화했다.",
+      "url": "https://motionographer.com/quickie/ahandco-studio-birkenstock-indias-journey/",
+      "source": "Motionographer",
+      "domain": "Marketing & Brand",
+      "category": "리뷰",
+      "creator_name": "AH&Co. Studio",
+      "creator_insight": "단순한 매장 나열이 아니라 물리적 발자국을 하나의 서사로 치환하는 로케이션 브랜딩의 정석이다.",
+      "tags": [
+        "유틸리티 미학",
+        "아날로그 브랜딩"
+      ],
+      "execution_techniques": [
+        "Location Montage",
+        "Kinetic Typography"
+      ],
+      "why": "공간 확장을 브랜드 내러티브로 승화시키는 기획적 통찰을 제공한다.",
+      "social_proof": "",
+      "depth": 0.89,
+      "image": "https://i0.wp.com/motionographer.com/wp-content/uploads/2026/11/birkenstock-indias-journey-srinagar.png?fit=560%2C700&quality=80&ssl=1",
+      "pub_date": "2026-12-03T08:00:00.000000"
+    },
+    {
+      "title": "오토 파스칼의 픽셀 아트 셰이더: '로파이 룸'의 코드 페인팅",
+      "content": "디더링(Dithering), 라이트 맵, 그리고 코드로 그려내는 픽셀 아트의 정수를 담은 기술 예술 레퍼런스다. 정적인 이미지를 넘어 코드로 살아 숨 쉬는 로파이 룸의 공간감을 구현하며 디지털 가상 공간에 따뜻한 물성을 불어넣었다.",
+      "url": "https://thiraphat-ps-dev.medium.com/painting-pixel-art-scenes-in-code-dithering-light-maps-and-life-in-lofi-room-123502e0c1ee?source=rss------creative_coding-5",
+      "source": "Medium Creative Coding Tag",
+      "domain": "Design & Space",
+      "category": "리뷰",
+      "creator_name": "Thiraphat PS",
+      "creator_insight": "디지털 코드의 차가움을 로파이 미학과 디더링 텍스처로 중화시켜 감성적 몰입을 유도한다.",
+      "tags": [
+        "디지털 물성 회복",
+        "안티-AI 미학"
+      ],
+      "execution_techniques": [
+        "Creative Coding",
+        "Shader Dithering"
+      ],
+      "why": "테크놀로지가 어떻게 아날로그적 향수를 소환할 수 있는지 보여주는 모범적인 기술 미학이다.",
+      "social_proof": "",
+      "depth": 0.87,
+      "image": "https://cdn-images-1.medium.com/max/1920/0*mWBjTUCmBvvaRe53.png",
+      "pub_date": "2026-12-03T08:00:00.000000"
+    },
+    {
+      "title": "어센틱 브랜즈 그룹, AI 터미널로 50개 이상 브랜드의 라이선스 최적화",
+      "content": "스포츠 일러스트레이티드 등의 모회사인 어센틱 브랜즈 그룹이 사내 구축한 AI 터미널 '어센틱 OS'를 통해 전 세계 라이선스 기회와 시장 분석 기간을 몇 주에서 단축시켰다. 65개 이상의 위젯과 50개의 AI 에이전트를 결합해 M&A부터 매장 디자인까지 비즈니스 전반을 혁신하고 있다.",
+      "url": "https://digiday.com/media/how-sports-industrials-owner-is-using-ai-to-find-licensing-opportunities/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss",
+      "source": "Digiday",
+      "domain": "Marketing & Brand",
+      "category": "리뷰",
+      "creator_name": "Adam Kronengold",
+      "creator_insight": "AI는 창작의 대체재가 아니라, 방대한 IP 포트폴리오를 관리하는 초고속 기획 도구로 기능해야 한다.",
+      "tags": [
+        "구조적 해체주의",
+        "감성적 모듈화"
+      ],
+      "execution_techniques": [
+        "AI Dashboard Integration",
+        "IP Portfolio Management"
+      ],
+      "why": "대형 브랜드 홀더들이 테크놀로지를 실무 프로세스에 어떻게 내재화하는지 보여주는 실측 데이터다.",
+      "social_proof": "2개 매체 동시 포착: authentic brands group",
+      "depth": 0.91,
+      "image": "https://digiday.com/wp-content/uploads/sites/3/2026/09/ai-human-agreement.webp",
+      "pub_date": "2026-12-03T08:00:00.000000"
+    },
+    {
+      "title": "소파 밑 유기된 쿠폰의 절규: 나와폴 탐롱랏타나릿 감독의 센트럴 블랙 프라이데이 필름",
+      "content": "태국의 센트럴 백화점이 블랙 프라이데이를 맞아 공개한 오프비트 캠페인 필름으로, 영화감독 나와폴 탐롱랏타나릿이 메가폰을 잡았다. 소파 틈새에 박혀 잊혀진 할인 쿠폰들이 의인화되어 생존을 외치는 기괴하면서도 유머러스한 서사를 완성했다.",
+      "url": "https://www.brandinginasia.com/forgotten-coupons-cry-for-help-in-centrals-black-friday-film-in-thailand/",
+      "source": "Branding in Asia",
+      "domain": "Marketing & Brand",
+      "category": "리뷰",
+      "creator_name": "Nawapol Thamrongrattanarit",
+      "creator_insight": "흔한 세일 광고의 문법을 비틀어, 무생물의 의인화를 통해 소비자 심리에 침투하는 블랙 코미디 연출이다.",
+      "tags": [
+        "자학적 진정성 마케팅",
+        "노스탤지어 재맥락화"
+      ],
+      "execution_techniques": [
+        "Surrealist Commercial Directing",
+        "Character Personification"
+      ],
+      "why": "커머셜 필름에서 내러티브의 완성도가 어떻게 구매 전환을 자극하는지 보여주는 뛰어난 사례다.",
+      "social_proof": "",
+      "depth": 0.93,
+      "image": "https://www.brandinginasia.com/wp-content/uploads/2026/12/Central-Department-Store-Thailand-.webp",
+      "pub_date": "2026-12-03T08:00:00.000000"
+    },
+    {
+      "title": "어센틱 브랜즈 그룹, 오닐(O'Neill) IP 인수하며 포트폴리오 확장",
+      "content": "어센틱 브랜즈 그룹이 서핑 및 액션 스포츠의 명가 오닐의 지적재산권을 인수하며 브랜드 영토를 넓혔다. 라호야 그룹과 에토스 브랜즈가 각각 라이선시로 참여해 코어 어패럴 카테고리의 생태계를 이어간다.",
+      "url": "https://www.retaildive.com/news/authentic-brands-group-acquires-oneill-ip/875957/",
+      "source": "Retail Dive",
+      "domain": "Marketing & Brand",
+      "category": "리뷰",
+      "creator_name": "Authentic Brands Group",
+      "creator_insight": "서브컬처 헤리티지를 지닌 브랜드를 시스템화된 라이선싱 구조로 흡수하는 현대적 자산 운용 전략이다.",
+      "tags": [
+        "구조적 해체주의",
+        "유틸리티 미학"
+      ],
+      "execution_techniques": [
+        "IP Acquisition Strategy",
+        "Multi-Tier Licensing"
+      ],
+      "why": "브랜드가 자산을 확장하고 유지하는 비즈니스 구조의 이면을 정확히 짚어준다.",
+      "social_proof": "2개 매체 동시 포착: authentic brands group",
+      "depth": 0.88,
+      "image": "https://imgproxy.divecdn.com/1Z19VzKeMreJXwUFNzF-YiagHEo4dp5N-uC-kWiPvTk/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9PLU5laWxsLmpwZw==.webp",
+      "pub_date": "2026-12-03T08:00:00.000000"
+    },
+    {
+      "title": "죽음의 계곡을 넘은 패키지: 데스 밸리 네일스의 프론티어 미학",
+      "content": "텍사스 테일러에서 소량 수제 제작되는 뷰티 브랜드 데스 밸리 네일스가 스튜디오 북마크와 협업해 선보인 패키지 아이덴티티다. 거친 서부의 황야와 파충류 모티브를 담아내면서도, 촌스러운 서부극 코스프레에 빠지지 않는 세련된 브론즈 캡과 세련된 세븐티즈 서체를 구현했다.",
+      "url": "https://bpando.org/2026/11/25/when-packaging-heads-west/",
+      "source": "BP&O - Branding, Packaging and Opinion",
+      "domain": "Design & Space",
+      "category": "리뷰",
+      "creator_name": "Studio Bookmark",
+      "creator_insight": "클리셰로 가득한 서부 개척지 테마를 고유의 장인정신과 정교한 타이포그래피로 현대적 럭셔리로 재해석했다.",
+      "tags": [
+        "휴먼 크래프트",
+        "노스탤지어 재맥락화"
+      ],
+      "execution_techniques": [
+        "Handmade Bronze Etching",
+        "Seventies Script Typography"
+      ],
+      "why": "패키지 디자인에서 로컬 헤리티지가 어떻게 글로벌 소장 가치로 치환되는지 보여준다.",
+      "social_proof": "",
+      "depth": 0.9,
+      "image": "https://bpando.org/wp-content/uploads/Asset-152x-100-1024x750.jpg",
+      "pub_date": "2026-12-03T08:00:00.000000"
+    },
+    {
+      "title": "조식의 물성을 포장지에 담다: 덱스디 스튜디오의 '원 굿 에그' 캣푸드 패키지",
+      "content": "고양이 사료 패키지의 전형적인 고양이 일러스트를 과감히 배제하고, 윤기 나는 계란 노른자 조식을 전면에 내세운 인간 등급 캣푸드 패키지다. 뚱뚱하고 둥근 세리프 타이포와 크라프트지 내부의 양각 디테일로 구매 결정권자인 인간의 미감을 저격했다.",
+      "url": "https://thedieline.com/cat-food-usually-depicts-our-feline-pals-but-one-good-eggs-box-shows-you-breakfast-instead/",
+      "source": "The Dieline",
+      "domain": "Design & Space",
+      "category": "리뷰",
+      "creator_name": "DXD Studio",
+      "creator_insight": "반려동물이 아니라 구매자인 '사람'의 라이프스타일 취향을 정조준하여 패키지 브랜딩의 룰을 깨버렸다.",
+      "tags": [
+        "유틸리티 미학",
+        "감성적 모듈화"
+      ],
+      "execution_techniques": [
+        "Plump Serif Typography",
+        "Embossed Kraft Detailing"
+      ],
+      "why": "소비자의 심리적 허를 찌르는 감각적인 패키지 기획 전략의 훌륭한 교보재다.",
+      "social_proof": "",
+      "depth": 0.92,
+      "image": "https://thedieline.com/wp-content/uploads/2026/11/21.jpg",
+      "pub_date": "2026-12-03T08:00:00.000000"
+    },
+    {
+      "title": "슬램 잼 x 닥터마틴 아웃라이어 1490 및 1461 버건디 에디션",
+      "content": "슬램 잼과 닥터마틴이 협업하여 아웃라이어 파트너십을 버건디 컬러웨이로 확장했다. 루카 베니니의 빈티지 아카이브에서 영감을 받은 스틸 토 실루엣에 시간이 흐를수록 마모되며 드러나는 'HI MOM' 숨겨진 메시지를 담았다.",
+      "url": "https://hypebeast.kr/2026/12/slam-jam-dr-martens-outlier-1490-1461-silhouettes-burgundy-collaboration-release-info",
+      "source": "Hypebeast Korea",
+      "domain": "Design & Space",
+      "category": "리뷰",
+      "creator_name": "Slam Jam & Dr. Martens",
+      "creator_insight": "서브컬처의 노동계급 헤리티지를 현대적 웨어러블 아트의 형태로 거칠고 솔직하게 재구축했다.",
+      "tags": [
+        "자학적 진정성 마케팅",
+        "안티-AI 미학"
+      ],
+      "execution_techniques": [
+        "Steel-Toe Detailing",
+        "Worn-Away Hidden Messaging"
+      ],
+      "why": "제품의 물리적 마모 과정을 디자인 요소로 활용하는 탁월한 스토리텔링 레퍼런스다.",
+      "social_proof": "",
+      "depth": 0.93,
+      "image": "https://image-cdn.hypb.st/https%3A%2F%2Fkr.hypebeast.com%2Ffiles%2F2026%2F12%2Fslam-jam-dr-martens-outlier-1490-1461-silhouettes-burgundy-collaboration-release-info-000.jpg?w=800&cbr=1&q=90&fit=max",
+      "pub_date": "2026-12-03T08:00:00.000000"
+    },
+    {
+      "title": "모던 클래식 하이퍼카 열풍: 포르쉐 918 스파이더 가치 두 배 급등",
+      "content": "포르쉐 918 스파이더의 시장 가치가 300만 달러 선으로 치솟으며 2000년대 및 2010년대 중반 하이퍼카가 블루칩 자산으로 급부상했다. 바이작 패키지와 아날로그 감성을 좇는 젊은 컬렉터들이 시장을 주도하고 있다.",
+      "url": "https://hypebeast.kr/2026/12/porsche-918-spyder-sale-modern-classic-hypercar-boom",
+      "source": "Hypebeast Korea",
+      "domain": "Design & Space",
+      "category": "리뷰",
+      "creator_name": "Romans International",
+      "creator_insight": "디지털 시대가 가속화될수록 아날로그 감성이 담긴 기계식 하이퍼카의 자산 가치는 폭등한다.",
+      "tags": [
+        "노스탤지어 재맥락화",
+        "안티-AI 미학"
+      ],
+      "execution_techniques": [
+        "Naturally Aspirated V8 Integration",
+        "Carbon Monocoque Craft"
+      ],
+      "why": "동시대 하이엔드 컬렉터들의 취향 북마크 네트워크와 자산 이동 경로를 정확히 보여준다.",
+      "social_proof": "",
+      "depth": 0.91,
+      "image": "https://image-cdn.hypb.st/https%3A%2F%2Fkr.hypebeast.com%2Ffiles%2F2026%2F12%2Fporsche-918-spyder-sale-modern-classic-hypercar-boom-0000.jpg?w=800&cbr=1&q=90&fit=max",
+      "pub_date": "2026-12-03T08:00:00.000000"
+    },
+    {
+      "title": "대한민국 피겨 스케이팅의 새로운 역사: NHK 트로피 동반 포디움",
+      "content": "도쿄에서 열린 ISU 피겨 그랑프리 6차 대회에서 신지아가 금메달, 유영이 동메달을 목에 걸며 한국 피겨 사상 최초로 시니어 그랑프리 동반 포디움을 달성했다. 막스 리히터의 미니멀한 선율과 영화 〈화양연화〉 OST에 맞춘 서정적 연기가 돋보였다.",
+      "url": "https://www.artinsight.co.kr/news/view.php?no=83580",
+      "source": "Art Insight",
+      "domain": "Korean Code",
+      "category": "리뷰",
+      "creator_name": "신지아 & 유영",
+      "creator_insight": "열악한 인프라 속에서도 독보적인 신체적 표현력과 예술적 선율을 결합해 글로벌 무대를 장악했다.",
+      "tags": [
+        "휴먼 크래프트",
+        "감성적 모듈화"
+      ],
+      "execution_techniques": [
+        "Cinematic Choreography",
+        "Minimalist Musical Scoring"
+      ],
+      "why": "한국 크리에이터들이 글로벌 무대에서 감정적 몰입을 이끌어내는 방식을 증명하는 핵심 코드다.",
+      "social_proof": "",
+      "depth": 0.95,
+      "image": "https://www.artinsight.co.kr/data/tmp/2612/20261201230521_nscnyqad.jpg",
+      "pub_date": "2026-12-03T08:00:00.000000"
+    },
+    {
+      "title": "도쿄 신오쿠보의 아파트먼트 호텔 '아리': 간살문으로 완성하는 공간의 가변성",
+      "content": "디자인 투플라이가 도쿄 신오쿠보에 설계한 아파트먼트 호텔 '아리'다. 식탁과 잠자리를 유기적으로 연결하되 간살문을 통해 공간의 표정과 경계를 유연하게 조율하며 여러 사람이 머무는 방식을 입체적으로 풀어냈다.",
+      "url": "https://www.designtwoply.com/works/stay/%eb%8f%84%ec%bf%84-%ec%95%84%ed%8c%8c%ed%8a%b8%eb%a8%bc%ed%8a%b8-%ed%98%b8%ed%85%94-%ec%95%84%eb%a6%ac/?utm_source=rss&utm_medium=rss&utm_campaign=%25eb%258f%2584%25ec%25bf%2584-%25ec%2595%2584%25ed%258c%258c%25ed%258a%25b8%25eb%25a8%25bc%25ed%258a%25b8-%25ed%2598%25b8%25ed%2585%2594-%25ec%2595%2584%25eb%25a6%25ac",
+      "source": "Design Twoply",
+      "domain": "Korean Code",
+      "category": "리뷰",
+      "creator_name": "디자인 투플라이",
+      "creator_insight": "전통적인 간살문의 요소를 현대적 숙박 공간에 이식해 물리적 경계와 소통의 밀도를 동시에 제어한다.",
+      "tags": [
+        "유틸리티 미학",
+        "노스탤지어 재맥락화"
+      ],
+      "execution_techniques": [
+        "Sliding Louver Doors",
+        "Multi-Level Spatial Layout"
+      ],
+      "why": "국내 디자인 스튜디오가 해외 공간 프로젝트에서 보여주는 뛰어난 감각과 구조적 기획력을 보여준다.",
+      "social_proof": "",
+      "depth": 0.9,
+      "image": "https://www.designtwoply.com/wp-content/uploads/2026/11/228.jpg",
+      "pub_date": "2026-12-03T08:00:00.000000"
+    }
+  ],
+  "popcorn": [
+    {
+      "title": "모로코 필름메이커 Meriem Sakrouhi의 비메오 스태프픽스 단편 'Mon Taxi'",
+      "content": "매일 전화하던 아버지가 사라진 후 목소리가 향하는 곳을 좇는 모로코 Filmmaker의 지극히 사적이고도 시적인 자취를 담은 단편 영상.",
+      "url": "https://vimeo.com/channels/staffpicks/1251542905",
+      "source": "Vimeo",
+      "domain": "POPCORN",
+      "category": "스낵/바이럴",
+      "tags": [
+        "단편영화",
+        "비메이스태프픽"
+      ],
+      "why": "1인칭 시점의 내러티브가 주는 감정적 타격을 영상 언어로 어떻게 번역할지 보여주는 훌륭한 스낵 레퍼런스.",
+      "depth": 0.5,
+      "image": "https://i.vimeocdn.com/video/2232441036-12d8b9864c1c18b99b49a3f9ef3f3f3980d12a33a0e35ce7fa1666996de51041-d_960?region=us",
+      "pub_date": "2026-12-03T08:00:00.000000"
+    },
+    {
+      "title": "에이전트와의 올바른 대화를 위한 가이드 'Agentiquette'",
+      "content": "AI 에이전트와 일할 때 지켜야 할 더 나은 에티켓과 프롬프트 작업의 효율을 극대화하는 규칙을 정리한 프론트엔드 개발 리소스.",
+      "url": "https://www.agentiquette.dev/",
+      "source": "Sidebar.io",
+      "domain": "POPCORN",
+      "category": "스낵/바이럴",
+      "tags": [
+        "AI에이전트",
+        "디지털워크플로우"
+      ],
+      "why": "AI 도구를 다루는 크리에이터들이 실무에서 즉시 써먹을 수 있는 유쾌하고 실용적인 지침서.",
+      "depth": 0.5,
+      "image": "https://www.agentiquette.dev/opengraph-image.png",
+      "pub_date": "2026-12-03T08:00:00.000000"
+    }
+  ],
+  "macro_keywords": [
+    {
+      "word": "안티-AI 미학",
+      "is_hot": true
+    },
+    {
+      "word": "디지털 물성 회복",
+      "is_hot": true
+    },
+    {
+      "word": "노스탤지어 재맥락화",
+      "is_hot": true
+    },
+    {
+      "word": "자학적 진정성 마케팅",
+      "is_hot": true
+    },
+    {
+      "word": "유틸리티 미학",
+      "is_hot": false
+    },
+    {
+      "word": "휴먼 크래프트",
+      "is_hot": true
+    },
+    {
+      "word": "아날로그 브랜딩",
+      "is_hot": true
+    },
+    {
+      "word": "구조적 해체주의",
+      "is_hot": false
+    }
+  ]
+}
