@@ -731,5 +731,10 @@
     "name": "Codrops",
     "url": "https://tympanus.net/codrops/feed/",
     "category": "UIUX"
+  },
+  {
+    "name": "Logo Design Love",
+    "url": "https://www.logodesignlove.com/feed/",
+    "category": "BRANDING"
   }
 ]
