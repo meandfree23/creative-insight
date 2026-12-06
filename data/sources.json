@@ -721,5 +721,15 @@
     "name": "Nielsen Norman Group",
     "url": "https://www.nngroup.com/feed/rss/",
     "category": "UIUX"
+  },
+  {
+    "name": "UX Movement",
+    "url": "https://uxmovement.com/feed/",
+    "category": "UIUX"
+  },
+  {
+    "name": "Codrops",
+    "url": "https://tympanus.net/codrops/feed/",
+    "category": "UIUX"
   }
 ]
