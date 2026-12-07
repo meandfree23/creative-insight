@@ -1,0 +1,364 @@
+{
+  "date": "2026-12-07",
+  "focusQ": "Agent's Thought: 뻔하고 매끄러운 30초 TVC는 죽었다. 숏폼 피드를 점령한 마이크로 드라마부터 창작의 고통을 이단적 종교 의식으로 조명하는 브랜드 필름까지, 관객의 시선을 잡는 것은 정제된 알고리즘이 아닌 거친 인간적 집착이다. 시각적 날카로움이 빠진 매끈함은 시장에서 즉시 거절당한다.",
+  "creator_message": "큐레이터의 메시지: 인공지능이 1초 만에 템플릿을 토해내는 시대에 창작자가 스스로를 증명할 유일한 무기는 기괴할 정도의 디테일과 집착이다. D&AD가 크리에이티브의 괴로움을 컬트적 미학으로 포장하고, 유통 브랜드들이 숏폼 픽션 연출에 사활을 거는 이유를 꿰뚫어 보라.",
+  "session": {
+    "timestamp": "2026-12-07T01:41:39.904698",
+    "considered": 44,
+    "selected": 12
+  },
+  "topPicks": [
+    {
+      "title": "D&AD x 디자인 브릿지: 창작의 집착과 고통을 컬트 미학으로 승화시킨 브랜드 필름",
+      "content": "NYC 브랜드 디자인 에이전시 디자인 브릿지 앤 파트너스가 D&AD 2027 어워즈를 위해 제작한 브랜드 필름은 창작 과정을 비밀스러운 사이비 교단에 비유하며 비이성적 집착을 시각화했다. 제작진은 실제 디자인 팀원들을 직접 촬영하고 작업 현장의 실물 소음을 사운드트랙으로 재조합해 현실적이고 거친 질감을 만들어냈다.",
+      "url": "https://www.stashmedia.tv/dad-design-bridge-and-partners-prove-creativity-is-alive/",
+      "source": "Stash Media",
+      "domain": "Cinema & Narrative",
+      "category": "리뷰",
+      "creator_name": "Emma Follet, Sam Hall (Design Bridge and Partners)",
+      "creator_insight": "매끈한 완성도 대신 창작자의 편집증적 작업 과정과 노이즈를 미학적 장치로 전환하여 이단적 종교의 의식처럼 연출함.",
+      "tags": [
+        "디지털 물성 회복",
+        "브랜드필름",
+        "모션디렉팅"
+      ],
+      "execution_techniques": [
+        "Raw Texture Motion",
+        "Cult Aesthetics Framing"
+      ],
+      "why": "뻔한 찬사 일색의 어워드 홍보를 탈피해 창작자의 고통과 왜곡된 열정을 하드코어한 텍스처로 연출하는 날카로운 시각적 기획력을 배울 수 있다.",
+      "social_proof": "",
+      "depth": 0.95,
+      "image": "http://www.stashmedia.tv/wp-content/uploads/DAD-Branding-and-2027-Awards-Jury-Announcement-by-Design-Bridge-and-Partners-STASH-MAGAZINE6-1920x1080.jpg",
+      "pub_date": "2026-12-07T08:00:00.000000"
+    },
+    {
+      "title": "크리스마스 TVC의 몰락: 숏폼 피드를 점령한 브랜드들의 '마이크로 드라마' 연쇄 기획",
+      "content": "크록스, 앤트로폴로지, 슈퍼드러그 등 13개 이상 글로벌 브랜드가 연말 시즌을 맞아 30초 TV 광고 대신 5부작 미니 웹시리즈 형태의 마이크로 드라마 마케팅을 전면 도입했다. 앤트로폴로지는 코미디언 푸자 트리파티와 협업해 파티가 꼬이는 에피소드를 숏폼 드라마 형태로 구성하고 제품을 서사 속에 자연스럽게 녹여냈다.",
+      "url": "https://digiday.com/marketing/future-of-marketing-briefing-brands-are-using-christmas-to-pilot-microdramas/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss",
+      "source": "Digiday",
+      "domain": "Marketing & Brand",
+      "category": "분석",
+      "creator_name": "Barbra Sainsurin, Pooja Tripathi",
+      "creator_insight": "브랜디드 콘텐츠를 단순 상품 노출이 아닌 스킵 불가능한 연재형 엔터테인먼트 서사로 전환해 유저의 체류 시간을 강제함.",
+      "tags": [
+        "마이크로 드라마 마케팅",
+        "브랜드전략",
+        "숏폼콘텐츠"
+      ],
+      "execution_techniques": [
+        "Episodic Storytelling",
+        "Social Micro-Fiction"
+      ],
+      "why": "전통적 매체 집행의 효용성이 저하된 시점에서 소비자의 자발적 시청을 유도하는 숏폼 픽션 연출 마케팅의 구체적 구조를 시사한다.",
+      "social_proof": "",
+      "depth": 0.93,
+      "image": "https://digiday.com/wp-content/uploads/sites/3/2026/08/creators-business-digiday.png",
+      "pub_date": "2026-12-07T08:00:00.000000"
+    },
+    {
+      "title": "디타 본 티즈 x 모나키: 1950년대 권태로운 주부의 욕망을 담은 관능적 스펙타클",
+      "content": "감독 로이 라즈는 일렉트로닉 듀오 모나키의 싱글 'Disintegration' 뮤직비디오에서 디타 본 티즈를 1950년대의 가식적인 일상 속에 갇힌 주부로 연출했다. 건조한 가정 공간과 이스라엘 바트셰바 댄스 컴퍼니의 과감한 현대무용 군무를 대조시켜 억눌린 무의식의 환상을 강렬한 비주얼 씬으로 구축했다.",
+      "url": "https://www.nowness.com/films/monarchy-x-dita-von-teese/",
+      "source": "NOWNESS",
+      "domain": "Cinema & Narrative",
+      "category": "리뷰",
+      "creator_name": "Roy Raz",
+      "creator_insight": "미니멀한 실내 배경과 정교하게 세팅된 버클레스크 의상, 그리고 역동적인 댄스 미학의 결합을 통해 상반된 감정을 한 앵글에 담음.",
+      "tags": [
+        "안티-AI 미학",
+        "미장센디렉팅",
+        "뮤직비디오"
+      ],
+      "execution_techniques": [
+        "Surreal Choreography",
+        "Retro Mid-Century Framing"
+      ],
+      "why": "공간의 정적인 분위기와 무용수들의 폭발적인 미장센을 교차시켜 시각적 긴장감을 연출하는 프레이밍 기술을 가늠할 수 있다.",
+      "social_proof": "",
+      "depth": 0.94,
+      "image": "https://www.nowness.com/media/ns2h0nsa/os7lc1htqjsqqflihd5a_1d0815f7-7895-4e8d-b762-239e683cf8d3.jpg",
+      "pub_date": "2026-12-07T08:00:00.000000"
+    },
+    {
+      "title": "오픈서베이 GLP-1 다이어트 트렌드 분석: 단백질 음료 신제품 기획과 페르소나 검증",
+      "content": "오픈서베이가 GLP-1 비만 치료제 이용자들의 식습관 변화 데이터를 바탕으로 출근길 간편 단백질 음료 컨셉을 기획하고 합성 페르소나 인터뷰로 검증했다. GLP-1 이용자의 65.9%가 단백질 섭취를 의식한다는 점에 착안, 묽은 제형과 전면 단백질 함량(g) 직관 표기를 핵심 셀링 포인트로 도출했다.",
+      "url": "https://blog.opensurvey.co.kr/article/glp-1-2026-1/",
+      "source": "오픈서베이 블로그",
+      "domain": "Korean Code",
+      "category": "분석",
+      "creator_name": "오픈서베이 데이터스페이스 팀",
+      "creator_insight": "섭식 욕구가 저하된 타깃의 미세한 심리 변화를 정밀한 소비자 데이터와 페르소나 프롬프팅으로 제품 규격으로 환원함.",
+      "tags": [
+        "Korean Code",
+        "소비자트렌드",
+        "제품기획"
+      ],
+      "execution_techniques": [
+        "Data-Driven Product Architecture",
+        "Synthetic Persona Testing"
+      ],
+      "why": "마이크로 트렌드 지표를 실제 제품의 포장 그래픽, 용량, 가격 정책 등 구체적인 상업 기획으로 구현하는 타깃팅 정밀성을 보여준다.",
+      "social_proof": "",
+      "depth": 0.92,
+      "image": "https://blog.opensurvey.co.kr/wp-content/uploads/2026/12/26_thumbnail_article_14.png",
+      "pub_date": "2026-12-07T08:00:00.000000"
+    },
+    {
+      "title": "스릭슨 x 매너스 골프: 잃어버린 스윙을 찾아 나서는 잔혹동화 콘셉트의 컬래버레이션",
+      "content": "고성능 골프 브랜드 스릭슨과 빈티지 라이프스타일 브랜드 매너스가 한정판 ZXi5+ 아이언 및 의류 컬렉션 출시를 맞아 현대적 잔혹동화 형식의 캠페인을 공개했다. 자신의 스윙을 잃어버린 골퍼가 무기처럼 조각된 아이언을 통해 정체성을 되찾는 서사를 현대적인 비주얼 우화로 풀어냈다.",
+      "url": "https://hypebeast.kr/2026/12/srixon-manors-golf-the-lost-swing-equipment-apparel-collaboration-release-info",
+      "source": "Hypebeast Korea",
+      "domain": "Korean Code",
+      "category": "리뷰",
+      "creator_name": "스릭슨 & 매너스 골프 크리에이티브 팀",
+      "creator_insight": "단순한 제품 기능 강조를 넘어 잔혹동화 모티프의 서사적 세계관을 주입하여 하드웨어 골프 장비에 서사적 가치를 부여함.",
+      "tags": [
+        "Korean Code",
+        "아날로그 브랜딩",
+        "캠페인디렉팅"
+      ],
+      "execution_techniques": [
+        "Modern Folktale Campaign",
+        "High-Performance Heritage"
+      ],
+      "why": "스포츠 기어 브랜딩에서 잔혹동화적 스토리텔링과 패션 룩북 스타일을 접목해 브랜드의 상업적 아우라를 높이는 훌륭한 예시다.",
+      "social_proof": "",
+      "depth": 0.9,
+      "image": "https://image-cdn.hypb.st/https%3A%2F%2Fkr.hypebeast.com%2Ffiles%2F2026%2F12%2Fsrixon-manors-golf-the-lost-swing-equipment-apparel-collaboration-release-info-000.jpg?w=800&cbr=1&q=90&fit=max",
+      "pub_date": "2026-12-07T08:00:00.000000"
+    },
+    {
+      "title": "독립영화 '지우러 가는 길': 책임의 무게와 사회적 통념을 파헤치는 단호한 시선",
+      "content": "영화 '지우러 가는 길'은 임신이라는 예기치 않은 선택의 기로에 선 윤지와 경선의 고군분투를 통해 날카로운 현실을 비춘다. 무책임한 낭만주의나 가벼운 동정을 배제하고, 인물들이 자신의 선택에 대한 책임을 다하려는 과정을 서늘하면서도 담담한 톤앤매너로 담아냈다.",
+      "url": "https://www.artinsight.co.kr/news/view.php?no=83645",
+      "source": "Art Insight",
+      "domain": "Korean Code",
+      "category": "리뷰",
+      "creator_name": "윤지혜",
+      "creator_insight": "감정적 과장 없이 건조한 카메라 앵글과 단정한 대사 톤으로 인물의 절박함과 개인의 책임이라는 주제를 서늘하게 묘사.",
+      "tags": [
+        "Korean Code",
+        "인디시네마",
+        "서사디렉팅"
+      ],
+      "execution_techniques": [
+        "Restrained Realism",
+        "Cold Color Palette"
+      ],
+      "why": "자극적인 신파를 배제하고 현실적인 갈등과 서사를 절제된 연출 톤으로 이끌어가는 연출적 절제미를 학습할 수 있다.",
+      "social_proof": "",
+      "depth": 0.89,
+      "image": "https://www.artinsight.co.kr/data/tmp/2612/20261206164416_vzntwpzk.jpg",
+      "pub_date": "2026-12-07T08:00:00.000000"
+    },
+    {
+      "title": "symbools: 1970년대 로고 디자인 클래식을 AI 베지어 트레이싱으로 복원한 디지털 아카이브",
+      "content": "디자이너 케빈 아디티야가 이가라시 쿠와야마의 명저 'Trademarks & Symbols' 속 구식 스캔본 로고들을 고화질 SVG 그래픽으로 자동 보정해 아카이빙하는 웹사이트 'symbools'를 구축했다. 곡면 보정 알고리즘과 LLM 기반 오류 검수를 결합해 유실되어 가던 기하학적 엠블럼 텍스트들을 디지털 물성으로 되살려냈다.",
+      "url": "https://www.logodesignlove.com/symbools",
+      "source": "Logo Design Love",
+      "domain": "Design & Space",
+      "category": "리뷰",
+      "creator_name": "Kelvin Adithya",
+      "creator_insight": "낡은 인쇄 매체의 질감과 왜곡을 데이터 보정 기술과 디자이너의 가공된 눈으로 재해석해 오픈소스 디자인 자산으로 리디자인.",
+      "tags": [
+        "디지털 물성 회복",
+        "노스탤지어 재맥락화",
+        "그래픽디자인"
+      ],
+      "execution_techniques": [
+        "AI-Assisted Vector Tracing",
+        "Archive Digitization"
+      ],
+      "why": "수동 아카이빙의 한계를 기술적 툴링으로 극복하면서 레트로 그래픽 자산을 세련되게 디지털 재맥락화하는 방식을 제안한다.",
+      "social_proof": "",
+      "depth": 0.91,
+      "image": "https://www.logodesignlove.com/wp-content/uploads/2026/10/symbools-02.jpg",
+      "pub_date": "2026-12-07T08:00:00.000000"
+    },
+    {
+      "title": "빅게임과 홀리데이 광고의 셀러브리티 과용: 파괴적 브랜딩인가, 마케팅 예산의 낭비인가",
+      "content": "이번 홀리데이 시즌 세스 로건, 나홀로 집에의 매컬리 컬킨 등 톱 셀럽들이 무더기로 광고에 투입되었으나, 과도한 셀럽 의존도가 오히려 브랜드 메시지를 희석시킨다는 마케팅 전문가들의 경고가 잇따르고 있다. 동시다발적인 인물 기용이 소비자 피로도를 높이고 고유한 브랜드 자산을 차별화하는 데 실패한다는 지적이다.",
+      "url": "https://www.campaignlive.com/article/celebrities-command-holiday-big-game-ads-gift-fumble/1976721",
+      "source": "Campaign Live",
+      "domain": "Marketing & Brand",
+      "category": "분석",
+      "creator_name": "Meredith Diehn, Katie Dyer",
+      "creator_insight": "빅네임의 인지도에 의존하는 안일한 기획을 자제하고 브랜딩의 뼈대가 되는 메시지 본질과 파괴적 기획을 최우선으로 검증.",
+      "tags": [
+        "자학적 진정성 마케팅",
+        "브랜드전략",
+        "캠페인기획"
+      ],
+      "execution_techniques": [
+        "Celebrity Fatigue Analysis",
+        "Brand Identity Audit"
+      ],
+      "why": "막대한 자본을 투입하고도 기억에 남지 않는 고비용 셀럽 캠페인의 허점을 지적하고, 자사 고유의 톤앤매너 수립이 왜 중요한지 경각심을 준다.",
+      "social_proof": "",
+      "depth": 0.88,
+      "image": "https://cached.imagescaler.hbpl.co.uk/resize/scaleHeight/150/cached.offlinehbpl.hbpl.co.uk/news/SUC/celebrity-campaign-collage-UWP-CUS.jpg",
+      "pub_date": "2026-12-07T08:00:00.000000"
+    },
+    {
+      "title": "서예 글씨체와 깊은 수심의 그라데이션이 만난 칵테일 바 'Grotto' 컨셉 브랜딩",
+      "content": "앙제 기반의 브랜딩 디자이너 사라 가보가 기획한 칵테일 바 'Grotto'의 가상 비주얼 아이덴티티는 자유롭게 휘어지는 화려한 서예풍 로고타입과 절제된 셰리프 체의 강렬한 대비를 보여준다. 청록색 그러데이션과 미세한 재질감이 살아있는 종이 텍스처를 활용해 차분하면서도 몰입감 있는 그래픽 시스템을 완성했다.",
+      "url": "https://mindsparklemag.com/designs/looping-calligraphy-meets-deep-water-gradients-in-grottos-cocktail-bar-concept",
+      "source": "Mindsparkle Mag",
+      "domain": "Design & Space",
+      "category": "리뷰",
+      "creator_name": "Sarah Gaveau (Libra Studio)",
+      "creator_insight": "필사체의 클래식한 유기적 라인과 정교한 인쇄 텍스처를 조합하여 미스티한 감성의 하이엔드 수공예 브랜드 질감을 구현.",
+      "tags": [
+        "휴먼 크래프트",
+        "브랜드아이덴티티",
+        "타이포그래피"
+      ],
+      "execution_techniques": [
+        "Calligraphic Contrast",
+        "Deep Water Gradient Layout"
+      ],
+      "why": "브랜딩에서 시각적 대비를 통해 공간의 격조와 브랜드의 아날로그적 분위기를 극대화하는 디테일을 전달한다.",
+      "social_proof": "",
+      "depth": 0.9,
+      "image": "https://mindsparklemag.com/storage/media/33867/Group-427320832.jpg",
+      "pub_date": "2026-12-07T08:00:00.000000"
+    },
+    {
+      "title": "브루탈리즘 스틸과 17세기 호롤로지 메커니즘의 결합: 파파 워치 'Vuelte'",
+      "content": "뉴욕의 독립 시계 브랜드 파파 워치가 접힌 스틸의 거친 형태감과 17세기 시계 공학인 원더링 아워 아퍼처 컴플리케이션을 결합한 38mm 시계 'Vuelte'를 100개 한정으로 선보였다. 초슬림 8.8mm 케이스와 미요타 9039 오토매틱 무브먼트, 그리고 반달 모양 크리스털 컷아웃 디테일로 파격적인 조형미를 완성했다.",
+      "url": "https://coolhunting.com/buy/vuelte-watch/",
+      "source": "coolhunting.com",
+      "domain": "Design & Space",
+      "category": "리뷰",
+      "creator_name": "Joshua Rose-Blank",
+      "creator_insight": "과거의 기술적 메커니즘을 현대 브루탈리즘 메탈 조형과 결합하여 시계 다이얼의 시각적 인터페이스를 재구성함.",
+      "tags": [
+        "구조적 해체주의",
+        "제품디자인",
+        "하드웨어미학"
+      ],
+      "execution_techniques": [
+        "Brutalist Steel Folding",
+        "Horological Complication Reinterpretation"
+      ],
+      "why": "전통적 제품 구조를 해체하고 하드웨어 디자인에 묵직한 미학적 입체감을 부여하는 디자이너의 집요한 조형 감각을 확인할 수 있다.",
+      "social_proof": "",
+      "depth": 0.91,
+      "image": "https://coolhunting.com/wp-content/uploads/2026/12/vuelterender_4_86e590b4-15bc-4c01-a91b-d8b3994ad7d5_960x960_crop_center-768x768.jpg",
+      "pub_date": "2026-12-07T08:00:00.000000"
+    },
+    {
+      "title": "트라우마와 입양의 부재를 재현하다: 레이첼 타파잔 감독의 다큐멘터리 'Something Familiar'",
+      "content": "BIFA 3개 부문에 노미네이트된 레이첼 타파잔 감독의 데뷔작 'Something Familiar'는 입양과 생모에 대한 트라우마를 물리적·감정적으로 추적하는 하이브리드 다큐멘터리다. 감독은 실제 친모 대신 배우들을 가상으로 캐스팅해 연출된 장면을 삽입함으로써 사실적 기록을 넘어 주관적 진실의 깊이를 시각적 용기에 담았다.",
+      "url": "https://directorsnotes.com/2026/12/05/rachel-taparjan-something-familiar/",
+      "source": "Directors Notes",
+      "domain": "Cinema & Narrative",
+      "category": "리뷰",
+      "creator_name": "Rachel Taparjan",
+      "creator_insight": "팩트 중심의 기록 다큐멘터리에 연극적 재현 기법을 기하학적으로 배치해 감정의 픽션을 극대화함.",
+      "tags": [
+        "하이브리드다큐",
+        "연출디렉팅",
+        "시네마틱서사"
+      ],
+      "execution_techniques": [
+        "Staged Re-enactment",
+        "Subjective Narrative Container"
+      ],
+      "why": "허구와 사실의 경계를 무너뜨려 시청자의 감정적 공명을 끌어올리는 서사 연출법을 보여준다.",
+      "social_proof": "",
+      "depth": 0.93,
+      "image": "https://directorsnotes.com/wp-content/uploads/2026/12/something_familiar_10.jpg",
+      "pub_date": "2026-12-07T08:00:00.000000"
+    },
+    {
+      "title": "AI 디자이너 대체론의 환상: UI/UX 맥락 파악과 예외 처리에 실패하는 자동화의 한계",
+      "content": "스탠퍼드 연구 사례를 인용해 AI 디자인 시스템 감사 도구가 흰색 바탕에 흰색 글씨 링크처럼 결정적인 UI 에러를 놓치는 치명적 한계를 밝혀낸다. 단순 화면 생성은 자동화할 수 있지만, 유저의 탈퇴 원인을 파악하고 정밀한 컨텍스트를 다듬는 인간 디자이너의 감각은 대체 불가능하다는 점을 역설한다.",
+      "url": "https://uxdesign.cc/the-designer-you-cant-afford-to-cut-fee56bbb4beb?source=rss----138adf9c44c---4",
+      "source": "UX Collective",
+      "domain": "Design & Space",
+      "category": "분석",
+      "creator_name": "UX Collective Editorial",
+      "creator_insight": "템플릿화된 AI 도구가 놓치는 에지 케이스와 시각적 맥락 검증에서 디자이너 본연의 직관적 안목을 강조함.",
+      "tags": [
+        "안티-AI 미학",
+        "UIUX디자인",
+        "디자인비평"
+      ],
+      "execution_techniques": [
+        "Contextual Heuristic Audit",
+        "Edge-Case Verification"
+      ],
+      "why": "AI 도구의 부상 속에서 창작자가 경쟁력을 갖기 위해 필요한 디테일 감수성과 상황 맥락적 안목의 중요성을 명쾌하게 정리해준다.",
+      "social_proof": "",
+      "depth": 0.92,
+      "image": "https://cdn-images-1.medium.com/max/1024/1*h948qUu4__OuecFDOpb5vA.jpeg",
+      "pub_date": "2026-12-07T08:00:00.000000"
+    }
+  ],
+  "popcorn": [
+    {
+      "title": "AI에 대체당하는 아저씨들의 유쾌한 반란: 모의 다큐멘터리 Short 'We Were Here'",
+      "content": "인도의 한 동네 아저씨들이 자신들을 대체하려는 인공지능에 맞서 황당하고 인간적인 반격을 모의하는 코미디 모의 다큐멘터리.",
+      "url": "https://vimeo.com/channels/staffpicks/1245566075",
+      "source": "Vimeo",
+      "domain": "POPCORN",
+      "category": "스낵/바이럴",
+      "tags": [
+        "모의다큐",
+        "B급위트"
+      ],
+      "why": "인공지능 대체라는 우울한 사회적 주제를 엉뚱하고 유쾌한 인간적 지능으로 뒤집어버리는 B급 위트가 돋보인다.",
+      "depth": 0.5,
+      "image": "https://i.vimeocdn.com/video/2224726418-2a38e5327f00fcf1bcc7988b555b41c57c34602da08181b00224985e2c7527d2-d_960?region=us",
+      "pub_date": "2026-12-07T08:00:00.000000"
+    },
+    {
+      "title": "나비넥타이를 차려입은 하드 치즈: Aristokrat 프레시 패키징",
+      "content": "치즈 조각 형태의 단면 절개선을 신사들의 나비넥타이 아이콘으로 재치 있게 전환한 고급 치즈 패키지 디자인.",
+      "url": "https://retaildesignblog.net/2026/12/01/impact-dresses-aristokrat-premium-cheese-packaging-in-a-bow-tie/",
+      "source": "Retail Design Blog",
+      "domain": "POPCORN",
+      "category": "스낵/바이럴",
+      "tags": [
+        "위트패키징",
+        "그래픽아이디어"
+      ],
+      "why": "직관적이고 거추장스러운 수식 없이 제품 모양 그 자체를 캐릭터 위트로 전환하는 스마트한 위트를 참고하기에 좋다.",
+      "depth": 0.5,
+      "image": "https://retaildesignblog.net/wp-content/uploads/2026/11/aristokrat-04-720x480.jpg",
+      "pub_date": "2026-12-07T08:00:00.000000"
+    }
+  ],
+  "macro_keywords": [
+    {
+      "word": "안티-AI 미학",
+      "is_hot": true
+    },
+    {
+      "word": "디지털 물성 회복",
+      "is_hot": true
+    },
+    {
+      "word": "아날로그 브랜딩",
+      "is_hot": false
+    },
+    {
+      "word": "노스탤지어 재맥락화",
+      "is_hot": false
+    },
+    {
+      "word": "마이크로 드라마 마케팅",
+      "is_hot": true
+    },
+    {
+      "word": "구조적 해체주의",
+      "is_hot": false
+    },
+    {
+      "word": "휴먼 크래프트",
+      "is_hot": true
+    }
+  ]
+}
