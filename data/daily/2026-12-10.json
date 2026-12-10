@@ -1,0 +1,322 @@
+{
+  "date": "2026-12-10",
+  "focusQ": "AI가 생성 렌더링과 자율형 광고 쿼리를 도배하는 시대일수록 브랜드가 쥐어야 할 진짜 자산은 기술이 아닌 디렉터의 고집스러운 편집권이다. 도구의 고도화가 만연할수록 시각 매체는 철저히 의도된 미학적 통제와 데이터 기반의 냉혹한 실용성으로 갈라진다. 기획자는 겉포장된 시스템 명분에 속지 말고 크래프트의 본질적 주도권을 증명해야 한다.",
+  "creator_message": "기술에 영혼을 위임한 기획서만큼 지루한 것은 없다. 유니티가 라이팅 베이킹을 없애고 OpenAI가 에이전트 광고를 밀어붙여도, 결국 판을 바꾸는 것은 '컷'을 외치는 창작자의 시선이다. 뻔한 트렌드 용어 뒤로 숨지 말고 브랜드의 미학적 뼈대를 똑바로 벼려라.",
+  "session": {
+    "timestamp": "2026-12-10T03:49:47.409419",
+    "considered": 44,
+    "selected": 10
+  },
+  "topPicks": [
+    {
+      "title": "메디큐브부터 설화수까지: 2026 홈 뷰티 디바이스와 미용 시술의 시장 재편",
+      "content": "오픈서베이가 발표한 뷰티·시술 트렌드 리포트 2026에 따르면, 홈 뷰티 디바이스 이용자의 37%가 미용 시술을 대체해 기기를 사용하는 것으로 나타났다. 보톡스는 20대 후반과 40대 후반에, 색소치료는 전 연령층에 고르게 분포하며 시술 종류에 따라 연계 소비되는 브랜드 지형이 메디큐브, LG, 설화수 등으로 뚜렷하게 갈리는 양상을 보인다.",
+      "url": "https://blog.opensurvey.co.kr/article/beauty-aesthetics-2026-2/",
+      "source": "오픈서베이 블로그",
+      "domain": "Korean Code",
+      "category": "리뷰",
+      "creator_name": "오픈서베이 데이터 분석 팀",
+      "creator_insight": "소비자는 병원 방문의 번거로움과 통증 비용을 기회비용으로 계산해 디바이스로 이탈한다. 브랜딩은 이제 단순 효능 주장이 아닌 생활 동선과 시술 대체 시나리오를 설계해야 한다.",
+      "tags": [
+        "홈뷰티",
+        "뷰티테크",
+        "소비자데이터",
+        "메디큐브"
+      ],
+      "execution_techniques": [
+        "자학적 진정성 마케팅",
+        "데이터 기반 구조화"
+      ],
+      "why": "의료 시술과 홈케어 사이의 이탈 구간을 타깃팅해 뷰티 디바이스 포지셔닝을 어떻게 설정해야 하는지 보여주는 정밀한 국내 마켓 데이터 레퍼런스다.",
+      "social_proof": "",
+      "depth": 0.95,
+      "image": "https://blog.opensurvey.co.kr/wp-content/uploads/2026/11/26_thumbnail_article_21.png",
+      "pub_date": "2026-12-10T08:00:00.000000"
+    },
+    {
+      "title": "디즈니 X 카이 세나트: 스트리머가 바꾼 레거시 미디어의 마케팅 판도",
+      "content": "디즈니 마블 스튜디오가 팔로워 2천만 명을 보유한 대형 스트리머 카이 세나트와 손잡고 '어벤져스: 둠스데이' 개봉 전 15개 마블 영화를 30시간 이상 라이브스트리밍하는 협업을 단행했다. 저작권 침해로 캡처 영상을 섀도우 밴하던 과거 방식에서 벗어나 YouTube 플랫폼의 방송 제한 시간까지 24시간으로 연장시키며 크리에이터 중심의 거대 이벤트를 구성했다.",
+      "url": "https://digiday.com/media/what-disneys-marvel-movie-deal-with-kai-cenat-could-mean-for-creator-streaming/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss",
+      "source": "Digiday",
+      "domain": "Marketing & Brand",
+      "category": "리뷰",
+      "creator_name": "디즈니 스튜디오 & 나이트 매니지먼트",
+      "creator_insight": "저작권을 무기로 크리에이터를 단속하던 레거시 스튜디오가 마케팅의 주도권을 통째로 스트리머 커뮤니티에 넘기며 팬덤의 동시 집결력을 극대화했다.",
+      "tags": [
+        "크리에이터이코노미",
+        "디즈니",
+        "카이세나트",
+        "마블"
+      ],
+      "execution_techniques": [
+        "GEO 엔터테인먼트",
+        "커뮤니티 코-스트리밍"
+      ],
+      "why": "단순 PPL이나 인플루언서 협찬 수준을 넘어, 레거시 IP 자체가 크리에이터의 미디어 생태계 안으로 파고 들어가는 파격적 타협 전략을 배울 수 있다.",
+      "social_proof": "",
+      "depth": 0.92,
+      "image": "https://digiday.com/wp-content/uploads/sites/3/2024/02/disney-revenue-digiday.jpeg",
+      "pub_date": "2026-12-10T08:00:00.000000"
+    },
+    {
+      "title": "누군가는 여전히 \"컷!\"을 외쳐야 한다: AI 시대 연출자의 절대적 재량권",
+      "content": "기예르모 델 토로 감독의 수공예적 연출관과 OpenAI 지원으로 제작된 애니메이션 'Critterz'의 닉 클레베로프 감독의 시각을 대조하며 AI 시대 연출의 본질을 짚는다. 툴의 자동화 수준과 상관없이 뎁스(Depth)를 결정하고 컷을 외치는 인적 결정권이야말로 시각 예술의 유일한 존립 근거라는 논지를 펼친다.",
+      "url": "https://motionographer.com/2026/12/01/somebody-still-has-to-say-cut/",
+      "source": "Motionographer",
+      "domain": "Cinema & Narrative",
+      "category": "리뷰",
+      "creator_name": "기예르모 델 토로 & 닉 클레베로프",
+      "creator_insight": "AI가 연출의 공정을 99% 단축하더라도, 어떤 컷을 버리고 선택할 것인가에 대한 프레임의 결정권은 절대 기계에 위임될 수 없다.",
+      "tags": [
+        "영상연출",
+        "생성형AI",
+        "크래프트",
+        "애니메이션"
+      ],
+      "execution_techniques": [
+        "안티-AI 미학",
+        "휴먼 크래프트"
+      ],
+      "why": "생성 기술 도입에 목매는 비주얼 디렉터들에게 기술 프레임워크보다 우선시되어야 할 '크리에이티브 통제권'의 가치를 칼날처럼 짚어준다.",
+      "social_proof": "",
+      "depth": 0.96,
+      "image": "https://i0.wp.com/motionographer.com/wp-content/uploads/2026/11/somebody-still-has-to-say-cut-cover.jpg?fit=700%2C394&quality=89&ssl=1",
+      "pub_date": "2026-12-10T08:00:00.000000"
+    },
+    {
+      "title": "타이포그래피로 재해석한 고양이의 무심함: MAOWOO 패키지 디자인",
+      "content": "선젠 기반의 DXD 스튜디오가 반려묘 사료 브랜드 MAOWOO의 한자 브랜드명(毛兀)을 고양이의 무심한 얼굴과 수염 형태의 미니멀 아이콘으로 직관화했다. 과장된 반려묘 사진 대신 굵은 그래픽 라인과 보조 컬러 시스템을 도입해 모던 주거 공간에 자연스럽게 스며드는 패키지 에스테틱을 완성했다.",
+      "url": "https://bpando.org/2026/12/09/welcome-to-the-meowtrix-maowoo-cat-food-packaging/",
+      "source": "BP&O",
+      "domain": "Design & Space",
+      "category": "리뷰",
+      "creator_name": "DXD Studio",
+      "creator_insight": "글자의 조형적 구조를 동물 페르소나와 결합하여 심볼과 서체의 경계를 허물고, 주거 인테리어 오브제로서의 가치를 패키지에 부여했다.",
+      "tags": [
+        "패키지디자인",
+        "타이포그래피",
+        "브랜드아이덴티티",
+        "DXD스튜디오"
+      ],
+      "execution_techniques": [
+        "구조적 해체주의",
+        "아날로그 브랜딩"
+      ],
+      "why": "뻔한 펫 푸드 패키징의 클리셰를 기하학적 타이포그래피 하나로 완전히 해체하고 세련된 라이프스타일 오브제로 전환시킨 훌륭한 레퍼런스다.",
+      "social_proof": "",
+      "depth": 0.9,
+      "image": "https://bpando.org/wp-content/uploads/maowoo-cat-food-packaging-dxd-studio-bpo-review-cat-box-1024x683.jpg",
+      "pub_date": "2026-12-10T08:00:00.000000"
+    },
+    {
+      "title": "에이전트가 스스로 쿼리를 작성하는 시대: OpenAI의 광고 비즈니스 구조화",
+      "content": "OpenAI가 ChatGPT 비즈니스 허브를 론칭하며 기업들이 자격 인증을 거쳐 에이전트 인터렉션을 제어할 수 있는 구조를 구축했다. 검색 쿼리를 스스로 생성하는 AI 에이전트 엔진에 광고 수익 모델을 결합하려는 움직임 속에서 퍼블리셔와 브랜드가 겪는 퍼스트 파티 데이터 파급력을 세밀하게 지적한다.",
+      "url": "https://www.adweek.com/media/read-all-of-adweeks-openai-coverage-from-2026/",
+      "source": "Adweek",
+      "domain": "Marketing & Brand",
+      "category": "리뷰",
+      "creator_name": "Vijaye Raji (OpenAI CTO)",
+      "creator_insight": "키워드 입찰 중심의 기존 검색 광고에서 벗어나, AI 에이전트의 맥락 해석과 데이터 쿼리 생성 방식에 브랜드 정보를 주입하는 매커니즘이 시작되었다.",
+      "tags": [
+        "OpenAI",
+        "AI광고",
+        "애드테크",
+        "데이터마케팅"
+      ],
+      "execution_techniques": [
+        "스텔스 브랜딩",
+        "데이터 기반 구조화"
+      ],
+      "why": "검색엔진 최적화(SEO)를 넘어 'AI 에이전트 최적화(AIO)'로 마케팅 판도가 이동하는 지점을 가장 선제적으로 포착한 비즈니스 데이터다.",
+      "social_proof": "",
+      "depth": 0.91,
+      "image": "https://static-www.adweek.com/wp-content/uploads/2026/12/GettyImages-2224154485.jpg?w=600&h=315&crop=1",
+      "pub_date": "2026-12-10T08:00:00.000000"
+    },
+    {
+      "title": "웹 인터페이스 자체가 서체 박물관: 그리리 타입의 디지털 리뉴얼",
+      "content": "스위스 폰트 파운드리 그리리 타입(Grilli Type)이 인터랙티브 쇼케이스와 커머스가 결합된 자체 웹사이트를 선보였다. 가위 모션으로 리본을 끊는 상징적 오프닝과 함께 'GT Mechanik' 서체의 모노스페이스 카운터를 민트 및 핑크 인터페이스로 시각화해 폰트의 물리적 물성을 디지털 화면 위에 구현했다.",
+      "url": "https://mindsparklemag.com/website/grilli-type",
+      "source": "Mindsparkle Mag",
+      "domain": "Design & Space",
+      "category": "리뷰",
+      "creator_name": "Grilli Type In-House Team",
+      "creator_insight": "정적인 서체 표본집(Specimen)을 동적인 UI 반응과 인터랙션으로 변환해 구매 결정과 미학적 체험이 동시에 이루어지도록 설계했다.",
+      "tags": [
+        "타이포그래피",
+        "웹디자인",
+        "스위스디자인",
+        "인터랙션"
+      ],
+      "execution_techniques": [
+        "디지털 물성 회복",
+        "감성적 모듈화"
+      ],
+      "why": "포트폴리오와 e-커머스 사이에서 갈팡질팡하는 브랜드 웹사이트에 유치하지 않으면서도 압도적인 미학적 몰입감을 부여하는 인터페이스 설계 기준을 보여준다.",
+      "social_proof": "",
+      "depth": 0.89,
+      "image": "https://mindsparklemag.com/storage/media/33984/grilli-type-swiss-type-foundry-website-grand-opening-homepage-mindsparkle-mag-1.jpg",
+      "pub_date": "2026-12-10T08:00:00.000000"
+    },
+    {
+      "title": "스마트폰 카메라로 조형한 400년 뒤의 상실: 모큐멘터리 <Belhem>",
+      "content": "400년 후 잔혹주의 디스토피아 도시를 배경으로 형의 실종을 추적하는 소년의 시선을 담은 단편 영화 <Belhem>. 연출자는 실제 지역 주민인 비전문 배우와 스마트폰 및 상용 소비재 카메라만을 활용해 다큐멘터리와 픽션의 경계를 지우며 실제 상실과 기억의 정서를 서늘하게 담아냈다.",
+      "url": "https://filmshortage.com/dailyshortpicks/belhem/",
+      "source": "Film Shortage",
+      "domain": "Cinema & Narrative",
+      "category": "리뷰",
+      "creator_name": "Idi & Local Community Filmmakers",
+      "creator_insight": "고가의 로케이션과 CG 세트 대신 미학적으로 절제된 로파이(Lo-fi) 장비와 날것의 비전문 배우 표현력을 결합해 SF 장르의 현실성을 획득했다.",
+      "tags": [
+        "단편영화",
+        "모큐멘터리",
+        "인디시네마",
+        "로파이"
+      ],
+      "execution_techniques": [
+        "휴먼 크래프트",
+        "노스탤지어 재맥락화"
+      ],
+      "why": "거대 자본의 VFX에 의존하지 않고 텍스처와 카메라 장비의 한계를 미학적 무기로 돌려세운 연출적 묘수를 감상할 수 있다.",
+      "social_proof": "",
+      "depth": 0.88,
+      "image": "https://filmshortage.com/wp-content/uploads/2026/12/shortpicks-belhem.jpg",
+      "pub_date": "2026-12-10T08:00:00.000000"
+    },
+    {
+      "title": "자율주행 에어스트림의 환상: 브랜드가 미디어를 점유하는 기회주의적 스토리텔링",
+      "content": "일론 머스크가 주주총회에서 언급한 '자율주행 캠핑 에어스트림' 구상에 대해 95년 역사의 에어스트림(Airstream) 브랜드가 공식 SNS를 통해 즉각 응답하며 이슈를 점유했다. 자율주행 기술의 현실적 한계에도 불구하고 두 클래식/테크 브랜드 간의 유희적 티키타카가 미디어 바이럴을 끌어낸 케이스다.",
+      "url": "https://www.fastcompany.com/91655148/elon-musks-best-idea-in-decades-an-airstream-that-drives-itself?partner=rss&utm_source=rss&utm_medium=feed&utm_campaign=rss+fastcompany&utm_content=rss",
+      "source": "Fast Company",
+      "domain": "Marketing & Brand",
+      "category": "리뷰",
+      "creator_name": "Tesla & Airstream Creative Marketing Team",
+      "creator_insight": "타 브랜드 리더의 우발적 발언을 놓치지 않고 90년 유산 브랜드의 입화로 재가공하여 미디어 유입을 공짜로 끌어오는 스팟성 바이럴 전략.",
+      "tags": [
+        "브랜드스토리텔링",
+        "테슬라",
+        "에어스트림",
+        "바이럴마케팅"
+      ],
+      "execution_techniques": [
+        "자학적 진정성 마케팅",
+        "노스탤지어 재맥락화"
+      ],
+      "why": "제품 개발 이전 단계에서 미디어 화제성을 낚아채는 올드 브랜드의 기발한 팝컬처 개입 방식을 참고할 만하다.",
+      "social_proof": "",
+      "depth": 0.85,
+      "image": "https://images.fastcompany.com/image/upload/w_1280,q_auto,f_auto,fl_lossy/f_webp,q_auto,c_fit/wp-cms-2/2026/12/p-1-91655148-tesla-airstream.jpg",
+      "pub_date": "2026-12-10T08:00:00.000000"
+    },
+    {
+      "title": "정신증의 환각을 시각과 사운드 아키텍처로 번역하다: 단편 영화 <Yo-Yo>",
+      "content": "이란 출신 감독 모하마드레자 메이카니의 단편 <Yo-Yo>는 개인적 정신증 체험을 사막의 조용한 고요함과 대비되는 감각적 사운드 디자인으로 구현했다. 정교하게 설계된 서스펜스 사운드와 주황빛 사막 미장센을 통해 환각의 공포를 내면의 평화와 결합시키는 미학적 시도를 선보인다.",
+      "url": "https://www.nowness.com/films/yo-yo-mohammadreza-mayghani/",
+      "source": "NOWNESS",
+      "domain": "Cinema & Narrative",
+      "category": "리뷰",
+      "creator_name": "Mohammadreza Mayghani",
+      "creator_insight": "추상적인 내면의 고통과 노이즈를 요요(Yo-Yo)라는 아날로그 장난감 오브제와 오디오 믹싱으로 실체화했다.",
+      "tags": [
+        "NOWNESS",
+        "사운드디자인",
+        "미장센",
+        "단편영화"
+      ],
+      "execution_techniques": [
+        "구조적 해체주의",
+        "디지털 물성 회복"
+      ],
+      "why": "언어로 설명하기 불가능한 감각적 혼란을 청각적 공간감과 오브제 연출로 치환하는 감각 추출법을 공부할 수 있다.",
+      "social_proof": "",
+      "depth": 0.93,
+      "image": "https://www.nowness.com/media/ot0dy4kn/yoyo-still-4.png",
+      "pub_date": "2026-12-10T08:00:00.000000"
+    },
+    {
+      "title": "베이킹 없는 실시간 간접광 구현: 유니티 6.7 LTS가 가져온 렌더링 파이프라인의 격변",
+      "content": "유니티 엔진이 6.7 LTS 버전을 공개하며 URP(Universal Render Pipeline) 환경에서 라이트맵 베이킹이나 별도의 UV 작업 없이 실시간 바운스 라이팅을 처리하는 서페이스 캐시 GI를 도입했다. 시간 변화나 파괴 가능한 절차적 환경에서도 즉각적인 빛 계산이 가능해져 실시간 프로덕션의 속도가 비약적으로 끌어올려졌다.",
+      "url": "https://80.lv/articles/unity-6-7-lts-is-out-now-with-real-time-bounce-lighting-without-baking/",
+      "source": "80 Level",
+      "domain": "Cinema & Narrative",
+      "category": "리뷰",
+      "creator_name": "Unity R&D Engineering Team",
+      "creator_insight": "사전 연산에 의존하던 비주얼 워크플로우를 파괴해, 3D 렌더링 파이프라인의 실시간 연출 재량권을 최대치로 확장시켰다.",
+      "tags": [
+        "유니티",
+        "3D렌더링",
+        "VFX",
+        "리얼타임"
+      ],
+      "execution_techniques": [
+        "디지털 물성 회복",
+        "유틸리티 미학"
+      ],
+      "why": "3D 모션 디렉터와 테크니컬 아티스트들이 라이팅 오버헤드 없이 실시간 씬 빌딩에만 전념할 수 있도록 돕는 유익한 공정 혁파 파이프라인 정보다.",
+      "social_proof": "",
+      "depth": 0.87,
+      "image": "https://cdn.80.lv/api/upload/post/42551/images/6b19a7e81911f/cover_800x800.jpg",
+      "pub_date": "2026-12-10T08:00:00.000000"
+    }
+  ],
+  "popcorn": [
+    {
+      "title": "포토샵 AI가 인류를 멸망시키는 95가지 비극적 시나리오",
+      "content": "MIT와 20여 개 연구진이 AI 아포칼립스 문헌 3천여 건을 분석해 포토샵 에이전트부터 경제적 불평등까지 인류를 위협하는 95가지 둠스데이 시나리오를 분류해냈다.",
+      "url": "https://www.fastcompany.com/91649846/what-if-your-photoshop-ai-agent-ends-civilization-as-we-know-it?partner=rss&utm_source=rss&utm_medium=feed&utm_campaign=rss+fastcompany&utm_content=rss",
+      "source": "Fast Company",
+      "domain": "POPCORN",
+      "category": "스낵/바이럴",
+      "tags": [
+        "AI둠스데이",
+        "MIT연구"
+      ],
+      "why": "거대언어모델에 공포를 느끼는 크리에이터들에게 AI가 인류를 망하게 할 의외의 소소하고 기괴한 방법들을 엿보게 해주는 시니컬한 읽을거리.",
+      "depth": 0.5,
+      "image": "https://images.fastcompany.com/image/upload/w_1280,q_auto,f_auto,fl_lossy/f_webp,q_auto,c_fit/wp-cms-2/2026/12/p-1-91649846-mit-doomsday.jpg",
+      "pub_date": "2026-12-10T08:00:00.000000"
+    },
+    {
+      "title": "의자에 앉으려다 의자와 사투를 벌이는 1분 단편 <CHÄIR>",
+      "content": "단지 의자에 앉고 싶었던 남자 칼(Carl)과 그를 순순히 앉혀줄 생각이 전혀 없는 의자의 격렬한 1분 슬랩스틱 시네마.",
+      "url": "https://vimeo.com/channels/staffpicks/1252800056",
+      "source": "Vimeo Staff Picks",
+      "domain": "POPCORN",
+      "category": "스낵/바이럴",
+      "tags": [
+        "슬랩스틱",
+        "비믹스"
+      ],
+      "why": "초단편 영상에서 사물 하나만을 가지고 연출할 수 있는 슬랩스틱 타이밍과 액션 템포의 정석을 1분 만에 배울 수 있다.",
+      "depth": 0.5,
+      "image": "https://i.vimeocdn.com/video/2235229272-b1424b0f7e14d07edb6915d7a3d2902a8ee2e9ae26eb0ddd80ee0e0cea5de584-d_960?region=us",
+      "pub_date": "2026-12-10T08:00:00.000000"
+    }
+  ],
+  "macro_keywords": [
+    {
+      "word": "디지털 물성 회복",
+      "is_hot": true
+    },
+    {
+      "word": "휴먼 크래프트",
+      "is_hot": true
+    },
+    {
+      "word": "안티-AI 미학",
+      "is_hot": true
+    },
+    {
+      "word": "구조적 해체주의",
+      "is_hot": false
+    },
+    {
+      "word": "자학적 진정성 마케팅",
+      "is_hot": false
+    },
+    {
+      "word": "GEO 엔터테인먼트",
+      "is_hot": true
+    }
+  ]
+}
