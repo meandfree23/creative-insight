@@ -32,7 +32,8 @@
   {
     "name": "abduzeedo.com",
     "url": "https://abduzeedo.com/rss.xml",
-    "category": "DESIGN"
+    "category": "DESIGN",
+    "fail_count": 1
   },
   {
     "name": "honestart.tistory.com",
@@ -344,7 +345,7 @@
     "name": "IDEA Magazine",
     "url": "https://idea-mag.com/feed/",
     "category": "DESIGN",
-    "fail_count": 0
+    "fail_count": 1
   },
   {
     "name": "Street Art Barcelona",
