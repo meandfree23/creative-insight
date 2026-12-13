@@ -1,0 +1,332 @@
+{
+  "date": "2026-12-13",
+  "focusQ": "AI 텍스트 프롬프트로 10초 만에 시안을 뽑아내는 시대일수록 호일과 프레임을 손으로 비틀어 만든 스톱모션이나 16mm 필름의 노이즈가 더 비싸게 팔린다. 매끈함만 자랑하는 가짜 질감은 도태되고, 지저분하고 뾰족한 실물 물성과 치밀한 연출 전략만이 소비자의 눈을 사로잡는다. 브랜드 마케팅의 성패는 이제 거대한 레거시 매체가 아닌 실질적 크리에이터 네트워크의 진정성에 달렸다.",
+  "creator_message": "트렌드 리포트랍시고 AI가 뱉어낸 매끄럽고 무색무취한 단어들에 안주하는 기획자들에게 일침을 가한다. 이번 주 픽은 진짜 피와 땀, 그리고 연출자의 지독한 집착이 들어간 프레임들이다. 매끈한 화면 뒤에 숨지 말고 날카로운 질감과 연출 전략으로 승부해라.",
+  "session": {
+    "timestamp": "2026-12-13T08:36:26.934080",
+    "considered": 44,
+    "selected": 10
+  },
+  "topPicks": [
+    {
+      "title": "넥서스 스튜디오, 아스날의 '북런던 정서'를 2D 핸드드로운으로 재해석하다",
+      "content": "넥서스 스튜디오와 Fx Goby 감독이 아디다스 x 아스날 2026/27 시즌 서드 킷 캠페인 'Arsenal State of Mind'를 2D 애니메이션으로 제작했다. 서포터 아드와 아보아의 시선을 따라 북런던 거리, 장소, 클럽 역사와 주요 선수들을 기울어진 각도와 투박한 붓터치 기법으로 담았다. 라이브 액션 촬영과 2D 질감을 자연스럽게 결합해 유산의 가치를 재정의했다.",
+      "url": "https://motionographer.com/quickie/nexus-studios-arsenal-state-of-mind/",
+      "source": "Motionographer",
+      "domain": "Cinema & Narrative",
+      "category": "리뷰",
+      "creator_name": "Fx Goby (Director, Nexus Studios)",
+      "creator_insight": "실사 인물과 라이브 액션을 매끄럽게 연결하기 위해 기울어진 구도와 편평한 칼라 블록, 거친 붓터치를 활용한 2D 수작업 프레임을 매개체로 채택했다.",
+      "tags": [
+        "2D 애니메이션",
+        "스포츠 마케팅",
+        "아날로그 브랜딩"
+      ],
+      "execution_techniques": [
+        "Hand-Drawn 2D Frame",
+        "Tilted Camera Angles"
+      ],
+      "why": "상업 스포츠 캠페인에서 흔히 쓰이는 매끄러운 3D 그래픽을 배제하고 핸드드로운 아날로그 브랜딩으로 클럽의 진정성과 역사적 팬덤을 자용한 모범 사례다.",
+      "social_proof": "",
+      "depth": 0.95,
+      "image": "https://i0.wp.com/motionographer.com/wp-content/uploads/2026/12/nexus-studios-arsenal-state-of-mind-1.jpg?fit=700%2C394&quality=89&ssl=1",
+      "pub_date": "2026-12-13T08:00:00.000000"
+    },
+    {
+      "title": "JVG, 아우디 F1 팀을 위해 연기와 3D, AI 애니메이션을 융합한 프로모 필름 공개",
+      "content": "마드리드 소재 JVG의 하비에르 바예호 감독이 아우디 레볼루트 F1 팀을 위해 바르셀로나-카탈루냐 그랑프리 디렉터스 컷 필름을 제작했다. 후디니(Houdini)로 기화 연기를 정밀 시뮬레이션하고 3D 프레임 위에 AI 하이브리드 파이프라인을 도입해 제작 속도를 끌어올렸다. 사운드 트랙 역시 자체 제작하여 레이싱 인스투르먼트 소리와 일체화시켰다.",
+      "url": "https://www.stashmedia.tv/jvg-smokes-the-barcelona-catalunya-grand-prix-for-audi/",
+      "source": "Stash Media",
+      "domain": "Cinema & Narrative",
+      "category": "리뷰",
+      "creator_name": "Javier Vallejo (Founder & CD, JVG)",
+      "creator_insight": "3D 정밀 시뮬레이션으로 시각적 톤앤매너의 주도권을 잡은 뒤, 제한적인 AI 애니메이션으로 파이프라인 효율을 극대화하고 트위치 음향과 사운드를 일체화했다.",
+      "tags": [
+        "하이브리드 파이프라인",
+        "VFX 연출",
+        "모터스포츠"
+      ],
+      "execution_techniques": [
+        "Houdini Smoke Simulation",
+        "AI Hybrid Animation"
+      ],
+      "why": "AI를 단순 자동화 도구가 아닌, 3D 시뮬레이션의 질감을 제어하는 보조 엔진으로 결합해 시각적 밀도를 유지하는 하이브리드 제작 방식의 정석을 보여준다.",
+      "social_proof": "",
+      "depth": 0.95,
+      "image": "http://www.stashmedia.tv/wp-content/uploads/Screenshot-2026-12-11-at-9.27.13-AM-1920x1080.jpg",
+      "pub_date": "2026-12-13T08:00:00.000000"
+    },
+    {
+      "title": "임팩티스트의 단편 'PRNDL': 금속 호일과 스틸 컷으로 완성한 모터 스포츠의 잔혹 미학",
+      "content": "디자인·음악 듀오 임팩티스트가 금속 호일, 블랙랩 등 실물 자재를 스틸 카메라로 한 프레임씩 촬영해 완성한 단편 애니메이션 'PRNDL'을 발표했다. 카레이서의 사후와 기계의 합일을 고주파 사운드와 사각형 셀 애니메이션 질감으로 그렸다. 정지된 스틸 컷의 조각들을 연결해 역동적인 엔진의 고주파 비트를 감각적으로 표현해냈다.",
+      "url": "https://www.stashmedia.tv/metallic-manual-impactist-drops-prndl-short-film/",
+      "source": "Stash Media",
+      "domain": "Cinema & Narrative",
+      "category": "리뷰",
+      "creator_name": "Kelly Meador & Daniel Elwing (Impactist)",
+      "creator_insight": "3D 소프트웨어의 부드러운 렌더링 대신, 실물 금속 재질을 프레임별로 물리 촬영하여 금속 표면의 보일링 현상과 거친 날것의 질감을 의도적으로 연출했다.",
+      "tags": [
+        "안티-AI 미학",
+        "디지털 물성 회복",
+        "스톱모션"
+      ],
+      "execution_techniques": [
+        "Frame-by-Frame Still Capture",
+        "Tactile Foil Boiling"
+      ],
+      "why": "완벽하고 매끈한 CG가 범람하는 시대에 디지털 물성 회복과 프레임 단위의 핸드크래프트 연출이 주는 강렬한 시각적 충격을 입증한다.",
+      "social_proof": "",
+      "depth": 0.95,
+      "image": "http://www.stashmedia.tv/wp-content/uploads/PRNDL-animated-Short-Film-by-Impactist-STASH-MAGAZINE5-1441x1080.jpg",
+      "pub_date": "2026-12-13T08:00:00.000000"
+    },
+    {
+      "title": "나우니스: 16mm 필름과 공간 음향으로 포착한 타쿠야 나카무라의 프리스타일 재즈",
+      "content": "라이언 애슐리 제임스 감독이 뉴욕 기반 재즈 트럼페터 타쿠야 나카무라의 즉흥 연주를 16mm 필름으로 담은 라이브 연주 필름을 나우니스를 통해 공개했다. 녹음 스튜디오 내 멀티 마이크 배치를 통해 공간 자체를 하나의 악기로 변모시켰다. 16mm 아날로그 입자감과 답답할 정도의 밀착 타이트 샷이 아티스트의 날카로운 정서를 사로잡는다.",
+      "url": "https://www.nowness.com/films/takuya-nakamura-a-live-performance-ryan-ashley-james/",
+      "source": "NOWNESS",
+      "domain": "Cinema & Narrative",
+      "category": "리뷰",
+      "creator_name": "Ryan Ashley James (Director) & Lawrence Hughes (DOP)",
+      "creator_insight": "즉흥 연주가 가진 불확실성을 16mm 필름 특유의 입자감과 우연성으로 시각화하고, 폐쇄공포증적 밀착 앵글과 먼 거리의 서먹한 앵글을 교차시켰다.",
+      "tags": [
+        "16mm 필름",
+        "공간 음향",
+        "휴먼 크래프트"
+      ],
+      "execution_techniques": [
+        "16mm Celluloid Grain",
+        "Spatial Multi-Mic Audio"
+      ],
+      "why": "비주얼 연출에서 필름 입자감과 음향의 공간감이 어떻게 아티스트의 음악적 몰입감을 미학적으로 극대화하는지 보여주는 감각적인 레퍼런스다.",
+      "social_proof": "",
+      "depth": 0.95,
+      "image": "https://www.nowness.com/media/gnefoelk/screenshot-2026-12-01-at-183005.png",
+      "pub_date": "2026-12-13T08:00:00.000000"
+    },
+    {
+      "title": "유니레버, 56억 달러 규모 글로벌 미디어 대행사 전면 재검토 및 크리에이터 체제 전환",
+      "content": "세계 최대 광고주 중 하나인 유니레버가 56억 달러 규모의 글로벌 미디어 계정을 경쟁 입찰에 부쳤다. 유니레버는 레거시 TV 광고 예산의 절반을 인플루언서 마케팅으로 전환하며, 가공된 브랜드 메시지 대신 크리에이터 주도 마케팅으로 체질을 개선 중이다. 글로벌 미디어 네트워크를 크리에이터 중심으로 다각화하는 파격적 행보다.",
+      "url": "https://www.campaignlive.com/article/unilever-launches-global-media-review/1977502",
+      "source": "Campaign Live",
+      "domain": "Marketing & Brand",
+      "category": "리뷰",
+      "creator_name": "Leandro Barreto (CMO, Unilever)",
+      "creator_insight": "협력 크리에이터 네트워크를 2년 만에 7만 5천 명에서 50만 명 이상으로 대폭 확장하며 전통적 미디어 매체 집행 방식에서 완전히 벗어났다.",
+      "tags": [
+        "마케팅 전략",
+        "크리에이터 이코노미",
+        "자학적 진정성 마케팅"
+      ],
+      "execution_techniques": [
+        "Creator-Led Network Shift",
+        "Media Budget Reallocation"
+      ],
+      "why": "매스 미디어 위주의 대형 브랜드 캠페인이 한계에 다다랐음을 입증하며, 진짜 진정성에 기반한 마이크로 영향력 집합체로의 미디어 예산 이동을 단증한다.",
+      "social_proof": "",
+      "depth": 0.95,
+      "image": "https://www.campaignlive.com/img/logo-default-og.png",
+      "pub_date": "2026-12-13T08:00:00.000000"
+    },
+    {
+      "title": "스미스 앤 딕션, 200주년 맞은 펜실베이니아 원예 협회의 유연한 브랜딩 시스템 구축",
+      "content": "필라델피아 디자인 스튜디오 스미스 앤 딕션이 2027년 200주년을 앞둔 펜실베이니아 원예 협회(PHS)의 브랜드 아이덴티티를 재설계했다. 유명 플라워 쇼에 가려졌던 공공 토지 정화, 식물 도서관, 푸드 프로그램 등 다각적 활동을 통합 수용하는 'Bloom' 그래픽 모듈을 개발했다. 유기적인 서체와 생동감 있는 그린 톤이 조화를 이룬다.",
+      "url": "https://bpando.org/2026/12/01/smith-diction-gives-pennsylvania-horticultural-society-an-iconic-identity-thats-built-to-bloom/",
+      "source": "BP&O - Branding, Packaging and Opinion",
+      "domain": "Design & Space",
+      "category": "리뷰",
+      "creator_name": "Mike Scaringe & Chaz Russo (Smith & Diction)",
+      "creator_insight": "단일 정적 로고에 갇히지 않고 확장하고 피어나는 식물의 유기적 형태를 모듈형 그래픽 레이아웃으로 설계하여 공공사업과 행사 브랜딩 간의 시각적 균형을 잡았다.",
+      "tags": [
+        "브랜드 아이덴티티",
+        "감성적 모듈화",
+        "그래픽 디자인"
+      ],
+      "execution_techniques": [
+        "Dynamic Modular Graphic System",
+        "Organic Typography"
+      ],
+      "why": "역사가 오래되고 복잡한 비영리 조직의 브랜딩에서 단순한 일러스트레이션을 넘어 확장 가능한 모듈러 그래픽 시스템이 어떻게 작용하는지 보여준다.",
+      "social_proof": "",
+      "depth": 0.95,
+      "image": "https://bpando.org/wp-content/uploads/PHS-Bloom-Dark-Green-on-Mint-1024x576.png",
+      "pub_date": "2026-12-13T08:00:00.000000"
+    },
+    {
+      "title": "스튜디오 PRAND의 'Love In The Air': 스톱모션 질감과 3D 웹 시뮬레이션의 조합",
+      "content": "트빌리시 기반 PRAND 스튜디오가 기하학적 장난감 형태의 스파이더 캐릭터를 주인공으로 한 3D 단편 'Love In The Air'를 공개했다. 파이프 클리너 다리와 단추 눈 등 장난감 질감을 살린 캐릭터에 Misha Kirshov의 정교한 3D 거미줄 물리 시뮬레이션을 결합했다. 아날로그적 온기와 3D 모션 기술의 유연함이 돋보인다.",
+      "url": "https://motionographer.com/quickie/prand-love-in-the-air/",
+      "source": "Motionographer",
+      "domain": "Cinema & Narrative",
+      "category": "리뷰",
+      "creator_name": "Gleb Andriushin (CD, PRAND Studio)",
+      "creator_insight": "3D 그래픽 내에 물리적 단추와 실 자재의 질감을 시뮬레이션하여 3D 특유의 차가움을 지우고 아날로그 장난감의 감성을 연출했다.",
+      "tags": [
+        "스톱모션 미학",
+        "3D 모션 디자인",
+        "디지털 물성 회복"
+      ],
+      "execution_techniques": [
+        "3D Physics Web Simulation",
+        "Tactile Toy Texture"
+      ],
+      "why": "3D 모션 그래픽에서 오가닉한 촉각적 요소를 이식해 시청자의 감정적 거리를 단숨에 좁히는 유틸리티 미학과 질감 연출 전략을 보여준다.",
+      "social_proof": "",
+      "depth": 0.95,
+      "image": "https://i0.wp.com/motionographer.com/wp-content/uploads/2026/12/prand-love-in-the-air-1-scaled.png?fit=700%2C421&quality=80&ssl=1",
+      "pub_date": "2026-12-13T08:00:00.000000"
+    },
+    {
+      "title": "로레다나 본템피, 어른과 아이가 함께 깨부수는 안티-교육적 그래픽 디자인 출판",
+      "content": "밀라노 Frakas 스튜디오의 로레다나 본템피가 출판사 Set Margins를 통해 240페이지 분량의 'Doing Design With Kids'를 출간했다. Studio Yukiko, Hato Press 등 세계적인 디자인 스튜디오들이 참여해 기존의 진부한 교육적 공예를 벗어난 그래픽 워크북을 완성했다. 정해진 정답 없이 어른과 아이가 동등한 실험자로 참여한다.",
+      "url": "https://www.itsnicethat.com/articles/loredana-bontempi-set-margins-doing-design-with-kids-publication-project-101226",
+      "source": "It's Nice That",
+      "domain": "Design & Space",
+      "category": "리뷰",
+      "creator_name": "Loredana Bontempi (Co-founder, Frakas)",
+      "creator_insight": "결과물이 정해진 아동용 정형화 워크북 방식을 거부하고, 정답이 없는 미학적 실험 브리프를 부여해 아이와 어른이 평등한 디자이너로서 상호작용하도록 설계했다.",
+      "tags": [
+        "구조적 해체주의",
+        "그래픽 디자인",
+        "독립 출판"
+      ],
+      "execution_techniques": [
+        "Unstructured Editorial Design",
+        "Anti-Pedagogical Framing"
+      ],
+      "why": "브랜드 그래픽 디자인과 브리프 구성에서 고정관념을 해체하고 날것의 크리에이티브 퍼실리테이션을 이끌어내는 정교한 기획의 예를 제시한다.",
+      "social_proof": "",
+      "depth": 0.95,
+      "image": "https://admin.itsnicethat.com/images/sntofD4nuGjO-EaNayuHVe-PvT8=/285288/width-1440/Doing_Design_With_Kids_9.jpg",
+      "pub_date": "2026-12-13T08:00:00.000000"
+    },
+    {
+      "title": "[한국 코드] 영화 '미망교실': 파편화된 기억과 퀴즈 구조로 완성한 한국 독립영화의 연출",
+      "content": "교내 폭탄 테러라는 사건 이후 소년 '정해성'을 둘러싼 주변인들의 일그러진 기억을 추적하는 한국 독립영화 <미망교실>에 대한 정밀 리뷰다. '바다거북 스프' 추리 게임 같은 구성으로 각 인물의 편향된 기억과 왜곡된 주관을 다층적으로 조명한다. 왜곡된 시선들이 얽히며 관객에게 서늘한 인지적 난제를 안긴다.",
+      "url": "https://www.artinsight.co.kr/news/view.php?no=83705",
+      "source": "Art Insight",
+      "domain": "Korean Code",
+      "category": "리뷰",
+      "creator_name": "Korean Indie Director (미망교실)",
+      "creator_insight": "단순한 사건 규명이 아닌, 타인에 대한 왜곡된 주관과 시선의 오류를 내러티브 프레임으로 활용하여 관객 스스로 퀴즈를 풀게 만드는 서사적 구조를 설계했다.",
+      "tags": [
+        "한국 코드",
+        "내러티브 서사",
+        "독립영화 연출"
+      ],
+      "execution_techniques": [
+        "Non-Linear Fragmented Narrative",
+        "Subjective POV Switching"
+      ],
+      "why": "한국 독립 cinema 분야에서 관객의 참여를 유도하는 서사적 퀴즈 구조와 서늘한 심리 묘사의 결합 방식을 입증하는 날카로운 레퍼런스다.",
+      "social_proof": "",
+      "depth": 0.95,
+      "image": "https://www.artinsight.co.kr/data/tmp/2612/20261211182337_tyttnceq.jpg",
+      "pub_date": "2026-12-13T08:00:00.000000"
+    },
+    {
+      "title": "폰트베르크의 Pangea Mono: 타자기 격자의 한계를 넘어서는 광학 크기 모듈",
+      "content": "베를린 폰트베르크의 크리스토프 코에벌린이 고정 폭(Monospace) 타자기 그리드에 두 가지 광학 크기(Optical Sizes)를 도입한 Pangea Mono 패밀리를 출시했다. 기계적 한계 내에서 읽기 쉬운 본문용 Text 버전과 개성 강한 Display 버전을 분리 설계했다. 엄격한 구조 속에 실용성과 고유의 미학을 균형 있게 담았다.",
+      "url": "https://mindsparklemag.com/designs/pangea-mono-gives-the-typewriter-grid-two-optical-sizes",
+      "source": "Mindsparkle Mag",
+      "domain": "Design & Space",
+      "category": "리뷰",
+      "creator_name": "Christoph Koeberlin (Type Designer)",
+      "creator_insight": "고정폭 타이포그래피의 엄격한 가로 그리드 제약 속에서도 획의 두께와 시각적 가독성을 광학적 크기로 다변화해 실용성과 개성을 동시에 확보했다.",
+      "tags": [
+        "유틸리티 미학",
+        "타이포그래피",
+        "글꼴 디자인"
+      ],
+      "execution_techniques": [
+        "Optical Size Variable Grid",
+        "Monospaced Font Structure"
+      ],
+      "why": "UI/UX와 그래픽 디자인 전반에서 고정폭 폰트가 가지는 유틸리티 미학과 실용적 가독성의 한계를 극복한 타이포그래피 엔지니어링 사례다.",
+      "social_proof": "",
+      "depth": 0.95,
+      "image": "https://mindsparklemag.com/storage/media/33677/pangea-mono-monospaced-typeface-cover-fontwerk-type-design-mindsparkle-mag-1.jpg",
+      "pub_date": "2026-12-13T08:00:00.000000"
+    }
+  ],
+  "popcorn": [
+    {
+      "title": "퍼블리시스 그룹 CEO 아서 사둔, 파자마 차림의 AI 연말 인사 영상 공개",
+      "content": "퍼블리시스 Arthur Sadoun 회장이 연말 영상에서 파자마를 입고 악당처럼 고양이를 쓰다듬는 'Cozy Wishes' 필름을 연출했다.",
+      "url": "https://www.campaignlive.com/article/arthur-sadoun-annual-wishes-very-busy-2027-ceo-handshake-deals-row/1977316",
+      "source": "Campaign Live",
+      "domain": "POPCORN",
+      "category": "스낵/바이럴",
+      "tags": [
+        "퍼블리시스",
+        "자학적 진정성 마케팅"
+      ],
+      "why": "글로벌 대형 에이전시 수장의 셀프 파괴적 위트와 AI/실사 혼합 영상 연출의 유쾌한 활용법.",
+      "depth": 0.5,
+      "image": "https://www.campaignlive.com/img/logo-default-og.png",
+      "pub_date": "2026-12-13T08:00:00.000000"
+    },
+    {
+      "title": "A24 'Club Kid'의 360도 택시 씬과 마돈나 헌정 티셔츠",
+      "content": "조던 퍼스트먼이 택시 안에서 360도 카메라 회전으로 연출한 클럽 파티 광기의 바이럴 프레임.",
+      "url": "https://www.itsnicethat.com/articles/club-kids-gary-grimes-culture-column-101226",
+      "source": "It's Nice That",
+      "domain": "POPCORN",
+      "category": "스낵/바이럴",
+      "tags": [
+        "나이트라이프",
+        "360도 앵글"
+      ],
+      "why": "숏폼과 바이럴 비디오에서 좁은 차내 360도 회전 앵글이 주는 환각적 카메라 워크 연출 레퍼런스.",
+      "depth": 0.5,
+      "image": "https://admin.itsnicethat.com/images/_gzFQcC7lF_x7mjXYA7OWIkDG_I=/285789/width-1440/club_kid_jordan_firstman_a24_poster_compressed.jpeg",
+      "pub_date": "2026-12-13T08:00:00.000000"
+    },
+    {
+      "title": "원예 협회가 운영하는 씨앗 교환 팝업과 도구 렌탈 창고",
+      "content": "식물 씨앗을 교환하고 삽을 빌려주는 200년 된 원예 협회의 팝업 가든 컬처.",
+      "url": "https://bpando.org/2026/12/01/smith-diction-gives-pennsylvania-horticultural-society-an-iconic-identity-thats-built-to-bloom/",
+      "source": "BP&O",
+      "domain": "POPCORN",
+      "category": "스낵/바이럴",
+      "tags": [
+        "아날로그 브랜딩",
+        "팝업 마케팅"
+      ],
+      "why": "오프라인 커뮤니티 활성화를 위한 리얼 물리적 스페이스 이벤트 기획의 가벼운 레퍼런스.",
+      "depth": 0.5,
+      "image": "https://bpando.org/wp-content/uploads/PHS-Bloom-Dark-Green-on-Mint-1024x576.png",
+      "pub_date": "2026-12-13T08:00:00.000000"
+    }
+  ],
+  "macro_keywords": [
+    {
+      "word": "디지털 물성 회복",
+      "is_hot": true
+    },
+    {
+      "word": "아날로그 브랜딩",
+      "is_hot": true
+    },
+    {
+      "word": "유틸리티 미학",
+      "is_hot": true
+    },
+    {
+      "word": "구조적 해체주의",
+      "is_hot": true
+    },
+    {
+      "word": "안티-AI 미학",
+      "is_hot": true
+    },
+    {
+      "word": "감성적 모듈화",
+      "is_hot": true
+    },
+    {
+      "word": "자학적 진정성 마케팅",
+      "is_hot": true
+    }
+  ]
+}
