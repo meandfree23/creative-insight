@@ -749,5 +749,10 @@
     "name": "Adweek - Brand Marketing",
     "url": "https://www.adweek.com/category/brand-marketing/feed/",
     "category": "MARKETING"
+  },
+  {
+    "name": "Marketing Brew",
+    "url": "https://www.marketingbrew.com/feed",
+    "category": "MARKETING"
   }
 ]
