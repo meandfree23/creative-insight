@@ -2,6 +2,7 @@ name: Daily Creative Insight Update
 
 on:
   schedule:
+    - cron: '23 18 * * *' # 3:23 AM KST (Off-peak pre-dawn trigger to beat GitHub cron lag)
     - cron: '17 20 * * *' # 5:17 AM KST (Primary early-bird trigger)
     - cron: '43 22 * * *' # 7:43 AM KST (Safety-net fallback if GitHub drops/stalls primary cron)
   workflow_dispatch:
@@ -20,10 +21,10 @@ jobs:
     
     steps:
       - name: Checkout repository
-        uses: actions/checkout@v3
+        uses: actions/checkout@v4
 
       - name: Set up Python
-        uses: actions/setup-python@v4
+        uses: actions/setup-python@v5
         with:
           python-version: '3.11'
 
