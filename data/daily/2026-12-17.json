@@ -1,0 +1,352 @@
+{
+  "date": "2026-12-17",
+  "focusQ": "생성형 AI의 무분별한 시범 도입이 종말을 고하고 정밀하게 구축된 아키텍처와 통제된 미각만이 브랜딩의 승패를 갈라놓고 있다. 수공예적 디지털 텍스처와 데이터 기반의 시뮬레이션이 결합할 때 비로소 타협 없는 브랜드 서사가 완성된다. 기술적 효율성에 매몰되지 않고 고유의 시각적 도그마를 명확히 고립시키는 기획력이 요구되는 시점이다.",
+  "creator_message": "AI가 1초 만에 렌더링한 매끈한 3D 시각물에 영혼이 없다는 사실을 소비자들은 이미 직감하고 있다. 오늘의 큐레이션은 AI 툴을 단순한 가공 뼈대로 격하하고, 인간 아티스트의 고집스러운 감각과 정교한 브랜드 전략으로 미학적 우위를 확보한 사례들에 집중했다. 기술 붐에 편승해 뻔한 콘텐츠를 생산하기 전에 당신의 캠페인이 지닌 진짜 기획 체력부터 점검하라.",
+  "session": {
+    "timestamp": "2026-12-17T00:26:39.371532",
+    "considered": 44,
+    "selected": 11
+  },
+  "topPicks": [
+    {
+      "title": "오픈서베이 2027 식음료 트렌드: 합성소비자 시뮬레이션으로 검증한 신제품 전략",
+      "content": "오픈서베이가 2027년 식음료 시장의 데이터 부재 현상을 정면으로 돌파하기 위해 웰니스, 고단백, GLP-1 등 핵심 트렌드 키워드 기반의 신제품 컨셉 1,840개를 도출했다. 식생활 데이터를 학습한 합성소비자(Synthetic Consumer) 모델을 통해 시판 제품과 신규 아이디어의 구매 가능성을 사전 시뮬레이션한 결과, '버터구이 오징어 단백질포'가 69%의 높은 반응률로 1위를 기록했다.",
+      "url": "https://blog.opensurvey.co.kr/ai/2027-food-trend-keywords/",
+      "source": "오픈서베이 블로그",
+      "domain": "Korean Code",
+      "category": "리뷰",
+      "creator_name": "오픈서베이 푸드 컨셉 스튜디오",
+      "creator_insight": "막연한 시장 조사 대신 텍스트 학습 기반의 합성소비자 군집을 활용해 타깃 소비자의 페르소나별 수용도를 정량적으로 예측하고 신제품 실패 리스크를 극소화했다.",
+      "tags": [
+        "합성소비자 시뮬레이션",
+        "식품트렌드",
+        "데이터마케팅"
+      ],
+      "execution_techniques": [
+        "Synthetic Consumer Modeling",
+        "Predictive Product Testing"
+      ],
+      "why": "시장 예측 데이터가 부족한 기획 단계에서 AI 시뮬레이션을 신제품 개발 파이프라인의 사전 검증 도구로 정밀하게 다루는 마케팅 아키텍처를 제시한다.",
+      "social_proof": "",
+      "depth": 0.95,
+      "image": "https://blog.opensurvey.co.kr/wp-content/uploads/2026/12/Frame-2147239973.png",
+      "pub_date": "2026-12-17T08:00:00.000000"
+    },
+    {
+      "title": "케니 찬의 독립 뮤직비디오 'Time': 기술적 가속도와 안티-AI 미학의 결합",
+      "content": "감독 케니 찬(Keny Chan)이 2,500유로의 소자본으로 1년 반 동안 제작한 독립 뮤직비디오 'Time'은 디지털 삶과 소외감을 날카롭게 다룬다. 기성 생성형 AI를 철저히 배제한 채 연출, 조각 연출, 3D 합성, 음향 마스터링까지 1인 크래프트 방식으로 집행했으며, 기술이 부추기는 영원한 존재감의 허구를 시각적으로 해체했다.",
+      "url": "https://motionographer.com/quickie/keny-chan-time/",
+      "source": "Motionographer",
+      "domain": "Cinema & Narrative",
+      "category": "리뷰",
+      "creator_name": "Keny Chan",
+      "creator_insight": "편리한 AI 프롬프팅 대신 아날로그 조각과 직접 렌더링한 3D 그래픽을 고집함으로써 텍스처의 깊이감과 진정성 있는 서사적 상실감을 스크린에 이식했다.",
+      "tags": [
+        "안티-AI 미학",
+        "휴먼 크래프트",
+        "독립영상"
+      ],
+      "execution_techniques": [
+        "Hand-Sculpted Set Design",
+        "Sole-VFX Compositing"
+      ],
+      "why": "자본과 AI 툴의 과잉 속에서 크리에이터 전권의 아날로그 프레임워크가 어떻게 강렬한 시각적 도그마와 오리지널리티를 획득하는지 증명한다.",
+      "social_proof": "",
+      "depth": 0.93,
+      "image": "https://i0.wp.com/motionographer.com/wp-content/uploads/2026/12/keny-chan-time-01-scaled.jpg?fit=700%2C369&quality=89&ssl=1",
+      "pub_date": "2026-12-17T08:00:00.000000"
+    },
+    {
+      "title": "레미 R.M. 모세스의 단편 'Hindsight': 버추얼 프로덕션으로 재구성한 차 안의 시간",
+      "content": "영국 감독 레미 R.M. 모세스의 단편 영화 'Hindsight'는 달리는 차 안의 고정 카메라 프레임 하나만으로 인물 간의 관계 소멸과 세월의 흐름을 담아냈다. 단 3일간 버추얼 프로덕션 스튜디오에서 35개 이상의 런던 배경을 LED 월로 투사하며 촬영을 진행했으며, 정교한 조명 연출과 창밖 풍경의 시공간 변화만으로 깊은 몰입감을 선사한다.",
+      "url": "https://directorsnotes.com/2026/12/10/remi-r-m-moses-hindsight/",
+      "source": "Directors Notes",
+      "domain": "Cinema & Narrative",
+      "category": "리뷰",
+      "creator_name": "Remi R.M. Moses",
+      "creator_insight": "단일 고정 프레임이라는 지극히 제한된 앵글 속에서 LED 버추얼 스테이지의 텍스처와 시간대별 라이팅을 미세하게 조정해 서사적 밀도를 최대로 극대화했다.",
+      "tags": [
+        "버추얼 프로덕션",
+        "고정프레임",
+        "단편영화"
+      ],
+      "execution_techniques": [
+        "Fixed-Angle Virtual Production",
+        "LED Wall Real-Time Lighting"
+      ],
+      "why": "공간 이동이 제한된 상업 영상이나 브랜드 필름 기획 시, 단일 프레임과 버추얼 스튜디오 셋을 활용해 연출 효율과 감성적 몰입을 동시에 잡는 방식을 보여준다.",
+      "social_proof": "",
+      "depth": 0.91,
+      "image": "https://directorsnotes.com/wp-content/uploads/2026/12/hindsight__02.jpg",
+      "pub_date": "2026-12-17T08:00:00.000000"
+    },
+    {
+      "title": "미디어워크의 모션 연구 'Windborne': 눈에 보이지 않는 바람의 디지털 시노그래피",
+      "content": "디지털 디자인 스튜디오 미디어워크(Media.Work)의 8번째 모션 연구작 'Windborne'은 형태가 없는 자연적 요소인 바람을 독창적인 3D 모션 언어로 시각화했다. 박물관 내부의 정갈한 갤러리 공간과 탁 트인 야외 공간이라는 두 가지 상반된 배경을 오가며, 오브제들이 바람에 흔들리고 파편화되었다가 재조합되는 유기적 메커니즘을 감각적으로 구현했다.",
+      "url": "https://www.stashmedia.tv/watch-media-works-latest-motion-research-windborne/",
+      "source": "Stash Media",
+      "domain": "Cinema & Narrative",
+      "category": "리뷰",
+      "creator_name": "Aleksei Komarov (Media.Work)",
+      "creator_insight": "비가시적 공기의 흐름을 물리 기반 3D 텍스처와 해체적 모션으로 해석해 정적인 유물 오브제에 파격적인 시각적 생명력을 부여했다.",
+      "tags": [
+        "디지털 물성 회복",
+        "구조적 해체주의",
+        "3D모션"
+      ],
+      "execution_techniques": [
+        "Physics-Based Particle Dynamics",
+        "Procedural Object Deformation"
+      ],
+      "why": "브랜드의 추상적 가치나 눈에 보이지 않는 유틸리티 요소를 차별화된 3D 그래픽 언어로 변환할 때 참고해야 할 최고 수준의 시각 연구 사례다.",
+      "social_proof": "",
+      "depth": 0.94,
+      "image": "http://www.stashmedia.tv/wp-content/uploads/Media-Work-short-CG-motion-film-Windborne-STASH-MAGAZINE4-1920x1080.jpg",
+      "pub_date": "2026-12-17T08:00:00.000000"
+    },
+    {
+      "title": "프레임스토어의 연말 캠페인: 생성형 AI와 100% 수작업 리깅이 결합한 하이브리드 파이프라인",
+      "content": "VFX 명가 프레임스토어(Framestore)가 연말 단편 영상 'Spare a Thought for Santa'의 비하인드 워크플로우를 공개했다. 생성형 AI를 산타 캐릭터의 기초 지오메트리 렌더링 및 콘셉트 아트 단계에만 한정하여 활용하고, 이후 실질적인 캐릭터 리깅과 표정 애니메이팅, 정밀 콤포지팅은 아티스트들의 100% 수작업으로 진행하여 제작 시간 절감과 높은 미학적 완성도를 모두 챙겼다.",
+      "url": "https://www.stashmedia.tv/heres-how-the-framestore-crew-spared-a-thought-for-santa/",
+      "source": "Stash Media",
+      "domain": "Cinema & Narrative",
+      "category": "리뷰",
+      "creator_name": "Ric Comline",
+      "creator_insight": "생성형 AI에게 전권을 맡기지 않고 연출가의 의도대로 캐릭터 뼈대 생성 도구로만 통제함으로써, 프레임 단위의 수공예적 연기 디렉팅을 유지했다.",
+      "tags": [
+        "AI 파이프라인",
+        "하이브리드 연출",
+        "VFX"
+      ],
+      "execution_techniques": [
+        "AI-Generated Base Geometry",
+        "Hand-Rigged Character Animation"
+      ],
+      "why": "AI 파이프라인 도입 시 디렉터의 미학적 주도권을 빼앗기지 않으면서 제작 스케일을 극대화할 수 있는 현명한 실무 타협점을 시사한다.",
+      "social_proof": "",
+      "depth": 0.92,
+      "image": "http://www.stashmedia.tv/wp-content/uploads/Spare-a-Thought-for-Santa-2026-Framestore-Holiday-film-STASH-MAGAZINE4-1920x1080.jpg",
+      "pub_date": "2026-12-17T08:00:00.000000"
+    },
+    {
+      "title": "키메라 타입 파운드리: 폰트를 패션 드롭처럼 마케팅하는 전략",
+      "content": "뮌헨 기반의 키메라 타입 파운드리(Kimera Type Foundry) 설립자 미카엘 클라센이 서체를 단순한 폰트 파일이 아닌 하이엔드 패션 브랜드의 '드롭(Drop)' 방식으로 브랜딩하는 기획 노하우를 공개했다. KMR Apparat, Waldenburg 등의 서체를 출시할 때 개별 비주얼 세계관과 룩북 마케팅을 전개해 패션, 영화, AI 브랜드 파트너십으로 브랜딩 영역을 확장했다.",
+      "url": "https://mindsparklemag.com/designs/michael-clasen-selling-type-like-a-fashion-label",
+      "source": "Mindsparkle Mag",
+      "domain": "Marketing & Brand",
+      "category": "리뷰",
+      "creator_name": "Michael Clasen",
+      "creator_insight": "타이포그래피라는 B2B 기능성 도구에 하이엔드 문화적 서사와 럭셔리 마케팅 패키징을 접목하여 브랜드 가치와 가격 결정권을 비약적으로 상승시켰다.",
+      "tags": [
+        "노스탤지어 재맥락화",
+        "유틸리티 미학",
+        "폰트마케팅"
+      ],
+      "execution_techniques": [
+        "Fashion-Drop Campaign Architecture",
+        "Custom Type Narrative Building"
+      ],
+      "why": "기능 위주의 유틸리티 제품이나 디지털 자산을 마케팅할 때 패션 브랜드 특유의 세계관 구축 기법을 어떻게 이식할 수 있는지 명확히 보여준다.",
+      "social_proof": "",
+      "depth": 0.9,
+      "image": "https://mindsparklemag.com/storage/media/33977/michael-clasen-kimera-type-foundry-founder-with-kmr-apparat-interview-mindsparkle-mag-1.jpg",
+      "pub_date": "2026-12-17T08:00:00.000000"
+    },
+    {
+      "title": "마사니 피자의 브랜드 정체성: 노스탤지어의 대담한 아날로그 재맥락화",
+      "content": "뉴욕 디자인 스튜디오 세인트 어반(Saint Urbain)이 퀸즈 포레스트 힐스의 50년 넘은 전통 노포 Pizzeria의 유산을 이어받은 'Masani Pizza'의 브랜딩을 완성했다. 어설픈 현대적 절제미를 완전히 배제하고, 1970년대 아날로그 간판 그래픽과 폰트 시스템을 대담하게 복제 및 조합하여 브랜드 고유의 로컬리티와 향수를 강렬히 자극한다.",
+      "url": "https://bpando.org/2026/12/03/masani-pizza-new-york-saint-urbain-retro-design/",
+      "source": "BP&O",
+      "domain": "Design & Space",
+      "category": "리뷰",
+      "creator_name": "Saint Urbain",
+      "creator_insight": "트렌디한 모던 모듈화를 고의로 피하고 70년대 아날로그 시각 언어를 있는 그대로 가져와 공간과 패키지 전반에 이식함으로써 압도적인 진정성을 획득했다.",
+      "tags": [
+        "노스탤지어 재맥락화",
+        "아날로그 브랜딩",
+        "그래픽디자인"
+      ],
+      "execution_techniques": [
+        "Unabashed Retro Replication",
+        "Vernacular Typography System"
+      ],
+      "why": "레트로 트렌드를 애매하게 재해석하기보다 오리지널 아날로그 감성을 철저히 복제하여 강력한 팬덤을 유입시키는 브랜딩 타격점을 시사한다.",
+      "social_proof": "",
+      "depth": 0.89,
+      "image": "https://bpando.org/wp-content/uploads/madani-pizza-saint-urbain-brand-identity-design-bpo-review-wordmark-1024x683.jpeg",
+      "pub_date": "2026-12-17T08:00:00.000000"
+    },
+    {
+      "title": "CDG 익스프레스 웹 가이드라인: 수채화 드로잉으로 전환된 브랜드 매뉴얼",
+      "content": "파리 샤를드골 공항 고속열차 CDG Express를 위해 스튜디오 브루노(Bruno)가 제작한 웹 기반 브랜드 가이드라인 프로젝트. 칙칙한 PDF 규칙 문서를 탈피해, 전면에 hand-painted 아키텍처와 패럴랙스 스크롤링 기법을 적용했다. 사용자는 열차가 파리 도심에서 공항으로 이동하는 수채화 프레임을 따라 자연스럽게 브랜딩 요소와 가이드라인을 습득하게 된다.",
+      "url": "https://mindsparklemag.com/website/cdg-express",
+      "source": "Mindsparkle Mag",
+      "domain": "Design & Space",
+      "category": "리뷰",
+      "creator_name": "Studio Bruno",
+      "creator_insight": "건조한 기업 가이드라인을 인터랙티브 드로잉과 공간 이동 서사 구조로 변환하여 기업 내부 구성원과 외부 협력사 모두의 몰입도를 극대화했다.",
+      "tags": [
+        "감성적 모듈화",
+        "휴먼 크래프트",
+        "웹디자인"
+      ],
+      "execution_techniques": [
+        "Parallax Storytelling Scrolling",
+        "Hand-Painted Texture UI"
+      ],
+      "why": "브랜드 가이드라인이나 튜토리얼과 같은 기능성 텍스트를 몰입형 디지털 시노그래피로 재구축하는 아이디어를 제공한다.",
+      "social_proof": "",
+      "depth": 0.88,
+      "image": "https://mindsparklemag.com/storage/media/33969/cdg-express-hand-painted-brand-guidelines-website-bruno-mindsparkle-mag-1.jpg",
+      "pub_date": "2026-12-17T08:00:00.000000"
+    },
+    {
+      "title": "코카콜라 x 메르세데스-벤츠 'Holiday Cheers': 140주년 두 헤리티지 브랜드의 파격적 협업",
+      "content": "코카콜라와 메르세데스-벤츠가 창립 140주년을 맞아 산타클로스를 주인공으로 한 연말 통합 캠페인 'Holiday Cheers'를 집행했다. 산타클로스가 썰매 대신 벤츠의 신형 전기차 CLA를 직접 운전하고 차 안에서 코카콜라를 즐기는 위트 있는 연출을 통해 두 서양 유산 브랜드의 역사성과 기술적 비전을 자연스럽게 교차시켰다.",
+      "url": "https://www.marketingdive.com/news/coke-mercedes-benz-take-santa-out-for-a-spin-in-holiday-ad-collaboration/886008/",
+      "source": "Marketing Dive",
+      "domain": "Marketing & Brand",
+      "category": "리뷰",
+      "creator_name": "Coca-Cola & Mercedes-Benz Global Creative Team",
+      "creator_insight": "고전적 상징물인 산타클로스 IP에 현대적 전기차 퍼포먼스를 조화시켜 두 글로벌 아이콘의 브랜드 자산을 이중으로 강화했다.",
+      "tags": [
+        "스텔스 브랜딩",
+        "브랜드헤리티지",
+        "글로벌캠페인"
+      ],
+      "execution_techniques": [
+        "Shared Heritage Storytelling",
+        "Iconic IP Reinterpretation"
+      ],
+      "why": "오랜 역사를 가진 거대 브랜드 2곳이 자산 손실 없이 문화적 아이콘을 공유하며 신제품 이슈를 극대화하는 콜라보레이션 메커니즘을 보여준다.",
+      "social_proof": "",
+      "depth": 0.89,
+      "image": "https://imgproxy.divecdn.com/O57-I7mrEMO8BWLn9MmRmq1zqFFRMc8N5ThENZKC_ls/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9NZXJjZWRlcy1CZW56X3hfQ29jYS1Db2xhX1N0aWxsX0ltYWdlLmpwZw==.webp",
+      "pub_date": "2026-12-17T08:00:00.000000"
+    },
+    {
+      "title": "2027 CMO 패러다임 전환: AI 실험 '토큰 맥싱'에서 정밀 ROI 인프라로의 이행",
+      "content": "2026년이 마케팅 조직의 무분별한 AI 테스트 해였다면, 2027년은 이를 실질적 영업이익으로 연결하는 데이터 인프라 구축의 해가 될 것이라는 CMO 전략 분석 리포트. 단순 프롬프트 오남용('토큰 맥싱')에서 벗어나 데이터, 미디어, 커뮤니케이션 파이프라인을 하나로 통합하고 AI 어시스턴트 기반의 소비자 패턴 변화에 맞춘 조직 재편이 핵심 과제로 떠올랐다.",
+      "url": "https://www.campaignlive.com/article/tech-media-shifts-will-reshape-cmo-role-2027/1977914",
+      "source": "Campaign Live",
+      "domain": "Marketing & Brand",
+      "category": "리뷰",
+      "creator_name": "Sam Lewis (Dept SVP)",
+      "creator_insight": "AI 프롬프트 중심의 자극적 단기 콘텐츠 생산에서 벗어나 측정 가능한 크로스채널 KPI와 데이터 파이프라인 통합을 기획의 최우선 순위에 두었다.",
+      "tags": [
+        "마케팅 아키텍처",
+        "데이터인프라",
+        "CMO전략"
+      ],
+      "execution_techniques": [
+        "Cross-Channel Measurement Alignment",
+        "AI Assistant Search Optimization"
+      ],
+      "why": "AI 도구의 홍수 속에서 브랜드 총괄 디렉터가 무엇을 스케일업하고 무엇을 과감히 버려야 할지 판단하는 리더십 가이드를 제공한다.",
+      "social_proof": "",
+      "depth": 0.94,
+      "image": "https://cached.imagescaler.hbpl.co.uk/resize/scaleHeight/150/cached.offlinehbpl.hbpl.co.uk/news/SUC/tech-agenda-GettyImages-2261655237-CUS.jpg",
+      "pub_date": "2026-12-17T08:00:00.000000"
+    },
+    {
+      "title": "서머셋 하우스 'Through Our Eyes': 사미 원주민 문화의 공간 시노그래피",
+      "content": "런던 서머셋 하우스에서 열린 사미(Sámi) 원주민 현대 미술 전시 'Through Our Eyes'는 기하학적 직조 패턴과 원주민 임시 주거 구조(Lavvu)를 현대적 전시 가구와 공간 가이드로 변환시켰다. 핸드페인팅 목재 및 합판의 자연스러운 텍스처와 설원의 빛을 연상시키는 빙하 블루 컬러 팔레트가 조화를 이루며 강력한 물리적 공간감을 완성한다.",
+      "url": "http://smadani.com/somerset-house-through-our-eyes/",
+      "source": "Shaz Madani Studio",
+      "domain": "Design & Space",
+      "category": "리뷰",
+      "creator_name": "Shaz Madani",
+      "creator_insight": "전통 토속 문양의 기하학적 요소를 현대 그래픽 기호와 집기 구조로 치환하여 서사적 깊이를 지닌 전시 브랜딩을 연출했다.",
+      "tags": [
+        "사운드 시노그래피",
+        "공간 스케노그라피",
+        "전시디자인"
+      ],
+      "execution_techniques": [
+        "Vernacular Timber Architecture",
+        "Geometrical Typography Scaling"
+      ],
+      "why": "팝업 스토어나 공간 브랜딩 기획 시 지역적 헤리티지나 고유 자산을 촌스럽지 않게 감각적 모듈화 공간으로 승화시키는 가이드를 제공한다.",
+      "social_proof": "",
+      "depth": 0.9,
+      "image": "http://smadani.com/wp-content/uploads/2026/12/SM_TOE_thumb1.jpg",
+      "pub_date": "2026-12-17T08:00:00.000000"
+    }
+  ],
+  "popcorn": [
+    {
+      "title": "카메라와 비디오 모델 없이 Claude 코드 렌더링만으로 단편 영화 만들기",
+      "content": "실제 촬영본이나 비디오 AI 모델 없이 오직 텍스트 프롬프트와 Claude의 자바스크립트 코드 렌더링으로 완성한 50만 뷰 바이럴 크리에이티브 코드 영상 스토어.",
+      "url": "https://medium.com/@prasenx/no-camera-no-video-model-how-i-render-short-films-in-code-with-claude-2e667a9948c6?source=rss------creative_coding-5",
+      "source": "Medium Creative Coding",
+      "domain": "POPCORN",
+      "category": "스낵/바이럴",
+      "tags": [
+        "크리에이티브코딩",
+        "Claude"
+      ],
+      "why": "영상 모델의 한계를 극복하고 코드 기반의 순수한 수학적 렌더링이 선사하는 새로운 모션 연출 가능성을 영감 요소로 제공함.",
+      "depth": 0.5,
+      "image": "https://cdn-images-1.medium.com/max/1280/1*u8yuTqHpE28LvN92xHkGuA.jpeg",
+      "pub_date": "2026-12-17T08:00:00.000000"
+    },
+    {
+      "title": "웹 브라우저로 즐기는 클래식 피아노 인터랙티브 툴 'Touch Pianist'",
+      "content": "연주 실력이 없어도 키보드 리듬 터치만으로 클래식 거장들의 피아노곡을 직접 연주하는 듯한 감각을 전하는 시각적 웹 악기 실험.",
+      "url": "https://touchpianist.com/",
+      "source": "Sidebar.io",
+      "domain": "POPCORN",
+      "category": "스낵/바이럴",
+      "tags": [
+        "웹인터랙션",
+        "사운드미디어"
+      ],
+      "why": "복잡한 사용법 없이 단순한 인터랙션과 시각 반응만으로 고객에게 실시간 대화형 몰입감을 선사하는 웹 브랜딩 스낵.",
+      "depth": 0.5,
+      "image": "http://touchpianist.com/icon.jpg",
+      "pub_date": "2026-12-17T08:00:00.000000"
+    },
+    {
+      "title": "리퀴드 스카이의 크리스마스 한정 모듈러 신디사이저 세일",
+      "content": "아날로그 서킷 패치 베치 기반의 서체와 노이즈 음향을 생성하는 Eurorack 3U 신디사이저 모듈의 기습 플래시 세일 뉴스.",
+      "url": "https://cdm.link/liquid-sky-xxxmas/",
+      "source": "CDM",
+      "domain": "POPCORN",
+      "category": "스낵/바이럴",
+      "tags": [
+        "모듈러신스",
+        "아날로그사운드"
+      ],
+      "why": "사운드 디자이너 및 영상 음악 감독들에게 아날로그 노이즈 텍스처를 선사하는 도구적 스낵 포인트.",
+      "depth": 0.5,
+      "image": "https://cdm.link/app/uploads/2024/03/v4co-1-1.jpg",
+      "pub_date": "2026-12-17T08:00:00.000000"
+    }
+  ],
+  "macro_keywords": [
+    {
+      "word": "안티-AI 미학",
+      "is_hot": true
+    },
+    {
+      "word": "합성소비자 시뮬레이션",
+      "is_hot": true
+    },
+    {
+      "word": "디지털 물성 회복",
+      "is_hot": true
+    },
+    {
+      "word": "노스탤지어 재맥락화",
+      "is_hot": false
+    },
+    {
+      "word": "휴먼 크래프트",
+      "is_hot": false
+    },
+    {
+      "word": "스텔스 브랜딩",
+      "is_hot": false
+    }
+  ]
+}
