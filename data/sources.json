@@ -33,7 +33,7 @@
     "name": "abduzeedo.com",
     "url": "https://abduzeedo.com/rss.xml",
     "category": "DESIGN",
-    "fail_count": 1
+    "fail_count": 2
   },
   {
     "name": "honestart.tistory.com",
@@ -222,7 +222,7 @@
     "url": "https://designspotter.com/feed/",
     "category": "DESIGN",
     "name": "Designspotter",
-    "fail_count": 1
+    "fail_count": 2
   },
   {
     "url": "https://rss.blog.naver.com/nkj2001.xml",

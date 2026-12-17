@@ -1,0 +1,428 @@
+{
+  "date": "2026-12-18",
+  "focusQ": "Agent's Thought: 크리에이터 광고의 헐거운 브랜드 자산과 AI 생성물의 범람 속에서, 진짜 차별성은 로봇 팔이 픽셀을 물리적으로 조각하거나 아날로그 사운드트랙의 질감을 되살리는 고집스러운 크래프트에서 나온다. 텍스트가 아닌 실제 물리적 감각으로 브랜드와 서사를 직조하는 크리에이터들의 시각적 조율 앵글에 주목해야 한다.",
+  "creator_message": "큐레이터의 메시지: 감성팔이 AI 문구와 무의미한 브랜드 드롭에 지쳤다면 오늘 리스트를 똑똑히 보라. 인플루언서의 톤앤매너가 헐거운 마케팅의 구원투수인 척하지만, 브랜드 고유의 식별 장치 없이 흉내만 낸다면 유효기간은 3초다. 껍데기만 화려한 기획을 쳐내고 실제 스크린과 공간의 물리적 질감을 재설계하는 날카로운 감독들의 방법론만 뽑아냈다.",
+  "session": {
+    "timestamp": "2026-12-17T22:21:24.447791",
+    "considered": 44,
+    "selected": 14
+  },
+  "topPicks": [
+    {
+      "title": "간호사 면허를 가진 현대무용 기획자의 첫 에세이 『흔들려도 괜찮아』 펀딩",
+      "content": "호주 간호사 면허를 보유한 현대무용 기획자 지세영이 임상 현장과 무대 예술이라는 극단적 두 영역에서 관찰한 신체와 심리의 흔들림을 담아낸 첫 에세이를 텀블벅에서 펀딩 출시한다. 책은 13개의 자문자답 질문 구조와 5분 인터랙티브 실습 페이지로 구성되어 독자가 직접 기록하며 완결하는 독특한 서사 형식을 채택했다.",
+      "url": "https://www.artinsight.co.kr/news/view2.php?no=83784",
+      "source": "Art Insight",
+      "domain": "Korean Code",
+      "category": "리뷰",
+      "creator_name": "지세영 (Ji Se-young)",
+      "creator_insight": "의료적 관찰력과 무용 연출 기법을 결합하여 지면을 단순 텍스트 소비 창이 아닌 신체 감각을 되짚는 반응형 인터랙티브 미디어로 반전시킨 기획력.",
+      "tags": [
+        "휴먼 크래프트",
+        "인터랙티브출판",
+        "한국크리에이티브"
+      ],
+      "execution_techniques": [
+        "Interactive Book Architecture",
+        "Embodied Storytelling"
+      ],
+      "why": "브랜드 팝업이나 판촉물 기획 시 단방향 정보 전달을 넘어 고객 스스로 자신의 상태를 기록하게 만드는 참여형 구조 설계의 강렬한 힌트를 제공한다.",
+      "social_proof": "",
+      "depth": 0.95,
+      "image": "https://www.artinsight.co.kr/data/tmp/2612/20261216200244_xqrqzmxn.jpg",
+      "pub_date": "2026-12-18T08:00:00.000000"
+    },
+    {
+      "title": "볼복스 랩스 ‘Astral Twin’: 로봇 팔과 LED가 완성하는 미디어 시노그래피",
+      "content": "브루클린 스튜디오 볼복스 랩스(Volvox Labs)의 크리에이티브 디렉터 카밀 나브라틸이 OFFF 바르셀로나 2026에서 공개한 ‘Astral Twin’은 4대의 산업용 로봇 팔과 타워형 LED 스크린을 결합한 미디어 인스톨레이션이다. 3D 프린팅된 팁을 탑재한 로봇 팔의 실시간 궤적을 추적해 스크린 측면에 입자 흔적을 남기며, 기계의 잔상 역사를 스크린 위에 층층이 기록한다.",
+      "url": "https://motionographer.com/2026/12/16/what-the-screen-remembers-volvox-labs-at-offf-barcelona-2026/",
+      "source": "Motionographer",
+      "domain": "Cinema & Narrative",
+      "category": "리뷰",
+      "creator_name": "Kamil Nawratil (Volvox Labs)",
+      "creator_insight": "모션 캡처와 로보틱스 기술을 결합하여 디지털 디스플레이의 평면적 한계를 깨고 시간의 물리적 궤적을 실시간 렌더링하는 디렉팅 연출법.",
+      "tags": [
+        "디지털 물성 회복",
+        "사운드 시노그래피",
+        "로보틱스아트"
+      ],
+      "execution_techniques": [
+        "Real-time Robotic Motion Tracking",
+        "Kinetic Display Architecture"
+      ],
+      "why": "기술 자랑용 미디어아트에 머물지 않고 디스플레이 외곽 테두리를 히스토리컬 메모리로 전환하는 정교한 공간 디렉팅 앵글을 보여준다.",
+      "social_proof": "",
+      "depth": 0.95,
+      "image": "https://i0.wp.com/motionographer.com/wp-content/uploads/2026/12/volvox-labs-astral-twin-offf-barcelona-2026.webp?fit=700%2C525&quality=80&ssl=1",
+      "pub_date": "2026-12-18T08:00:00.000000"
+    },
+    {
+      "title": "B급 슬래셔 장르의 감각적 비틀기: 단편 영화 ‘RAVE’",
+      "content": "헐리우드 힐스의 파티를 배경으로 한 단편 영화 ‘RAVE’는 가면을 쓴 광기의 DJ ‘LZR FACE’가 주인공인 현대적 B급 슬래셔 작품이다. 연출진은 자극적인 고어 씬을 정교하게 설계된 비주얼 세트 피스로 승화시켰으며, 악당 DJ가 직접 플레잉하는 듯한 중독성 있고 위태로운 펄스 클럽 사운드트랙을 오디오 축으로 삼아 영화 전체의 감정적 기둥으로 구축했다.",
+      "url": "https://filmshortage.com/dailyshortpicks/rave/",
+      "source": "Film Shortage",
+      "domain": "Cinema & Narrative",
+      "category": "리뷰",
+      "creator_name": "Film Shortage Curated Director",
+      "creator_insight": "슬래셔 클리셰를 의도적으로 답습하면서도 독보적인 클럽 음악과 조명 큐로 서스펜스 속 희극적 리듬감을 조율하는 정교한 시네마틱 디렉팅.",
+      "tags": [
+        "구조적 해체주의",
+        "사운드 시노그래피",
+        "슬래셔시네마"
+      ],
+      "execution_techniques": [
+        "Pulse-synchronized Lighting",
+        "Gore Set-piece Directing"
+      ],
+      "why": "흔해 빠진 호러 장르물의 톤앤매너를 시각적·음악적 세트피스 위주로 재설계해 숏폼 및 MV 연출에 즉각 응용 가능한 감각적 레퍼런스.",
+      "social_proof": "",
+      "depth": 0.92,
+      "image": "https://filmshortage.com/wp-content/uploads/2026/12/shortpicks-rave.jpg",
+      "pub_date": "2026-12-18T08:00:00.000000"
+    },
+    {
+      "title": "카를 카노네 감독의 마법적 리얼리즘 댄스 호러 ‘Limbes’",
+      "content": "카를 카노네 감독이 연출한 NOWNESS 선정 단편 ‘Limbes’는 프랑스 알프스 고산지대를 배경으로 유년기의 공포와 악몽의 전이를 그려낸 작품이다. 노르웨이 안무가 카스페르 트베테라스 하우그의 폭발적인 신체 움직임을 통해 현실과 초현실의 경계에서 벌어지는 환각적 공포를 마법적 리얼리즘 기법으로 영상화했다.",
+      "url": "https://www.nowness.com/films/limbes-karl-cannone/",
+      "source": "NOWNESS",
+      "domain": "Cinema & Narrative",
+      "category": "리뷰",
+      "creator_name": "Karl Cannone",
+      "creator_insight": "웅장한 자연 광경 속에 댄스 퍼포먼스를 조화시켜 대사 없이 신체 프레이밍만으로 기괴함과 아찔한 불안감을 시각화하는 동선 연출.",
+      "tags": [
+        "휴먼 크래프트",
+        "마법적리얼리즘",
+        "댄스시네마"
+      ],
+      "execution_techniques": [
+        "High-Altitude Spatial Choreography",
+        "Magical Realism Framing"
+      ],
+      "why": "대사 없는 브랜드 필름이나 패션 비주얼 디렉팅 시 장소성이 가진 아우라와 안무를 결합해 서사적 긴장감을 조율하는 세련된 무빙 기법.",
+      "social_proof": "",
+      "depth": 0.91,
+      "image": "https://www.nowness.com/media/d2cn34tu/limbes-karl-cannone_1172-1.jpg",
+      "pub_date": "2026-12-18T08:00:00.000000"
+    },
+    {
+      "title": "테드 조이아의 재즈 애니메이션 사운드트랙 황금기 분석",
+      "content": "음악 평론가 테드 조이아는 1960년 프라임타임 최초의 애니메이션 <고인돌 가족 플린스톤>의 ‘Rise and Shine’부터 1928년 디즈니 <증기선 윌리>에 이르기까지 초기 카툰을 지배했던 싱코페이션 재즈 사운드트랙의 계보를 짚어낸다. 노벨티 뮤직과 스윙 재즈의 결합이 어떻게 시각적 스랩스틱 애니메이션의 템포를 결정짓는 핵심 브랜딩 장치로 기능했는지를 입증한다.",
+      "url": "https://www.honest-broker.com/p/the-golden-age-of-jazz-cartoon-soundtracks",
+      "source": "Substack - The Honest Broker",
+      "domain": "Cinema & Narrative",
+      "category": "리뷰",
+      "creator_name": "Ted Gioia",
+      "creator_insight": "화면의 컷 전환과 캐릭터의 물리적 타격에 오케스트라 스윙 재즈의 음역대를 일대일로 동기화하는 클래식 오디오-비주얼 커팅 메커니즘.",
+      "tags": [
+        "사운드 시노그래피",
+        "노스탤지어 재맥락화",
+        "오디오비주얼"
+      ],
+      "execution_techniques": [
+        "Syncopated Audio-Visual Cut",
+        "Slapstick Sound Scoring"
+      ],
+      "why": "영상의 시각적 카타르시스를 끌어올리기 위해 오디오 사운드트랙을 단순 배경음이 아닌 타이밍 컨트롤러로 다루는 음향 디렉팅 기법.",
+      "social_proof": "",
+      "depth": 0.94,
+      "image": "https://substack-post-media.s3.amazonaws.com/public/images/cf44b5e9-8e50-4538-9811-fbfb4afd51c6_498x372.gif",
+      "pub_date": "2026-12-18T08:00:00.000000"
+    },
+    {
+      "title": "분단 베를린의 흑백 기억과 페터 한트케의 시: 영화 <베를린 천사의 시>",
+      "content": "빔 벤더스 감독의 1987년작 <베를린 천사의 시> 4K 리마스터링 재개봉을 맞아, 노벨문학상 수상자 페터 한트케의 시 「아이의 노래」를 축으로 한 영화적 텍스트와 시선 구조를 재조명한다. 서베를린 장벽을 넘나드는 천사 다미엘의 관점을 무채색 흑백 렌즈로 프레이밍하며, 불멸의 존재가 인간의 미각과 색채를 갈망하게 되는 감각의 전이를 비범한 미학으로 풀어낸다.",
+      "url": "https://www.artinsight.co.kr/news/view.php?no=83787",
+      "source": "Art Insight",
+      "domain": "Cinema & Narrative",
+      "category": "리뷰",
+      "creator_name": "Wim Wenders & Peter Handke",
+      "creator_insight": "흑백 필름 특유의 질감을 활용해 감각의 부재를 시각화하고 텍스트 시구(Poetry)를 카메라 이동 동선과 연동시키는 고전적 시네마틱 프레이밍.",
+      "tags": [
+        "안티-AI 미학",
+        "노스탤지어 재맥락화",
+        "시네마틱프레이밍"
+      ],
+      "execution_techniques": [
+        "Monochromatic Sensory Contrast",
+        "Poetic Voiceover Synchrony"
+      ],
+      "why": "브랜드 흑백 영상 작업 시 텍스트의 운율감을 카메라 틸트 및 팬(Pan) 속도와 조화시키는 거장의 시각적 조율 앵글.",
+      "social_proof": "",
+      "depth": 0.93,
+      "image": "https://www.artinsight.co.kr/data/tmp/2612/20261216225442_wtwnaqkf.jpeg",
+      "pub_date": "2026-12-18T08:00:00.000000"
+    },
+    {
+      "title": "미셸 카쉬 ‘Messin Around’: 80년대 피트니스 미학의 키치한 재해석",
+      "content": "싱어송라이터 미셸 카쉬의 신곡 뮤직비디오 ‘Messin Around’는 연출가 아마벨 모닝과 소피아 테라노바가 메가폰을 잡았다. 1980년대 에어로빅 강습소 비주얼과 컬러 블로킹 코스튬, 과장된 트레이닝 씬을 교차 편집하며 위트 있고 아이코닉한 레트로 미학을 팝 비디오로 시각화했다.",
+      "url": "https://www.promonews.tv/videos/2026/12/15/michelle-kash-messin-around-amabelle-morning-sophia-terranova/97264",
+      "source": "promonews.tv",
+      "domain": "Cinema & Narrative",
+      "category": "리뷰",
+      "creator_name": "Amabelle Morning & Sophia Terranova",
+      "creator_insight": "과장된 레트로 코스튬과 80년대 레트로 채도 감도를 의도적으로 노출시켜 촌스러움을 강렬한 비주얼 훅으로 역발상해낸 팝 필름 연출.",
+      "tags": [
+        "노스탤지어 재맥락화",
+        "유틸리티 미학",
+        "레트로뮤직비디오"
+      ],
+      "execution_techniques": [
+        "80s Color Blocking Aesthetics",
+        "Kitsch Fitness Choreography"
+      ],
+      "why": "B급 레트로 팝 요소를 활용해 브랜드 아카이빙 비주얼이나 숏폼 댄스 챌린지 샷을 구성할 때 적용 가능한 컬러 및 셋업 전략.",
+      "social_proof": "",
+      "depth": 0.88,
+      "image": "https://admin.promonews.tv/sites/default/files/styles/bmvd_content_page/public/TAKJKz431Ik.jpg?itok=HPWe9hqQ",
+      "pub_date": "2026-12-18T08:00:00.000000"
+    },
+    {
+      "title": "크리에이터 중심 광고 제작의 유효기간과 브랜드 고유 자산의 실종",
+      "content": "최근 마케팅 대행사와 브랜드들이 틱톡 및 인스타그램 크리에이터에게 영상 제작 전체를 위임하는 경향이 가속화되면서, 브랜드 고유 식별 장치가 희석되는 부작용이 도출되고 있다. System1의 데이터 분석에 따르면 일반 상업 광고의 89%가 초반 2초 내 브랜드 로고나 시그니처 징글을 배치하는 반면, 크리에이터 제작 광고는 61%에 불과해 브랜드 상상 및 회상율에서 명확한 한계를 드러낸다.",
+      "url": "https://digiday.com/marketing/marketers-seeking-distinctive-ads-mull-limits-of-creator-led-production/",
+      "source": "Digiday",
+      "domain": "Marketing & Brand",
+      "category": "리뷰",
+      "creator_name": "Andrew Tindall (System1) & Loops",
+      "creator_insight": "날것의 인플루언서 톤앤매너를 유지하되, 브랜드의 고유 비주얼 오디오 징글을 어색하지 않게 이식하는 엄격한 구조적 균형 잡기.",
+      "tags": [
+        "자학적 진정성 마케팅",
+        "스텔스 브랜딩",
+        "브랜드자산"
+      ],
+      "execution_techniques": [
+        "Brand Cue Integration Data",
+        "Creator-Asset Effectiveness Balance"
+      ],
+      "why": "단순 크리에이터 협업에 의존해 브랜드 정체성을 잃어버리는 '가짜 진정성'의 덫을 피하고, 2초 내 브랜드 큐를 심는 마케팅 타격 기법.",
+      "social_proof": "",
+      "depth": 0.93,
+      "image": "https://digiday.com/wp-content/uploads/sites/3/2026/09/data-lawsuit-digiday.jpg",
+      "pub_date": "2026-12-18T08:00:00.000000"
+    },
+    {
+      "title": "넷플릭스 ‘더 바디’: 2000년대 Y2K 노스탤지어와 사운드트랙 마케팅",
+      "content": "넷플릭스의 청소년 드라마 ‘더 바디(The Body)’가 2000년대 대중문화 붐과 정교하게 계산된 팝 니들 드롭(Needle Drop) 사운드트랙 마케팅을 앞세워 글로벌 흥행에 성공했다. 마케팅 팀은 티저 공개 단계부터 시대적 노스탤지어를 자극하는 사운드트랙 라인업을 앞세워 틱톡과 소셜 미디어 상에서 음악 중심의 시청 유도 캠페인을 공격적으로 펼쳤다.",
+      "url": "https://www.marketingbrew.com/stories/the-body-netflix-marketing-campaign-nostalgia-music",
+      "source": "Marketing Brew",
+      "domain": "Marketing & Brand",
+      "category": "리뷰",
+      "creator_name": "Netflix Marketing Team",
+      "creator_insight": "타겟 고객층이 과거에 공유했던 특정 음악의 멜로디와 분위기를 마케팅 훅으로 내세워 릴리스 전부터 오디오 중심 팬덤을 결집시킨 론칭 공식.",
+      "tags": [
+        "노스탤지어 재맥락화",
+        "마이크로 드라마 마케팅",
+        "음악마케팅"
+      ],
+      "execution_techniques": [
+        "Needle Drop Teaser Campaign",
+        "Audio Nostalgia Hooking"
+      ],
+      "why": "신규 IP나 라인업 론칭 시 음악적 노스탤지어를 마케팅 최전선에 집어넣어 대중의 감정적 타격을 극대화하는 예고편 전략.",
+      "social_proof": "",
+      "depth": 0.9,
+      "image": "https://morningbrew.com/cdn-cgi/image/fit=cover,format=jpeg,width=1600,height=900,quality=80,trim=77;0;76;0/https://storage.morningbrew.com/image/2026-12-17/image-96620a269e0940d6c77e088a4c524e1a9fd08e91-3600x2178-jpg/BODY_101_Instream_00001R.jpg",
+      "pub_date": "2026-12-18T08:00:00.000000"
+    },
+    {
+      "title": "선택자 신화: 벤처캐피털과 에디터들의 거절 메커니즘과 편향성",
+      "content": "마케팅 거장 세스 고딘은 음반 A&R, 출판 에디터, 벤처 캐피털리스트 등 콘텐츠 '선택자(Selector)'들이 가진 안목의 신화를 파헤친다. 대부분의 안목은 실제 미래 예측력이 아닌 일찍 얻은 우연한 성공이 가져다준 편향된 딜 프로우(Deal Flow)와 신호 효과에 불과하며, 거절당한 프로포절에 좌절하기보다 독자적인 유통 경로와 팬덤을 직접 구축해야 함을 역설한다.",
+      "url": "https://seths.blog/2026/12/the-selector-myth/",
+      "source": "Seth Godin's Blog",
+      "domain": "Marketing & Brand",
+      "category": "리뷰",
+      "creator_name": "Seth Godin",
+      "creator_insight": "매체나 게이트키퍼의 선택에 의존하지 않고 크리에이터 스스로 다이렉트 브랜딩 체계를 구축해 타겟층과 직접 교신하는 셀프 딜 플랫폼 구축론.",
+      "tags": [
+        "스텔스 브랜딩",
+        "아날로그 브랜딩",
+        "크리에이터경제"
+      ],
+      "execution_techniques": [
+        "Deal Flow Bias Analysis",
+        "Direct-to-Audience Architecture"
+      ],
+      "why": "크리에이티브 피칭이나 브랜드 제안서 거절에 일희일비하지 않고 독자적인 다이렉트 유통 및 팬덤을 만드는 기획자 관점.",
+      "social_proof": "",
+      "depth": 0.91,
+      "image": "https://seths.blog/wp-content/uploads/2018/06/seth_godin_ogimages_v02_18061318.jpg",
+      "pub_date": "2026-12-18T08:00:00.000000"
+    },
+    {
+      "title": "빛과 소리로 재설계한 ‘로우 비전 복싱’: 감각 장애를 넘어서는 상호작용",
+      "content": "일본 후쿠시마 현에서 시각 장애인을 위해 빛과 소리 신호로 사각지대를 재설계한 스포츠 이벤트를 성황리에 개최했다. 선수 슌스케 나리사와와 에이사쿠 오가사와라가 참전한 이 매치는 음향 큐와 링 바닥의 광원 궤적 시스템을 도입하여, 시각 한계를 뛰어넘어 관객과 선수가 공간을 입체적으로 인식하도록 디자인된 인터랙티브 액티베이션이다.",
+      "url": "https://www.brandinginasia.com/a-low-vision-boxing-match-powered-by-light-and-sound/",
+      "source": "Branding in Asia",
+      "domain": "Marketing & Brand",
+      "category": "리뷰",
+      "creator_name": "Low Vision Boxing Organizers",
+      "creator_insight": "신체적 제한 조건을 디딤돌 삼아 빛과 오디오 신호라는 멀티센서리 그래픽으로 경기장의 시노그래피 전체를 재조율한 감각 설계법.",
+      "tags": [
+        "사운드 시노그래피",
+        "유틸리티 미학",
+        "감성적 모듈화"
+      ],
+      "execution_techniques": [
+        "Audio-Visual Space Cueing",
+        "Sensory-Inclusive Scenography"
+      ],
+      "why": "오프라인 브랜드 팝업이나 경험 디자인 시 단순 시각 위주 구성을 넘어 공간 음향과 광원 반응 시스템을 응용하는 팝업 마스터플랜.",
+      "social_proof": "",
+      "depth": 0.89,
+      "image": "https://www.brandinginasia.com/wp-content/uploads/2026/12/Low-Vision-Boxing-in-Japan-4.webp",
+      "pub_date": "2026-12-18T08:00:00.000000"
+    },
+    {
+      "title": "안톤 소콜로프의 도쿄 도시 기억 아카이빙과 스튜디오 개인 공학",
+      "content": "젯브레인스의 비주얼 디렉터 안톤 소콜로프는 10년간 변해버린 도쿄 거리의 구글 맵스 기록을 재구성하며 '영원하지 않은 도시'의 물리적 감각을 기록하는 개인 스튜디오 작업 방식을 공개했다. 그는 모션 그래픽과 3D 렌더링, 수작업 포스터, 그리고 개인 비디오 저널을 결합해 본업의 업무 체계를 개인 프로젝트를 위한 생산 파이프라인으로 전환시켰다.",
+      "url": "https://tympanus.net/codrops/2026/12/06/anton-sokolov-look-harder/",
+      "source": "Codrops",
+      "domain": "Design & Space",
+      "category": "리뷰",
+      "creator_name": "Anton Sokolov",
+      "creator_insight": "거창한 클라이언트 브리프 없이 도쿄 도시의 공간적 질감과 물리적 변이 과정을 3D 툴과 웹 코딩으로 수집·기록하는 독자적 그래픽 아카이빙 프로세스.",
+      "tags": [
+        "디지털 물성 회복",
+        "휴먼 크래프트",
+        "구조적 해체주의"
+      ],
+      "execution_techniques": [
+        "Spatial Memory Archiving",
+        "3D Graphic Video Journaling"
+      ],
+      "why": "브랜드 룩북이나 웹 비주얼 기획 시 도시의 기억과 3D 그래픽 기술을 일상 기록으로 융합하는 크리에이티브 파이프라인.",
+      "social_proof": "",
+      "depth": 0.92,
+      "image": "https://tympanus.net/codrops/wp-content/uploads/2026/12/Matter-of-Making-03-Anton-Sokolov-og.jpg",
+      "pub_date": "2026-12-18T08:00:00.000000"
+    },
+    {
+      "title": "데렉 헌터의 신체적·디지털 공간 융합: 안네 프랭크 AR 포털 디자인",
+      "content": "멀린 스튜디오의 선임 디렉터 데렉 헌터가 제작한 안네 프랭크 AR 모바일 앱은 실제 서가 뒤 비밀 방을 3D AR 포털로 전환시킨 칸 라이언즈 수상작이다. 안네 프랭크의 숨겨진 방과 현대 박해 청소년 4인의 개인 소지품 및 증언 오디오를 디지털 입체 공간으로 결합해 사용자가 물리적 공간에서 역사적 상흔을 체화하게 설계했다.",
+      "url": "https://tympanus.net/codrops/2026/12/11/derek-henry/",
+      "source": "Codrops",
+      "domain": "Design & Space",
+      "category": "리뷰",
+      "creator_name": "Derek Henry (Merlin Studio)",
+      "creator_insight": "물리적 오브젝트(책장)를 AR 인터페이스의 시작점으로 삼아 가상과 현실의 디바이스 경계를 허무는 공간 UX 스토리텔링.",
+      "tags": [
+        "디지털 물성 회복",
+        "구조적 해체주의",
+        "AR공간디자인"
+      ],
+      "execution_techniques": [
+        "Physical-to-Digital AR Portal",
+        "Immersive Audio Object Interaction"
+      ],
+      "why": "브랜드의 역사나 제품 스토리를 오프라인 플래그십 및 AR 공간 앱으로 시각화할 때 가상과 물리적 오브젝트를 접목하는 기법.",
+      "social_proof": "",
+      "depth": 0.94,
+      "image": "https://tympanus.net/codrops/wp-content/uploads/2026/12/derek-henry-designer-spotlight-cover-1600.png",
+      "pub_date": "2026-12-18T08:00:00.000000"
+    },
+    {
+      "title": "뉴욕시 스트리트 재편과 파리형 멀티모달 도시 경험 디자인",
+      "content": "뉴욕 시장 조란 맘다니가 발표한 ‘2027-2031 뉴욕 스트리트 플랜’은 브루클린 플랫부시 아비뉴의 중앙 전용 버스 차로와 교차로 재설계를 포함해 파리, 보고타, 멕시코시티의 도시 미학을 적극 이식하고 있다. 스쿨 스트리트 및 엠파이어 쓰레기통 시스템의 도입으로 삭막했던 뉴욕 거리가 보행자 친화적 럭셔리 공간으로 변모 중이다.",
+      "url": "https://www.fastcompany.com/91657097/the-year-new-yorks-streets-started-to-look-a-lot-more-like-paris",
+      "source": "Fast Company Co.Design",
+      "domain": "Design & Space",
+      "category": "리뷰",
+      "creator_name": "NYC Department of Transportation",
+      "creator_insight": "파리와 보고타의 대중교통 인프라 디자인 요소를 뉴욕이라는 거친 도시 캔버스에 이식해 도시 브랜딩의 톤앤매너를 시각적으로 전면 리셋한 사례.",
+      "tags": [
+        "유틸리티 미학",
+        "감성적 모듈화",
+        "도시브랜딩"
+      ],
+      "execution_techniques": [
+        "Multimodal Urban Scenography",
+        "Public Infrastructure Aesthetics"
+      ],
+      "why": "공간 브랜딩 및 리테일 스트리트 팝업 단지 조성 시 도시 인프라 요소와 보행자 동선을 그래픽적으로 통합하는 스케일 설계.",
+      "social_proof": "",
+      "depth": 0.89,
+      "image": "https://images.fastcompany.com/image/upload/w_1280,q_auto,f_auto,fl_lossy/f_webp,q_auto,c_fit/wp-cms-2/2026/12/p-1-91657097-nyc-looking-like-paris.jpg",
+      "pub_date": "2026-12-18T08:00:00.000000"
+    }
+  ],
+  "popcorn": [
+    {
+      "title": "Sinevibes Drift 무료 오디오 플러그인 엔진",
+      "content": "Lorenz Attractor 프랙탈 방정식을 이용해 정교한 바람 소리와 유기적 파동 음향을 빚어내는 유용한 사운드 디자인 도구.",
+      "url": "https://cdm.link/sinevibes-drift-plug-in-free/",
+      "source": "CDM",
+      "domain": "POPCORN",
+      "category": "스낵/바이럴",
+      "tags": [
+        "사운드디자인",
+        "오디오플러그인"
+      ],
+      "why": "영상 오디오 작업이나 팝업 사운드 스케이프 기획 시 유기적인 바람 소리와 난류 음향 효과를 무상으로 테스트할 기회.",
+      "depth": 0.5,
+      "image": "https://cdm.link/app/uploads/2026/12/Drift-v3-screenshot.png",
+      "pub_date": "2026-12-18T08:00:00.000000"
+    },
+    {
+      "title": "비포(Before)의 시나몬 오렌지 미백 치약",
+      "content": "민트 일색의 고전적인 구강용품 시장을 뒤흔드는 향신료 기반 프리미엄 뷰티 미백 치약 론칭 비주얼.",
+      "url": "https://www.trendhunter.com/trends/cinnamon-orange-whitening-toothpaste",
+      "source": "Trend Hunter",
+      "domain": "POPCORN",
+      "category": "스낵/바이럴",
+      "tags": [
+        "뷰티패키징",
+        "트렌드아이템"
+      ],
+      "why": "진분홍 미학 중심의 리테일 시장에서 고정관념을 깨는 플레이버 조합으로 주목도를 높인 제품 기획 레퍼런스.",
+      "depth": 0.5,
+      "image": "https://cdn.trendhunterstatic.com/phpthumbnails/662/662587/662587_1_468.jpeg",
+      "pub_date": "2026-12-18T08:00:00.000000"
+    },
+    {
+      "title": "홈 하드웨어의 복달아오른 마스코트 '러스티 & 샌디'",
+      "content": "아날로그 마스코트를 다시 전면에 내세워 유머러스하고 엉뚱한 브랜드 인지도를 구축한 위트 넘치는 상업 캠페인.",
+      "url": "https://www.brandinginasia.com/rusty-and-sandy-return-for-home-hardwares-new-brand-platform-via-kerfuffle/",
+      "source": "Branding in Asia",
+      "domain": "POPCORN",
+      "category": "스낵/바이럴",
+      "tags": [
+        "캐릭터마케팅",
+        "브랜드캠페인"
+      ],
+      "why": "세련된 미학 일변도의 캠페인 사이에서 친근하고 엉뚱한 마스코트로 시선을 사로잡는 캐릭터 브랜딩의 좋은 예시.",
+      "depth": 0.5,
+      "image": "https://www.brandinginasia.com/wp-content/uploads/2026/12/Home-Hardware-Rusty-and-Sandy-.webp",
+      "pub_date": "2026-12-18T08:00:00.000000"
+    }
+  ],
+  "macro_keywords": [
+    {
+      "word": "안티-AI 미학",
+      "is_hot": true
+    },
+    {
+      "word": "사운드 시노그래피",
+      "is_hot": true
+    },
+    {
+      "word": "디지털 물성 회복",
+      "is_hot": true
+    },
+    {
+      "word": "노스탤지어 재맥락화",
+      "is_hot": false
+    },
+    {
+      "word": "휴먼 크래프트",
+      "is_hot": true
+    },
+    {
+      "word": "자학적 진정성 마케팅",
+      "is_hot": false
+    },
+    {
+      "word": "구조적 해체주의",
+      "is_hot": false
+    }
+  ]
+}
