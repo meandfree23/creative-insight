@@ -33,7 +33,7 @@
     "name": "abduzeedo.com",
     "url": "https://abduzeedo.com/rss.xml",
     "category": "DESIGN",
-    "fail_count": 2
+    "fail_count": 0
   },
   {
     "name": "honestart.tistory.com",
@@ -222,7 +222,7 @@
     "url": "https://designspotter.com/feed/",
     "category": "DESIGN",
     "name": "Designspotter",
-    "fail_count": 2
+    "fail_count": 0
   },
   {
     "url": "https://rss.blog.naver.com/nkj2001.xml",
@@ -246,7 +246,7 @@
   {
     "url": "http://smadani.com/feed",
     "category": "DESIGN",
-    "fail_count": 0,
+    "fail_count": 1,
     "name": "Shaz Madani Studio"
   },
   {
@@ -353,7 +353,7 @@
     "name": "Street Art Barcelona",
     "url": "https://streetartbcn.com/feed",
     "category": "ART",
-    "fail_count": 0
+    "fail_count": 1
   },
   {
     "name": "Base Elements Blog",
@@ -383,7 +383,7 @@
     "name": "Berlin Art Link",
     "url": "https://www.berlinartlink.com/feed/",
     "category": "ART",
-    "fail_count": 0
+    "fail_count": 1
   },
   {
     "name": "Art Aurea",
