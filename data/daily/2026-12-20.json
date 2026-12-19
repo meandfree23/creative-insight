@@ -1,0 +1,312 @@
+{
+  "date": "2026-12-20",
+  "focusQ": "매끈한 AI 그래픽이 범람할수록 미학의 주도권은 조형적 결함과 자학적 위트에 집착하는 크리에이터들에게 이동한다. 시각 매체는 단순한 결과물이 아니라 연출 맥락과 구조적 해체주의를 증명하는 전투장이다. 미학적 편의주의를 거부하는 냉혹한 기획만이 기호 소비의 서열을 결정한다.",
+  "creator_message": "똑같은 AI 프롬프트 조합으로 찍어낸 조잡한 이미지들에 피로감을 느끼지 않는다면 감각의 퇴화를 겪는 중이다. 이번 큐레이션은 날것의 아날로그 서사와 브랜드의 영악한 구조적 해체주의가 어떻게 대중의 시선을 강탈하는지 보여준다. 뻔한 감성 타령은 치워두고 프레임 세공술과 전략적 해학을 직시하라.",
+  "session": {
+    "timestamp": "2026-12-19T21:54:03.820506",
+    "considered": 44,
+    "selected": 9
+  },
+  "topPicks": [
+    {
+      "title": "1984 London, 단 하나의 붉은 리본으로 그린 전쟁과 인류애의 미학",
+      "content": "국제적십자위원회(ICRC)의 모션 캠페인 'Humanity in War'는 2차 세계대전 아카이브 영상부터 현대 분쟁 현장까지 관통하는 단 하나의 붉은 3D 리본을 메인 오브제로 설정했다. 크리스토퍼 자렛 감독은 조약의 문구가 새겨진 리본이 서서히 올이 풀리고 마모되는 3D VFX 연출을 통해 국제인도법의 위기 상황을 극적으로 시각화했다.",
+      "url": "https://motionographer.com/quickie/1984-london-humanity-in-war/",
+      "source": "Motionographer",
+      "domain": "Cinema & Narrative",
+      "category": "리뷰",
+      "creator_name": "Christopher Jarrett",
+      "creator_insight": "실사 아카이브 영상과 3D 메쉬 연출을 해체하고 재조합하여 메세지의 물리적 마모를 직관적인 은유로 완성했다.",
+      "tags": [
+        "VFX",
+        "모션디렉팅",
+        "브랜드캠페인"
+      ],
+      "execution_techniques": [
+        "Continuous Ribbon VFX Motion",
+        "Archive Footage Compositing"
+      ],
+      "why": "메시지를 텍스트로 설명하려는 게으름을 버리고 붉은 실이라는 메타포 하나로 프레임 전체를 압도하는 시각적 밀도를 학습할 것.",
+      "social_proof": "",
+      "depth": 0.95,
+      "image": "https://i0.wp.com/motionographer.com/wp-content/uploads/2026/12/1984-london-icrc-humanity-in-war-16.jpg?fit=700%2C391&quality=89&ssl=1",
+      "pub_date": "2026-12-20T08:00:00.000000"
+    },
+    {
+      "title": "샘 닉린의 'Desk Distractions', 경직된 사무 공간을 해체하는 90년대 노스탤지어 무브먼트",
+      "content": "포토그래퍼이자 연출가인 샘 닉린은 짧은 단편 영화를 통해 영국 기업 사무실의 어색하고 통제된 환경을 90년대 집무실 데스크 오브제와 댄서 리암 힐의 자유로운 안무로 비틀어낸다. 벤 마샬 촬영감독의 스틸컷 같은 프레임워크 안에서 인지 과부하와 딴짓의 순간을 감각적인 무브먼트 아트워크로 승화시켰다.",
+      "url": "https://www.nowness.com/films/desk-distractions-sam-nicklin/",
+      "source": "NOWNESS",
+      "domain": "Cinema & Narrative",
+      "category": "리뷰",
+      "creator_name": "Sam Nicklin",
+      "creator_insight": "지루한 공간 오브제에 신체 안무를 결합하여 일상적 억압을 감각적인 노스탤지어 미학으로 전환했다.",
+      "tags": [
+        "NOWNESS",
+        "무브먼트디자인",
+        "감성적 모듈화"
+      ],
+      "execution_techniques": [
+        "Hyperfocus Kinetic Choreography",
+        "Retro Office Prop Set Design"
+      ],
+      "why": "공간의 경직성을 깨뜨리는 신체 연출과 오피스 오브제의 감각적 모듈화 기법을 광고 필름에 적용하는 힌트를 제공한다.",
+      "social_proof": "",
+      "depth": 0.92,
+      "image": "https://www.nowness.com/media/gsaih3d0/still-2026-12-09-092052_515.jpg",
+      "pub_date": "2026-12-20T08:00:00.000000"
+    },
+    {
+      "title": "단편 영화 'The Mirror', 현대 미술계의 관음증과 숏폼 도파민에 던지는 풍자",
+      "content": "유명 퍼포먼스 아티스트 메이 엘 바루디의 전시회 현장을 담은 블랙 코미디 단편 영화다. 갤러리 한복판에서 벌어지는 돌발적인 사건과 이를 틱톡이나 릴스처럼 소비하며 스마트폰 화면으로 중계하기 바쁜 관객들의 속물적인 본성을 날카로운 프레임으로 사포질하듯 묘사한다.",
+      "url": "https://filmshortage.com/dailyshortpicks/the-mirror/",
+      "source": "Film Shortage",
+      "domain": "Cinema & Narrative",
+      "category": "리뷰",
+      "creator_name": "May El Baroudy",
+      "creator_insight": "퍼포먼스 아트의 우연성과 SNS 관음주의를 숏폼 프레임의 인터랙션 구조로 패러디했다.",
+      "tags": [
+        "풍자단편",
+        "시네마틱프레이밍",
+        "현대미술비판"
+      ],
+      "execution_techniques": [
+        "Social Media Aspect Ratio Framing",
+        "Satirical Ensemble Pacing"
+      ],
+      "why": "관객이 타인의 비극조차 콘텐츠로 소비하는 현상을 미학적 렌즈로 비트는 연출 전략을 확인할 수 있다.",
+      "social_proof": "",
+      "depth": 0.9,
+      "image": "https://filmshortage.com/wp-content/uploads/2026/12/shortpicks-the-mirror.jpg",
+      "pub_date": "2026-12-20T08:00:00.000000"
+    },
+    {
+      "title": "성수동 무비랜드와 민희진의 큐레이션으로 읽는 페드로 알모도바르의 원색 미학",
+      "content": "성수동의 독립 영화관 무비랜드에서 민희진 대표가 큐레이팅한 페드로 알모도바르의 영화 '나쁜 교육' 상영을 계기로, 강렬한 원색 연출과 과감한 시각적 구도가 로컬 크리에이티브 씬에 던지는 영향을 다룬다. 서사보다 시각적 디렉팅과 원색의 미학이 브랜드 팬덤의 취향 설계에 작동하는 방식을 조명한다.",
+      "url": "https://www.artinsight.co.kr/news/view.php?no=83749",
+      "source": "Art Insight",
+      "domain": "Korean Code",
+      "category": "리뷰",
+      "creator_name": "민희진",
+      "creator_insight": "영화적 색채 원형을 브랜딩의 감각적 기호로 가져와 성수동 상권 내 팝업 큐레이션으로 재맥락화했다.",
+      "tags": [
+        "무비랜드",
+        "민희진큐레이션",
+        "노스탤지어 재맥락화"
+      ],
+      "execution_techniques": [
+        "Color Master Cinematic Curation",
+        "Spatial Cinema Activation"
+      ],
+      "why": "영화적 서사를 브랜딩 및 공간 팝업과 결합하여 감성적 팬덤을 구축하는 국내 크리에이티브 로컬의 정수를 보여준다.",
+      "social_proof": "",
+      "depth": 0.96,
+      "image": "https://www.artinsight.co.kr/data/tmp/2612/20261216233101_svaziouq.jpg",
+      "pub_date": "2026-12-20T08:00:00.000000"
+    },
+    {
+      "title": "볼드 스칸디나비아, 삼각 유리 건축을 해체해 완성한 보니에르 콘스트홀의 새 아이덴티티",
+      "content": "스톡홀름의 현대미술관 보니에르 콘스트홀을 위해 볼드 스칸디나비아 디자인 스튜디오가 제작한 브랜딩 프로젝트다. 건축가 요한 셀싱이 설계한 특유의 유리 렌즈 형태 삼각형 건물 구조를 기하학적 그리드로 추상화하여, 타이포그래피와 공간 레이아웃 전반을 지배하는 동적 엠블럼으로 전환시켰다.",
+      "url": "https://bpando.org/2026/12/16/bold-scandinavia-art-gallery-bonniers-konsthall/",
+      "source": "BP&O",
+      "domain": "Design & Space",
+      "category": "리뷰",
+      "creator_name": "Bold Scandinavia",
+      "creator_insight": "건물 파사드의 건축적 특성을 그래픽 레이아웃의 가변적 프레임워크로 해체 및 재구성했다.",
+      "tags": [
+        "구조적 해체주의",
+        "건축적그래픽",
+        "미술관브랜딩"
+      ],
+      "execution_techniques": [
+        "Architectural Abstraction Grid",
+        "Dynamic Triangular Typography"
+      ],
+      "why": "공간의 물리적 요소를 브랜드 그래픽 그래머로 치환하는 정교한 시각적 구조화 시스템의 예시.",
+      "social_proof": "",
+      "depth": 0.94,
+      "image": "https://bpando.org/wp-content/uploads/bold-scandinavia-bonniers-konsthall-brand-identity-design-bpo-review-wordmark-orange-1024x576.avif",
+      "pub_date": "2026-12-20T08:00:00.000000"
+    },
+    {
+      "title": "자크 마리 마지, 스탠리 큐브릭 '시계태엽 오렌지'의 디테일을 아이웨어로 이식하다",
+      "content": "하이엔드 아이웨어 브랜드 자크 마리 마지가 스탠리 큐브릭 감독의 1971년작 '시계태엽 오렌지' 영화 속 오브제들을 한정판 프레임으로 출시했다. 주인공 알렉스의 침대보 패턴을 아세테이트 내부 코어에 각인하고, 코로바 밀크 바의 벽면 폰트 및 영화 속 자동차 바디 곡선을 몰로코 벨로세트 실루엣으로 정밀 세공했다.",
+      "url": "https://hypebeast.kr/2026/12/jacques-marie-mage-stanley-kubrick-a-clockwork-orange-eyewear-release-info",
+      "source": "Hypebeast Korea",
+      "domain": "Design & Space",
+      "category": "리뷰",
+      "creator_name": "Jacques Marie Mage",
+      "creator_insight": "영화 프레임 속 극미세한 미학 요소를 하이엔드 아이웨어 템플에 수공예 실크스크린처럼 이식했다.",
+      "tags": [
+        "스탠리큐브릭",
+        "디지털 물성 회복",
+        "아이웨어디자인"
+      ],
+      "execution_techniques": [
+        "Cinematic Detail Engraving",
+        "Sculptural Acetate Beveling"
+      ],
+      "why": "컬트 영화의 상징적 요소를 뻔한 로고 프린팅이 아닌 3D 아세테이트 마감의 디테일로 재해석하는 브랜드 기법.",
+      "social_proof": "",
+      "depth": 0.91,
+      "image": "https://image-cdn.hypb.st/https%3A%2F%2Fkr.hypebeast.com%2Ffiles%2F2026%2F12%2Fjmm-clockwork-orange-home.jpg?w=800&cbr=1&q=90&fit=max",
+      "pub_date": "2026-12-20T08:00:00.000000"
+    },
+    {
+      "title": "로켓의 팟캐스트 전략, 인간과 LLM 검색엔진을 동시에 타깃팅하는 전략적 콘텐츠",
+      "content": "금융 기업 로켓(Rocket)의 최고마케팅책임자(CMO) 조나단 밀덴홀은 인간 오디언스뿐만 아니라 생성형 AI 검색 알고리즘(LLM)이 수집하고 학습하기 최적화된 오디오 팟캐스트 전략을 발표했다. 텍스트 스크립트와 음성 데이터 구조를 미세 정제해 AI 검색 추천 지분을 독점하는 GEO 파이프라인을 구축했다.",
+      "url": "https://www.marketingdive.com/news/why-rocket-created-a-podcast-to-meet-the-needs-of-consumers-and-llms/885931/",
+      "source": "Marketing Dive",
+      "domain": "Marketing & Brand",
+      "category": "리뷰",
+      "creator_name": "Jonathan Mildenhall",
+      "creator_insight": "소비자 감성과 AI 알고리즘 스크래핑 구조를 동시에 만족하는 다층적 음성 인터페이스 기획.",
+      "tags": [
+        "GEO 엔터테인먼트",
+        "LLM최적화",
+        "콘텐츠전략"
+      ],
+      "execution_techniques": [
+        "Generative Engine Optimization",
+        "Dual-Audience Audio Scripting"
+      ],
+      "why": "AI 검색 시대에 생성형 알고리즘에게 브랜드를 먼저 학습시키는 유연하고 기민한 마케팅 아키텍처.",
+      "social_proof": "",
+      "depth": 0.93,
+      "image": "https://imgproxy.divecdn.com/EyAj62YTM3HGTdIf4lMOxYm-iyZ7dBBlV9vCcnOCjgg/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9yb2NrZXQtcG9kY2FzdC5wbmc=.webp",
+      "pub_date": "2026-12-20T08:00:00.000000"
+    },
+    {
+      "title": "2026 에이전시 홀리데이 카드, 광고계의 자기비하적 위트와 자학적 진정성",
+      "content": "Adweek가 선정한 2026년 크리에이티브 에이전시들의 홀리데이 캠페인 모음집이다. 클라이언트와의 피 말리는 수정 과정과 피로감을 12가지 바이럴 트렌드 쿠키 세트로 만들어 패러디한 Rise and Shine and Partners 등, 진지한 인사말 대신 자학적 위트와 솔직함으로 브랜드 호감도를 올려놓는 정교한 전략을 보여준다.",
+      "url": "https://www.adweek.com/agencies/7-agency-holiday-cards-that-pay-it-forward-and-poke-fun-at-adland-in-2026/",
+      "source": "Adweek",
+      "domain": "Marketing & Brand",
+      "category": "리뷰",
+      "creator_name": "Rise and Shine and Partners",
+      "creator_insight": "업계의 부조리함을 풍자적인 물리적 굿즈로 재해석해 브랜드 간의 유대감을 형성시켰다.",
+      "tags": [
+        "자학적 진정성 마케팅",
+        "에이전시캠페인",
+        "브랜드위트"
+      ],
+      "execution_techniques": [
+        "Self-Deprecating Physical Merchandising",
+        "Trend Satire Packaging"
+      ],
+      "why": "감성팔이식 연말 메시지를 버리고 업계 내부의 페인 포인트를 위트 있게 비틀어 진정성을 획득하는 마케팅 기술.",
+      "social_proof": "",
+      "depth": 0.89,
+      "image": "https://static-www.adweek.com/wp-content/uploads/2026/12/agency-holiday-card-countdown.png?w=600&h=315&crop=1",
+      "pub_date": "2026-12-20T08:00:00.000000"
+    },
+    {
+      "title": "아멜리 하디의 'A Wolf In The Suburbs', 관료제에 맞서는 노년의 안티-AI 다큐멘터리",
+      "content": "감독 아멜리 하디의 새 단편 'A Wolf In The Suburbs'는 잔디를 가꾸라는 교외 관료제의 정형화된 규제에 맞서 마당을 야생 상태로 방치하는 80세 노인 울프 럭의 법적 투쟁을 그린다. 인공적인 질서에 반기를 드는 안티-AI 미학적 태도를 시적이면서도 서늘한 인물 다큐멘터리 연출로 풀어냈다.",
+      "url": "https://www.shortoftheweek.com/2026/12/09/a-wolf-in-the-suburbs/",
+      "source": "Short of the Week",
+      "domain": "Cinema & Narrative",
+      "category": "리뷰",
+      "creator_name": "Amélie Hardy",
+      "creator_insight": "개인의 완강한 생태적 고집을 시적 비유와 절제된 렌즈 프레이밍으로 담아내 교외의 위선을 폭로했다.",
+      "tags": [
+        "안티-AI 미학",
+        "다큐멘터리디렉팅",
+        "휴먼 크래프트"
+      ],
+      "execution_techniques": [
+        "Procedural Poetic Framing",
+        "Suburban Absurdity Lighting"
+      ],
+      "why": "인위적으로 정돈된 통제를 거부하는 인물의 디테일을 과장 없이 날카로운 카메라워크로 포착하는 노하우.",
+      "social_proof": "",
+      "depth": 0.88,
+      "image": "https://www.shortoftheweek.com/wp-content/uploads/2026/12/Travelling_A-Wolf-In-The-Suburbs_2026_Still_3_WEB-1024x614.jpg",
+      "pub_date": "2026-12-20T08:00:00.000000"
+    }
+  ],
+  "popcorn": [
+    {
+      "title": "'플레이 하우스' 공식 트레일러: 곰팡이 든 VHS에 담긴 기괴한 어린이 프로",
+      "content": "지하실 리모델링 도중 발견된 미방영 어린이 TV 프로그램 VHS 테이프가 현실을 오염시키는 블룸하우스의 신작 공포 영화 트레일러.",
+      "url": "https://hypebeast.kr/2026/12/focus-features-blumhouse-play-house-horror-official-trailer-release-info",
+      "source": "Hypebeast Korea",
+      "domain": "POPCORN",
+      "category": "스낵/바이럴",
+      "tags": [
+        "블룸하우스",
+        "아날로그 브랜딩"
+      ],
+      "why": "아날로그 매체(VHS)의 그로테스크한 미학을 아날로그 브랜딩 기법으로 풀어낸 상업 영상 레퍼런스.",
+      "depth": 0.5,
+      "image": "https://image-cdn.hypb.st/https%3A%2F%2Fkr.hypebeast.com%2Ffiles%2F2026%2F12%2Ffocus-features-blumhouse-play-house-horror-official-trailer-release-info-000.jpg?w=800&cbr=1&q=90&fit=max",
+      "pub_date": "2026-12-20T08:00:00.000000"
+    },
+    {
+      "title": "모듈러 신디사이저로 구현한 유클리드 기하학 비주얼 사운드",
+      "content": "영국 듀오 Dots가 Pamela's Pro Workout 모듈을 활용해 수리적 파형과 랜덤 패턴으로 최면적인 음악을 생성하는 사운드 시노그래피 세션.",
+      "url": "https://cdm.link/dots-do-rhythms-with-pam/",
+      "source": "CDM",
+      "domain": "POPCORN",
+      "category": "스낵/바이럴",
+      "tags": [
+        "사운드 시노그래피",
+        "테크아트"
+      ],
+      "why": "사운드 디자인 기법을 정밀한 기하학적 비주얼 모듈화로 직관화하는 모듈러 인터페이스 레퍼런스.",
+      "depth": 0.5,
+      "image": "https://cdm.link/app/uploads/2026/12/workout-video.jpg",
+      "pub_date": "2026-12-20T08:00:00.000000"
+    },
+    {
+      "title": "피그마를 버리고 자바스크립트 144프레임 코딩으로 그린 애니메이션",
+      "content": "디자인 툴 대신 순수 JavaScript 코드로 144프레임의 손그림 느낌 커버 아트를 9초 만에 렌더링한 크리에이티브 코딩 실험.",
+      "url": "https://medium.com/@nuvoholdings/i-drew-a-medium-cover-in-javascript-instead-of-opening-figma-f2d01bb0f9d2?source=rss------creative_coding-5",
+      "source": "Medium Creative Coding",
+      "domain": "POPCORN",
+      "category": "스낵/바이럴",
+      "tags": [
+        "크리에이티브코딩",
+        "유틸리티 미학"
+      ],
+      "why": "디자인 GUI 환경의 한계를 넘어서는 개발 기반 크리에이티비티의 유틸리티 미학.",
+      "depth": 0.5,
+      "image": "https://cdn-images-1.medium.com/max/1400/1*POemXsQSh1fs3rbZ1YC8uQ.png",
+      "pub_date": "2026-12-20T08:00:00.000000"
+    }
+  ],
+  "macro_keywords": [
+    {
+      "word": "안티-AI 미학",
+      "is_hot": true
+    },
+    {
+      "word": "디지털 물성 회복",
+      "is_hot": true
+    },
+    {
+      "word": "노스탤지어 재맥락화",
+      "is_hot": false
+    },
+    {
+      "word": "자학적 진정성 마케팅",
+      "is_hot": true
+    },
+    {
+      "word": "구조적 해체주의",
+      "is_hot": false
+    },
+    {
+      "word": "GEO 엔터테인먼트",
+      "is_hot": true
+    },
+    {
+      "word": "감성적 모듈화",
+      "is_hot": false
+    },
+    {
+      "word": "사운드 시노그래피",
+      "is_hot": false
+    }
+  ]
+}

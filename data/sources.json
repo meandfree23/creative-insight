@@ -246,7 +246,7 @@
   {
     "url": "http://smadani.com/feed",
     "category": "DESIGN",
-    "fail_count": 1,
+    "fail_count": 0,
     "name": "Shaz Madani Studio"
   },
   {
@@ -353,7 +353,7 @@
     "name": "Street Art Barcelona",
     "url": "https://streetartbcn.com/feed",
     "category": "ART",
-    "fail_count": 1
+    "fail_count": 0
   },
   {
     "name": "Base Elements Blog",
@@ -383,7 +383,7 @@
     "name": "Berlin Art Link",
     "url": "https://www.berlinartlink.com/feed/",
     "category": "ART",
-    "fail_count": 1
+    "fail_count": 2
   },
   {
     "name": "Art Aurea",
@@ -755,5 +755,15 @@
     "name": "Marketing Brew",
     "url": "https://www.marketingbrew.com/feed",
     "category": "MARKETING"
+  },
+  {
+    "name": "Booooooom",
+    "url": "https://www.booooooom.com/feed/",
+    "category": "ART"
+  },
+  {
+    "name": "Art F City",
+    "url": "https://artfcity.com/feed/",
+    "category": "ART"
   }
 ]
