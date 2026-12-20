@@ -765,5 +765,25 @@
     "name": "Art F City",
     "url": "https://artfcity.com/feed/",
     "category": "ART"
+  },
+  {
+    "name": "디자인프레스 (Design Press)",
+    "url": "https://rss.blog.naver.com/designpress2016.xml",
+    "category": "KOREAN_TREND"
+  },
+  {
+    "name": "브랜드브리프 (Brand Brief)",
+    "url": "http://www.brandbrief.co.kr/rss/allArticle.xml",
+    "category": "KOREAN_TREND"
+  },
+  {
+    "name": "매드타임스 (MAD Times)",
+    "url": "http://www.madtimes.org/rss/allArticle.xml",
+    "category": "KOREAN_TREND"
+  },
+  {
+    "name": "플래텀 (Platum)",
+    "url": "https://platum.kr/feed",
+    "category": "KOREAN_TREND"
   }
 ]
