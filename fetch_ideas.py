@@ -177,39 +177,46 @@ def get_smart_fallback_image(domain, source_name):
     
     return f"https://placehold.co/800x600/{bg_color}/FFFFFF?text={encoded_text}&font=playfair-display"
 
+NOT_AN_IMAGE = re.compile(
+    r"(facebook\.com/tr\b|doubleclick\.net|google-analytics\.com|gravatar\.com/avatar|pixel\.wp\.com|stats\.wp\.com|"
+    r"scorecardresearch\.com|\.(mp4|mov|webm|m4v|mp3|m4a|wav|pdf)(\?|#|$))", re.I)
+
+def _is_image(url):
+    return bool(url) and not NOT_AN_IMAGE.search(url)
+
 def extract_image(entry, domain="DESIGN", source_name=""):
     # 1. Media Content
     if hasattr(entry, 'media_content') and entry.media_content:
         for mc in entry.media_content:
-            if mc.get('url'): return mc.get('url')
+            if _is_image(mc.get('url')): return mc.get('url')
     # 2. Media Thumbnail
     if hasattr(entry, 'media_thumbnail') and entry.media_thumbnail:
         for mt in entry.media_thumbnail:
-            if mt.get('url'): return mt.get('url')
+            if _is_image(mt.get('url')): return mt.get('url')
     # 3. Enclosures
     if hasattr(entry, 'enclosures') and entry.enclosures:
         for enc in entry.enclosures:
-            if enc.get('href'): return enc.get('href')
+            if _is_image(enc.get('href')): return enc.get('href')
     # 4. Links
     if hasattr(entry, 'links') and entry.links:
         for lk in entry.links:
-            if lk.get('type', '').startswith('image/') and lk.get('href'):
+            if lk.get('type', '').startswith('image/') and _is_image(lk.get('href')):
                 return lk.get('href')
     # 5. HTML img in summary or description
     summary = getattr(entry, "summary", getattr(entry, "description", ""))
     match = re.search(r'<img[^>]+src=["\']([^"\']+)["\']', summary)
-    if match and match.group(1):
+    if match and _is_image(match.group(1)):
         return match.group(1)
     # 6. HTML img in full content
     if hasattr(entry, 'content') and entry.content:
         for c in entry.content:
             val = getattr(c, 'value', '')
             match = re.search(r'<img[^>]+src=["\']([^"\']+)["\']', val)
-            if match and match.group(1):
+            if match and _is_image(match.group(1)):
                 return match.group(1)
     # 7. Image attribute
     if hasattr(entry, 'image') and entry.image:
-        if isinstance(entry.image, dict) and entry.image.get('href'):
+        if isinstance(entry.image, dict) and _is_image(entry.image.get('href')):
             return entry.image.get('href')
     # Smart dynamic fallback only as last resort
     return get_smart_fallback_image(domain, source_name)
@@ -316,6 +323,7 @@ def scrape_metadata(url):
         image = ""
         og_img = soup.find("meta", property="og:image")
         if og_img: image = og_img.get("content", "")
+        if image and not _is_image(image): image = ""
             
         if not title: return None
         
