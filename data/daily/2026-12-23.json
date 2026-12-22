@@ -1,0 +1,308 @@
+{
+  "date": "2026-12-23",
+  "focusQ": "생성형 AI의 거품이 걷힌 자리에 남은 것은 조잡한 자동화 콘텐츠가 아닌 벼려진 직관과 정교한 기획의 무게감이다. 미시적 IP 변용부터 대형 스포츠 브랜드의 영리한 컬래버레이션까지, 시장은 이제 겉치레용 미학이 아닌 명확한 서사적 뼈대를 요구한다. 크리에이티브의 본질은 기술의 남용이 아닌 기획의 칼날을 얼마나 뾰족하게 세우느냐에 달려 있다.",
+  "creator_message": "양산형 AI 콘텐츠와 불필요한 마케팅 소음에 지친 기획자들에게 필요한 건 영혼 없는 칭찬이 아닌 칼날 같은 비평이다. 오늘 선별한 데이터는 공허한 붐을 넘어 실질적인 상업적 성과와 미학적 해상도를 증명한 사례들이다. 텍스트 뒤에 숨지 말고 진짜 연출력과 전략으로 승부하라.",
+  "session": {
+    "timestamp": "2026-12-22T23:25:31.862525",
+    "considered": 44,
+    "selected": 9
+  },
+  "topPicks": [
+    {
+      "title": "타겟의 연말 광고 전략: 벼락치기 쇼퍼를 사로잡는 위트와 팻 리건의 페르소나",
+      "content": "미국 유통 거인 타겟(Target)이 연말 막바지 쇼핑객을 겨냥해 드라마 '핵스(Hacks)'의 작가이자 코미디언인 팻 리건(Pat Regan)을 기용한 캠페인을 공개했다. 연말 미루기 습관을 가진 소비자들의 심리를 사실적이고 자학적인 유머로 풀어내며 단순 할인이 아닌 공감형 서사로 구매를 유도한다. 미디어 파편화 시대에 짧고 강렬한 숏폼 코미디 호흡을 적용해 연말 유통 광고의 진부함을 정면으로 돌파했다.",
+      "url": "https://www.marketingdive.com/news/how-target-is-tailoring-its-holiday-ads-to-reach-last-minute-shoppers/886280/",
+      "source": "Marketing Dive",
+      "domain": "Marketing & Brand",
+      "category": "리뷰",
+      "creator_name": "Pat Regan & Target Creative Team",
+      "creator_insight": "완벽한 연말 분위기를 연출하는 대신 소비자의 실제 무능력함과 벼락치기 습관을 코미디 요소로 역이용해 브랜드 친밀도를 극대화했다.",
+      "tags": [
+        "리테일마케팅",
+        "자학적 진정성 마케팅",
+        "유머캠페인"
+      ],
+      "execution_techniques": [
+        "#SelfDeprecatingHumor",
+        "#CharacterDrivenSpot"
+      ],
+      "why": "소비자 죄책감을 덜어주는 유유자적한 캐릭터 연출이 어떻게 즉각적인 로컬 매장 방문과 매출 전환으로 이어지는지 보여주는 텍스트북.",
+      "social_proof": "2개 매체 동시 포착: how target / pat regan",
+      "depth": 0.95,
+      "image": "https://placehold.co/800x600/172554/FFFFFF?text=Marketing%20Dive%0A%28MARKETING%29&font=playfair-display",
+      "pub_date": "2026-12-23T08:00:00.000000"
+    },
+    {
+      "title": "마이애미 히트 x GTA VI: 링크드인 메시지 한 장으로 시작된 역사적 컬래버레이션",
+      "content": "NBA 구단 마이애미 히트가 GTA VI 출시 전야에 경기장 Kaseya Center 전체를 게임 속 '바이스 시티(Vice City)'로 탈바꿈시키며 NBA 역사상 최고 굿즈 매출을 기록했다. 구단명을 'Vice City Narcos'로 바꾸고 게임 속 그래픽 톤과 사운드트랙을 경기 연출 전체에 이식했다. 코트 위 조명과 전광판 UI까지 게임 화면처럼 재설계해 팝컬처 IP와 프로 스포츠의 경계를 완전히 허물었다.",
+      "url": "https://www.fastcompany.com/91661924/gta-vi-miami-heat-vice-city?partner=rss&utm_source=rss&utm_medium=feed&utm_campaign=rss+fastcompany&utm_content=rss",
+      "source": "Fast Company Co.Design",
+      "domain": "Marketing & Brand",
+      "category": "리뷰",
+      "creator_name": "Miami Heat Brand Team & Rockstar Games",
+      "creator_insight": "단순 로고 스폰서십을 넘어 경기장 전체의 공간 시노그래피를 비디오게임 세계관으로 대체하는 과감한 브랜딩 단행.",
+      "tags": [
+        "GEO 엔터테인먼트",
+        "IP 융합 액티베이션",
+        "스포츠브랜딩"
+      ],
+      "execution_techniques": [
+        "#WorldBuildingIntegration",
+        "#ImmersiveArenaStyling"
+      ],
+      "why": "Z세대가 열광하는 메가 IP의 세계관을 오프라인 경기장에 입혀 유대감을 매출 폭발로 연결한 성공적 브랜딩 구조.",
+      "social_proof": "",
+      "depth": 0.92,
+      "image": "https://images.fastcompany.com/image/upload/w_1280,q_auto,f_auto,fl_lossy/f_webp,q_auto,c_fit/wp-cms-2/2026/12/p-1-91661924-gta-miami-heat.jpg",
+      "pub_date": "2026-12-23T08:00:00.000000"
+    },
+    {
+      "title": "2027 크리에이티브 전망: 더 정교해진 크래프트와 양질의 데이터가 만드는 탈-평범성",
+      "content": "캠페인 라이브가 글로벌 크리에이티브 리더들과 함께 조망한 2027년 트렌드 리포트. AI가 쏟아내는 평범한 비주얼에 대한 반발로 인해 정교한 손기술을 강조하는 '휴먼 크래프트'와 미시적 서사를 다루는 브랜디드 에피소드 콘텐츠가 부상하고 있다. 단순히 파격적인 비주얼을 선보이는 것을 넘어 브랜드 철학과 자연스럽게 연결되는 스토리를 통해 장기적인 브랜드 호감도를 구축하는 전략이 핵심이다.",
+      "url": "https://www.campaignlive.com/article/creative-predictions-2027-craft-better-data-less-mediocrity/1978103",
+      "source": "Campaign Live",
+      "domain": "Marketing & Brand",
+      "category": "리뷰",
+      "creator_name": "Andrew Panay, Jordana Freydberg",
+      "creator_insight": "양산형 AI 미학에 반기를 들고 제작 비하인드를 공개하거나 정교한 수작업 감성을 노출하여 진정성을 확보하는 전략.",
+      "tags": [
+        "휴먼 크래프트",
+        "안티-AI 미학",
+        "트렌드예측"
+      ],
+      "execution_techniques": [
+        "#AnalogResurgence",
+        "#EpisodicStorytelling"
+      ],
+      "why": "자동화 도구가 넘쳐나는 시대에 크리에이터가 승부해야 할 지점은 기술이 아닌 디테일한 연출 완성도임을 보여준다.",
+      "social_proof": "",
+      "depth": 0.9,
+      "image": "https://cached.imagescaler.hbpl.co.uk/resize/scaleHeight/150/cached.offlinehbpl.hbpl.co.uk/news/SUC/coinbase-your-way-out-UWP-CUS.jpg",
+      "pub_date": "2026-12-23T08:00:00.000000"
+    },
+    {
+      "title": "오픈서베이 2026 결산: 데이터로 읽는 한국 소비자의 AI 검색과 K-푸드 생태계",
+      "content": "오픈서베이가 발행한 2026 연말결산 리포트에 따르면 국내 소비자의 생성형 AI 검색 이용 패턴이 정착 단계에 접어들었다. 텍스트 키워드 탐색에서 연쇄 질의형 대화로 검색 패러다임이 전환되었으며, 제미나이와 챗GPT의 양강 구도가 굳어졌다. 동시에 K-푸드는 단순 붐을 지나 재한 외국인 및 글로벌 시장에서 일상적인 식문화로 확장되며 카테고리 고도화 양상을 보인다.",
+      "url": "https://blog.opensurvey.co.kr/article/trendreport-2026-recap/",
+      "source": "오픈서베이 블로그",
+      "domain": "Korean Code",
+      "category": "리뷰",
+      "creator_name": "오픈서베이 데이터인사이트 팀",
+      "creator_insight": "검색 행동 패턴의 변화가 브랜드의 디지털 접점 설계 방식을 근본적으로 재편하고 있음을 데이터로 입증.",
+      "tags": [
+        "소비자트렌드",
+        "AI검색패턴",
+        "K푸드데이터"
+      ],
+      "execution_techniques": [
+        "#DataDrivenInsight",
+        "#BehavioralAnalysis"
+      ],
+      "why": "국내 크리에이터가 타깃 캠페인을 기획할 때 반영해야 할 대화형 AI UI 및 K-컬처 소비층의 실제 데이터를 제공한다.",
+      "social_proof": "",
+      "depth": 0.88,
+      "image": "https://blog.opensurvey.co.kr/wp-content/uploads/2026/12/26tr_blog_thum.png",
+      "pub_date": "2026-12-23T08:00:00.000000"
+    },
+    {
+      "title": "Best of Stash 2026: 독창적 캐릭터 애니메이션과 프레임 디렉팅의 정수",
+      "content": "모션 모음집 스태시(Stash)가 2026년을 빛낸 최우수 캐릭터 애니메이션 작업들을 공개했다. 파리 Mathematic 스튜디오의 아일랜드식 아이소메트릭 맥시멀리즘부터 정충 감독이 어덜트 스웸을 위해 제작한 광기 어린 2D 아날로그 애니메이션까지 다채롭다. 3D 리얼리즘에 의존하지 않고 캐릭터 본연의 과장된 폼과 기이한 템포로 시청자의 시선을 포획하는 그래픽 연출이 돋보인다.",
+      "url": "https://www.stashmedia.tv/best-of-stash-2026-characters/",
+      "source": "Stash Media",
+      "domain": "Cinema & Narrative",
+      "category": "리뷰",
+      "creator_name": "Cheng-Hsu Chung, Mathieu Betard",
+      "creator_insight": "캐릭터의 결핍과 집착을 기괴하고 유쾌한 프레임 템포로 시각화해 3초 안에 시선을 사로잡는 연출력.",
+      "tags": [
+        "모션디렉팅",
+        "캐릭터애니메이션",
+        "시각적해체주의"
+      ],
+      "execution_techniques": [
+        "#IsometricMaximalism",
+        "#ExaggeratedTiming"
+      ],
+      "why": "영상 연출가에게 현실적 재현보다 매력적인 스타일라이제이션과 타이밍 조절이 전달하는 시각적 쾌감을 일깨운다.",
+      "social_proof": "",
+      "depth": 0.91,
+      "image": "http://www.stashmedia.tv/wp-content/uploads/Best-of-Stash-2025-SHORT-FILMS-_-STASH-MAGZINE4.jpg",
+      "pub_date": "2026-12-23T08:00:00.000000"
+    },
+    {
+      "title": "스털린 하조 인터뷰: 독립 영화의 날카로운 감각을 인디애나 TV 시리즈로 이식하는 법",
+      "content": "스털린 하조 감독이 영화 매거진과의 인터뷰에서 '레저베이션 독스'와 '더 로우다운'을 거치며 구축한 연출관을 털어놓았다. 인디 영화의 문법인 인물 중심 카메라와 인디애나 지역색을 상업 TV 시리즈에 그대로 이식해 독보적인 유머와 서정성을 연출한다. 대형 자본 앞에서도 자신의 문화적 뿌리와 커뮤니티 서사를 잃지 않는 장르 변용 전략을 강조한다.",
+      "url": "https://filmmakermagazine.com/134927-sterlin-harjo-stays-on-outskirts-of-outskirts/",
+      "source": "Filmmaker Magazine",
+      "domain": "Cinema & Narrative",
+      "category": "인터뷰",
+      "creator_name": "Sterlin Harjo",
+      "creator_insight": "상업적 타협 대신 미학적 고집을 다큐멘터리적 질감으로 벼려내어 헐리우드 프라임타임의 패러다임을 바꿈.",
+      "tags": [
+        "영상연출",
+        "내러티브디렉팅",
+        "인디펜던트시네마"
+      ],
+      "execution_techniques": [
+        "#AuthenticLocationalFraming",
+        "#CharacterDrivenNarrative"
+      ],
+      "why": "상업 마케팅 및 브랜드 숏폼 영상 제작 시 독창적 세계관을 잃지 않으면서 대중성을 획득하는 균형감을 배울 수 있다.",
+      "social_proof": "",
+      "depth": 0.89,
+      "image": "https://cdn.filmmakermagazine.com/uploads/2026/12/image-1-940x400.avif",
+      "pub_date": "2026-12-23T08:00:00.000000"
+    },
+    {
+      "title": "모션그래퍼 20주년 타임머신: 20년의 아카이브가 보여주는 모션 디자인의 궤적",
+      "content": "모션 디자인 커뮤니티 모션그래퍼(Motionographer)가 20주년을 맞아 인터랙티브 타임머신 타임라인을 구축했다. 2006년 플래시 스타일 미학부터 2026년 3D 가상 그래픽 및 하이브리드 미디어까지 모션 아트의 진화 과정을 한눈에 감상할 수 있다. 시대를 아우르는 명작들의 연출 기법과 인터페이스 프레임 변화를 타임라인 조작을 통해 시각적으로 체감할 수 있도록 구성했다.",
+      "url": "https://motionographer.com/2026/12/21/we-built-you-a-time-machine/",
+      "source": "Motionographer",
+      "domain": "Cinema & Narrative",
+      "category": "리뷰",
+      "creator_name": "Motionographer Editorial Team",
+      "creator_insight": "과거의 아날로그 그래픽 유산을 현대적 웹 UX 타임라인과 결합해 아카이빙 자체를 하나의 비주얼 아트로 승화.",
+      "tags": [
+        "모션그래픽",
+        "디지털물성회복",
+        "인터랙티브디자인"
+      ],
+      "execution_techniques": [
+        "#ScrubbableTimeline",
+        "#ArchiveVisualisation"
+      ],
+      "why": "모션 아티스트 및 디렉터들에게 트렌드의 부침 속에서도 변하지 않는 시각적 원형과 조형미를 복기하게 만드는 아카이브.",
+      "social_proof": "",
+      "depth": 0.87,
+      "image": "https://i0.wp.com/motionographer.com/wp-content/uploads/2026/12/Motionographer-Playhead-600.gif?fit=600%2C338&ssl=1",
+      "pub_date": "2026-12-23T08:00:00.000000"
+    },
+    {
+      "title": "나이키와 르브론 제임스: 경쟁 유소년 리그 투자를 둘러싼 파트너십의 균열과 파장",
+      "content": "나이키가 르브론 제임스와 맺은 종신 후원 계약 파기를 검토했던 사실이 드러났다. 르브론이 나이키의 자체 유소년 농구 리그(EYBL)와 경쟁 구도를 이루는 '퓨처스 리그'에 투자했기 때문이다. 케빈 듀란트와의 파트너십 해지에 이어, 메가 앰버서더가 단순 모델을 넘어 자체 자본으로 브랜드 사업 영역과 충돌할 때 발생하는 리스크를 극명하게 보여준다.",
+      "url": "https://hypebeast.kr/2026/12/nike-lebron-james-lifetime-deal-futures-basketball-league-report",
+      "source": "Hypebeast Korea",
+      "domain": "Marketing & Brand",
+      "category": "뉴스",
+      "creator_name": "Nike & LRMR Ventures",
+      "creator_insight": "앰버서더가 단순 광고판을 넘어 독자적 미디어이자 자본가로 진화함에 따라 발생하는 브랜딩 권력의 이동.",
+      "tags": [
+        "스포서십전략",
+        "브랜드리스크",
+        "스텔스브랜딩"
+      ],
+      "execution_techniques": [
+        "#AmbassadorPowerShift",
+        "#EquityConflict"
+      ],
+      "why": "스포츠 및 패션 브랜드 기획자에게 슈퍼 IP 인물과의 계약 구조 설계 시 고려해야 할 라이선싱과 경쟁 구도의 현실.",
+      "social_proof": "",
+      "depth": 0.86,
+      "image": "https://image-cdn.hypb.st/https%3A%2F%2Fkr.hypebeast.com%2Ffiles%2F2026%2F12%2Flebron-james-nike-lifetime-deal-futures-league-00.jpg?w=800&amp;cbr=1&amp;q=90&amp;fit=max",
+      "pub_date": "2026-12-23T08:00:00.000000"
+    },
+    {
+      "title": "에이블톤 푸시 3의 숨겨진 센싱 기술과 기술적 피로감에 관한 미학적 고찰",
+      "content": "에이블톤 푸시 3(Ableton Push 3) 하드웨어에 감춰진 미공개 손놀림 감지 센서를 분석한 영상 에세이가 주목받고 있다. 하드웨어 위에 손을 올려놓기만 해도 근접 감응하는 기술적 경이로움을 소개하는 동시에, 끊임없이 쏟아지는 최신 아날로그/디지털 툴로 인해 창작자가 겪는 피로감을 아날로그 미학 비디오 에세이 형식으로 유연하게 풀어냈다.",
+      "url": "https://cdm.link/push-3-the-truth-is-out-there/",
+      "source": "CDM (Create Digital Motion & Music)",
+      "domain": "Cinema & Narrative",
+      "category": "리뷰",
+      "creator_name": "Andri Søren Haflidason",
+      "creator_insight": "첨단 센서 기술의 메커니즘을 드러내는 대신 창작자의 감정적 도피와 아날로그적 집속의 필요성을 역설한 비디오 에세이.",
+      "tags": [
+        "사운드시노그래피",
+        "사운드디자인",
+        "안티-AI미학"
+      ],
+      "execution_techniques": [
+        "#ProximityVisualisation",
+        "#VideoEssayNarrative"
+      ],
+      "why": "기술 스펙 자랑에 몰두하는 하드웨어 브랜딩에서 벗어나, 창작자의 정서적 마찰을 건드리는 영상 연출의 좋은 예시.",
+      "social_proof": "",
+      "depth": 0.85,
+      "image": "https://cdm.link/app/uploads/2026/12/ghosthand.jpg",
+      "pub_date": "2026-12-23T08:00:00.000000"
+    }
+  ],
+  "popcorn": [
+    {
+      "title": "울프가 되어 영역을 표시하라: 동화책 질감의 잔혹한 메트로배니아 'Crave'",
+      "content": "손으로 그린 동화책 스타일 아트워크 속에 늑대의 본능인 짖기와 영역 표시를 게임 플레이 메커니즘으로 이식한 어두운 잔혹 게임.",
+      "url": "https://80.lv/articles/bark-bite-mark-your-territory-as-a-fearless-wolf-in-this-hollow-knight-like-adventure/",
+      "source": "80 Level",
+      "domain": "POPCORN",
+      "category": "스낵/바이럴",
+      "tags": [
+        "게임디렉팅",
+        "아날로그아트"
+      ],
+      "why": "동화적 비주얼과 거친 짐승의 습성을 결합해 독특한 미학적 서사를 만들어낸 아트 디렉팅 수작.",
+      "depth": 0.5,
+      "image": "https://cdn.80.lv/api/upload/post/42732/images/6b2a7ee6c8a13/cover_800x800.jpg",
+      "pub_date": "2026-12-23T08:00:00.000000"
+    },
+    {
+      "title": "글리치 아트 팩토리: 노이즈를 요리하는 토이 프로그램 Gleitzsch",
+      "content": "픽셀 깨짐과 신호 오류를 의도적으로 생성해 아날로그 텍스처를 만들어내는 웹 기반 노이즈 크리에이티브 툴.",
+      "url": "https://medium.com/@bogdan.m.kirilenko/i-just-finished-making-gleitzsch-a-glitch-art-factory-ea641d6900cd?source=rss------creative_coding-5",
+      "source": "Medium Creative Coding",
+      "domain": "POPCORN",
+      "category": "스낵/바이럴",
+      "tags": [
+        "크리에이티브코딩",
+        "글리치아트"
+      ],
+      "why": "비디오 그래픽 연출 시 의도적인 아날로그 오류 질감을 실시간으로 연출해보고 싶은 디자이너용 장난감.",
+      "depth": 0.5,
+      "image": "https://cdn-images-1.medium.com/max/1079/1*8CH4PkED0uWUh3vLfGnlhQ.png",
+      "pub_date": "2026-12-23T08:00:00.000000"
+    },
+    {
+      "title": "DJ 전용 솔리드 가방: Tucker & Bloom의 Sidekick 45",
+      "content": "바이닐 레코드 수납에 최적화된 군더더기 없는 디자이너 DJ 전용 캐리 가방.",
+      "url": "https://coolhunting.com/buy/sidekick-45-bag/",
+      "source": "coolhunting.com",
+      "domain": "POPCORN",
+      "category": "스낵/바이럴",
+      "tags": [
+        "제품디자인",
+        "서브컬처"
+      ],
+      "why": "바이닐 수집가들의 구체적인 행동 패턴을 실용적인 폼팩터 디자인으로 녹여낸 깔끔한 서브컬처 아이템.",
+      "depth": 0.5,
+      "image": "https://coolhunting.com/wp-content/uploads/2026/12/6650EAA6-FFBB-43E5-BD8B-3A5DCF591165_1_201_a.jpeg",
+      "pub_date": "2026-12-23T08:00:00.000000"
+    }
+  ],
+  "macro_keywords": [
+    {
+      "word": "노스탤지어 재맥락화",
+      "is_hot": true
+    },
+    {
+      "word": "휴먼 크래프트",
+      "is_hot": true
+    },
+    {
+      "word": "자학적 진정성 마케팅",
+      "is_hot": true
+    },
+    {
+      "word": "안티-AI 미학",
+      "is_hot": true
+    },
+    {
+      "word": "GEO 엔터테인먼트",
+      "is_hot": false
+    },
+    {
+      "word": "스텔스 브랜딩",
+      "is_hot": false
+    },
+    {
+      "word": "사운드 시노그래피",
+      "is_hot": false
+    }
+  ]
+}
