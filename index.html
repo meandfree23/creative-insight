@@ -36,6 +36,8 @@ button { font-family:inherit; cursor:pointer; }
 .brand { font-family: 'Playfair Display', serif; font-size:20px; font-weight:600; letter-spacing:1px; }
 .brand b { color:var(--acc); font-style:italic; }
 .hdr-date { font-size:11px; color:var(--sub); letter-spacing: 2px; text-transform:uppercase; font-weight: 500; }
+.site-switch { font-size:11px; font-weight:500; letter-spacing:1.2px; padding:6px 12px; border:1px solid var(--border); border-radius:999px; color:var(--sub); background:var(--card); transition:border-color .15s, color .15s; white-space:nowrap; }
+.site-switch:hover { border-color:var(--text); color:var(--text); }
 
 /* DATE TABS */
 .date-tabs {
@@ -345,6 +347,7 @@ button { font-family:inherit; cursor:pointer; }
     <svg style="position:absolute; right:12px; top:50%; transform:translateY(-50%); width:16px; height:16px; stroke:var(--dim); fill:none; stroke-width:2;" viewBox="0 0 24 24"><circle cx="11" cy="11" r="8"></circle><line x1="21" y1="21" x2="16.65" y2="16.65"></line></svg>
   </div>
   <div class="hdr-r" style="display:flex; align-items:center; gap:20px;">
+    <a class="site-switch" href="https://meandfree23.github.io/re-collection/" title="RE:COLLECTION(공간·미디어 저널)으로 이동">RE:COLLECTION ↗</a>
     <span class="hdr-date" id="hdate"></span>
     <a href="graph.html" style="background:none; border:none; font-size:20px; cursor:pointer; text-decoration:none;" title="지식망(Graph) 보기">🌌</a>
     <button onclick="openSettings()" style="background:none; border:none; font-size:20px; cursor:pointer;" title="AI 에이전트 설정">⚙️</button>
