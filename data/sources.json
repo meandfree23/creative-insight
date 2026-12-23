@@ -39,7 +39,7 @@
     "name": "honestart.tistory.com",
     "url": "https://honestart.tistory.com/rss",
     "category": "ART",
-    "fail_count": 1
+    "fail_count": 0
   },
   {
     "name": "maxgoldmandp.com",
@@ -69,7 +69,7 @@
     "name": "levineleavitt.com",
     "url": "https://levineleavitt.com/feed/",
     "category": "DESIGN",
-    "fail_count": 2
+    "fail_count": 0
   },
   {
     "name": "strba.ch",
@@ -80,7 +80,7 @@
     "name": "uglyd.com",
     "url": "https://uglyd.com/index.php/feed/",
     "category": "DESIGN",
-    "fail_count": 2
+    "fail_count": 0
   },
   {
     "name": "silvanderwoerd.com",
@@ -195,7 +195,7 @@
     "url": "http://graymonster.tistory.com/feed",
     "category": "DESIGN",
     "name": "그레이몬스터의 포토일러",
-    "fail_count": 1
+    "fail_count": 0
   },
   {
     "url": "https://www.andrew-townsend.com/rss/",
@@ -267,7 +267,7 @@
     "name": "WePresent",
     "url": "https://wepresent.wetransfer.com/rss",
     "category": "DESIGN",
-    "fail_count": 1
+    "fail_count": 2
   },
   {
     "url": "https://www.artinsight.co.kr/rss",
@@ -311,7 +311,7 @@
     "name": "ADF Web Magazine",
     "url": "https://adfwebmagazine.jp/en/feed",
     "category": "DESIGN",
-    "fail_count": 2
+    "fail_count": 0
   },
   {
     "name": "ART iT",
@@ -362,13 +362,13 @@
     "name": "Base Elements Blog",
     "url": "https://baseelements.net/blog/feed",
     "category": "DESIGN",
-    "fail_count": 2
+    "fail_count": 0
   },
   {
     "name": "Very Private Gallery",
     "url": "https://veryprivategallery.com/feed",
     "category": "ART",
-    "fail_count": 2
+    "fail_count": 0
   },
   {
     "name": "Arquitectura Viva",
@@ -548,7 +548,7 @@
     "name": "Substack - Dense Discovery",
     "url": "https://www.densediscovery.com/feed",
     "category": "TECH_ART",
-    "fail_count": 2
+    "fail_count": 0
   },
   {
     "name": "Sidebar.io",
@@ -639,7 +639,7 @@
     "name": "The Cool Hunter",
     "url": "https://www.thecoolhunter.net/feed/",
     "category": "TREND_RESEARCH",
-    "fail_count": 2
+    "fail_count": 0
   },
   {
     "name": "오픈서베이 블로그",
@@ -711,7 +711,7 @@
     "name": "Neural - Critical Digital Culture and Media Art",
     "url": "https://neural.it/feed/",
     "category": "TECH_ART",
-    "fail_count": 1
+    "fail_count": 0
   },
   {
     "name": "BP&O - Branding, Packaging and Opinion",
@@ -737,7 +737,7 @@
     "name": "UX Movement",
     "url": "https://uxmovement.com/feed/",
     "category": "UIUX",
-    "fail_count": 2
+    "fail_count": 0
   },
   {
     "name": "Codrops",

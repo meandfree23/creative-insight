@@ -1,0 +1,280 @@
+{
+  "date": "2026-12-24",
+  "focusQ": "AI 생성물이 사방에 넘쳐나는 시대에 소비자를 뒤흔드는 건 거대한 슬로건이 아니라 픽셀 단위의 집요함과 손끝에 잡히는 진짜 질감이다. 가짜 활력으로 덮인 미디어 환경을 비웃는 정교한 폼팩터와 칼날 같은 시니컬함만이 브랜드의 생존을 보장한다. 영혼 없는 기술 과시에 피로를 느낀 시선들이 다시 인간적인 미학과 구조적 완성도로 모여들고 있다.",
+  "creator_message": "화려한 AI 렌더링 샷과 뜬구름 잡는 마케팅 수사에 속지 마라. 남들이 생성형 툴로 1초 만에 쓰레기를 양산할 때, 현대자동차의 모빌리티 구조 설계나 AROS의 종이 콤팩트 경첩 메커니즘처럼 질감과 기능성을 극한으로 밀어붙인 기획만이 살아남는다. 오늘 큐레이션한 피크들은 껍데기뿐인 기술 인플레이션에 던지는 냉혹한 경고장이다.",
+  "session": {
+    "timestamp": "2026-12-23T23:21:30.342242",
+    "considered": 44,
+    "selected": 8
+  },
+  "topPicks": [
+    {
+      "title": "현대자동차 남양연구소가 완성한 차세대 고속철도: 공기역학적 생체모방과 인체공학의 결합",
+      "content": "현대로템이 베를린 이노트란스 2026에서 공개한 차세대 고속철도 콘셉트는 현대자동차 남양연구소 디자이너들과의 협업으로 완성되었다. 차체 외장에는 공기 저항을 극대화하여 줄이는 생체모방(Biomimicry) 유선형 구조를 적용했으며, 실내 공간은 승객의 동선과 착좌 자세를 세밀하게 계산한 인체공학적 모듈로 구성했다. 겉면에 새겨진 'Designed by HYUNDAI' 타이틀은 모빌리티 디자인 유전자가 궤도 교통 시스템으로 확장된 선명한 결과물이다.",
+      "url": "https://blog.naver.com/designpress2016/224528271685?fromRss=true&trackingCode=rss",
+      "source": "디자인프레스",
+      "domain": "Korean Code",
+      "category": "리뷰",
+      "creator_name": "현대자동차 남양연구소 & 현대로템 디자인팀",
+      "creator_insight": "자동차 크리에이티브 팀의 공기역학 노하우를 스케일이 전혀 다른 철도 폼팩터에 이식하여, 공학적 효율과 브랜드 시그니처 형상을 동시에 확보했다.",
+      "tags": [
+        "KoreanCode",
+        "모빌리티디자인",
+        "현대자동차"
+      ],
+      "execution_techniques": [
+        "Biomimicry Aerodynamics",
+        "Ergonomic Spatial Modularization"
+      ],
+      "why": "산업 간 경계를 넘나드는 디자이너라면 스타일링이 아니라 형태와 기능의 물리적 근거를 어떻게 직조해야 하는지 보여주는 정석적인 레퍼런스다.",
+      "social_proof": "",
+      "depth": 0.95,
+      "image": "https://blogthumb.pstatic.net/MjAyNjEyMjNfNTQg/MDAxNzk8MDE3MTEwNjU0.lt_lpn_sox2IX4g-3sRsTmVFEzduXfILuR70T-crCZ0g.D1hUbv3jsPyQ0BKIIOwcfhQLkoBBnXadm5Wu5EpuyCwg.JPEG/%C7%F6%B4%EB%B7%CE%C5%DB_%B3%D7%C0%CC%B9%F6%BA%ED%B7%CE%B1%D7_%B8%DE%C0%CE.jpg?type=s3",
+      "pub_date": "2026-12-24T08:00:00.000000"
+    },
+    {
+      "title": "캐세이퍼시픽과 레오버넷: AI가 만든 가짜 활력에 직침을 놓는 '인공적 과열' 저항 캠페인",
+      "content": "캐세이퍼시픽과 레오버넷 홍콩이 협력해 선보인 글로벌 캠페인은 AI가 조작한 과장된 행복감과 억지스러움인 '인공적 과열(Artificial Exuberance)'을 직접 저격한다. 디스플레이 화면 속 조작된 열광 대신, 홍콩 세븐스(Hong Kong Sevens) 럭비 경기장의 가감 없는 날것의 현장감과 인간적 에너지야말로 최상위 치료제라는 메시지를 직관적으로 전한다. 디지털 피로감에 지친 현대 소비자 심리를 날카롭게 겨냥한 훌륭한 안티-AI 프레이밍이다.",
+      "url": "https://www.brandinginasia.com/cathay-prescribes-the-hong-kong-sevens-as-an-antidote-to-artificial-exuberance/",
+      "source": "Branding in Asia",
+      "domain": "Marketing & Brand",
+      "category": "리뷰",
+      "creator_name": "Leo Burnett Hong Kong",
+      "creator_insight": "업계 전체가 AI 이미지 생성에 몰두할 때 오히려 역발상으로 'AI 미학의 가짜성'을 카피라이팅 기믹으로 전환해 오프라인 경험의 가치를 극대화했다.",
+      "tags": [
+        "브랜드캠페인",
+        "안티AI미학",
+        "카피라이팅"
+      ],
+      "execution_techniques": [
+        "Cultural Counter-Framing",
+        "Antidote Strategy"
+      ],
+      "why": "진부한 브랜드 찬가에서 벗어나 현재 소비자가 느끼는 미디어 피로의 원인을 정확히 짚어내고 자사 자산을 대안으로 제시하는 카피라이팅 기획의 정수다.",
+      "social_proof": "",
+      "depth": 0.92,
+      "image": "https://www.brandinginasia.com/wp-content/uploads/2026/12/Cathay-calls-out-Artificial-Exuberance-.webp",
+      "pub_date": "2026-12-24T08:00:00.000000"
+    },
+    {
+      "title": "단편 영화 'Classified': Ronin 4D와 Cooke SP3 렌즈로 연출한 영국식 블랙 코미디",
+      "content": "소피 모건 프라이스와 코너 챌크 감독이 연출한 단편 'Classified'는 서로를 표적으로 삼은 두 킬러의 허황된 자존심 싸움을 그린 작품이다. 제작진은 Ronin 4D 짐벌에 Cooke SP3 렌즈를 리깅하여 차량 외부 카메라 고정 및 좁은 공간에서의 아나모픽 느낌을 연출해 고품격 필름 텍스처를 획득했다. 절제된 앵글과 둔탁한 인물 연기가 대비되며 하이엔드 톤앤매너 속 독특한 비틀기의 재미를 완성했다.",
+      "url": "https://filmshortage.com/dailyshortpicks/classified/",
+      "source": "Film Shortage",
+      "domain": "Cinema & Narrative",
+      "category": "리뷰",
+      "creator_name": "Sophie Morgan-Price & Conor Chalk",
+      "creator_insight": "무거운 톤의 시네마틱 렌즈 조합을 코미디 템포에 배치하여 고급스러운 미학과 엉뚱한 서사 간의 강렬한 불협화음 미학을 창출했다.",
+      "tags": [
+        "단편영화",
+        "카메라리깅",
+        "블랙코미디"
+      ],
+      "execution_techniques": [
+        "Rigged Tracking Shot",
+        "Cinematic Satire Framing"
+      ],
+      "why": "촬영 장비의 선택이 단지 화질이 아니라 컷의 위트와 블랙 유머의 온도감을 결정짓는 강력한 툴임을 증명해 보이는 미장센 예시다.",
+      "social_proof": "",
+      "depth": 0.91,
+      "image": "https://filmshortage.com/wp-content/uploads/2026/12/shortpicks-classified.jpg",
+      "pub_date": "2026-12-24T08:00:00.000000"
+    },
+    {
+      "title": "NASA의 우주 픽셀 소유권 캠페인: 10억 픽셀로 분할된 카리나 성운과 디지털 물성 마케팅",
+      "content": "NASA가 낸시 그레이스 로만 망원경의 첫 고해상도 우주 촬영을 기념해 'Adopt-a-pixel' 인터랙티브 미디어를 공개했다. 카리나 성운을 10억 개의 픽셀 단위로 분할하여 사용자가 자신의 이름을 등록하고 특정 픽셀 좌표 인증서를 다운로드할 수 있게 설계했다. 이전 망원경으로는 한 달이 걸렸을 7,000광년 거리의 이미지를 단 9시간 만에 렌더링한 기술력을 대중적 소유권 경험으로 번역한 기획이다.",
+      "url": "https://www.fastcompany.com/91661504/nasa-is-letting-you-claim-a-tiny-corner-of-the-universe?partner=rss&utm_source=rss&utm_medium=feed&utm_campaign=rss+fastcompany&utm_content=rss",
+      "source": "Fast Company Co.Design",
+      "domain": "Marketing & Brand",
+      "category": "리뷰",
+      "creator_name": "NASA Interactive Media Team",
+      "creator_insight": "방대한 우주 데이터라는 일상과 무관한 과학적 스케일을 개인화된 픽셀 좌표라는 가시적 디지털 물성으로 환원하여 대중의 소유욕을 자극했다.",
+      "tags": [
+        "디지털캠페인",
+        "인터랙티브",
+        "디지털물성회복"
+      ],
+      "execution_techniques": [
+        "Data Granularization",
+        "Digital Ownership Certificating"
+      ],
+      "why": "어려운 공공 데이터나 딥테크 기술력을 거창한 설명 없이 직관적인 참여형 디지털 퍼블리싱으로 승화시키는 마케팅 기획의 표본이다.",
+      "social_proof": "",
+      "depth": 0.9,
+      "image": "https://images.fastcompany.com/image/upload/w_1280,q_auto,f_auto,fl_lossy/f_webp,q_auto,c_fit/wp-cms-2/2026/12/p-1-91661504-nasa-adpot-a-pixel.jpg",
+      "pub_date": "2026-12-24T08:00:00.000000"
+    },
+    {
+      "title": "AROS 그룹의 'Paper Palette': 플라스틱을 집어치운 대나무 경첩 기반의 뷰티 패키지 디자인",
+      "content": "AROS 그룹의 지오바나 아리아스 COO는 거울이 힘없이 넘어가는 종이 뷰티 팔레트에 분노해 100% 리사이클이 가능한 'Paper Palette' 메커니즘을 개발했다. 특허 출원 중인 대나무-종이 복합 경첩 구조는 최대 5,000회의 개폐 테스트를 견디며 기존 플라스틱 거울과 팩트를 완벽히 대체한다. EU 환경 규제에 발맞춰 기존 화장품 충진 라인에서도 개조 없이 그대로 생산할 수 있도록 엔지니어링을 완성했다.",
+      "url": "https://abduzeedo.com/paper-palette-sustainable-packaging-design-aros-group/",
+      "source": "abduzeedo.com",
+      "domain": "Design & Space",
+      "category": "리뷰",
+      "creator_name": "Giovanna Arias & AROS Engineering Team",
+      "creator_insight": "친환경이라는 명분 아래 사용성을 희생하던 종이 용기의 치명적 결함을 대나무 힌지 모듈 기믹으로 해결하여 럭셔리 질감을 재현했다.",
+      "tags": [
+        "패키지디자인",
+        "구조디자인",
+        "휴먼크래프트"
+      ],
+      "execution_techniques": [
+        "Sustainable Structural Hinge",
+        "Industrial Reusability"
+      ],
+      "why": "디자인이 단순한 외피 재질 선정을 넘어 생산 라인의 수용성과 기계적 내구성까지 계산해야 비로소 진정한 폼팩터가 됨을 보여준다.",
+      "social_proof": "",
+      "depth": 0.89,
+      "image": "https://cms.abduzeedo.com/sites/default/files/originals/hero_can-you-design-makeup-palette-using-paper-dieline.jpg",
+      "pub_date": "2026-12-24T08:00:00.000000"
+    },
+    {
+      "title": "챗봇 답변을 점령하라: 2026년 브랜드들이 돈을 쓰고 수단을 가리지 않은 GEO(생성형 엔진 최적화) 전쟁",
+      "content": "2026년 브랜딩 시장의 가장 뜨거운 화두는 AI 챗봇 답변 내 브랜드 노출을 둘러싼 Paid 및 Earned 전략이었다. 앤트로픽을 제외한 주요 AI 플랫폼이 답변 내부 광고 슬롯을 매각하기 시작함과 동시에, GEO 스타트업들이 인용 출처를 조작하거나 최적화하는 스폰서드 미디어를 쏟아냈다. 정교한 데이터 검증 없이 AI 인프라 판도를 맹목적으로 추종하는 브랜드들의 과열 양상을 애드위크가 날카롭게 짚어냈다.",
+      "url": "https://www.adweek.com/media/how-brands-bought-their-way-into-ai-answers-in-2026/",
+      "source": "Adweek",
+      "domain": "Marketing & Brand",
+      "category": "리뷰",
+      "creator_name": "Trishla Ostwal",
+      "creator_insight": "검색엔진 SEO 시대를 지나 AI 답변 출처 선점을 둘러싼 GEO 생태계의 편법과 집착을 취재하여 브랜드 미디어 집행의 허점을 폭로했다.",
+      "tags": [
+        "GEO엔터테인먼트",
+        "브랜드전략",
+        "AI마케팅"
+      ],
+      "execution_techniques": [
+        "Generative Engine Optimization",
+        "Algorithmic Placement Strategy"
+      ],
+      "why": "남들이 최신 미디어 트렌드라고 부르는 AI 챗봇 광고의 실체를 직시하고, 효율 측정 불가의 거품 속에서 브랜드가 지켜야 할 출처 진정성을 점검하게 만든다.",
+      "social_proof": "",
+      "depth": 0.88,
+      "image": "https://static-www.adweek.com/wp-content/uploads/2026/12/chatgpt-ads-business-hub-1.webp?w=600&h=315&crop=1",
+      "pub_date": "2026-12-24T08:00:00.000000"
+    },
+    {
+      "title": "Ligatura: 완벽한 AI 그래픽을 거부하고 컴퓨터에 '불완전한 먹선'을 이식한 웹 드로잉 스튜디오",
+      "content": "크리에이티브 코더 이반 부와로는 컴퓨터 연산 특유의 인공적인 에지를 제거하고 불완전한 잉크 질감을 구현하는 브라우저 드로잉 툴 'Ligatura'를 개발했다. 마우스, 스타일러스, 손끝의 압력 변화와 마찰 저항을 캔버스 알고리즘으로 변환하여 번짐과 불균일한 먹선의 물성을 완벽히 조율한다. 고해상도 픽셀 디폴트 시대를 역행하며 작가의 우연성과 손기술의 가치를 강조하는 안티-AI 미학 프로젝트다.",
+      "url": "https://medium.com/@ivanbuwaro/why-i-wanted-to-make-a-computer-draw-imperfectly-437f681f1f0e?source=rss------creative_coding-5",
+      "source": "Medium Creative Coding Tag",
+      "domain": "Design & Space",
+      "category": "리뷰",
+      "creator_name": "Ivan Buwaro",
+      "creator_insight": "디지털 코딩의 완벽성을 파괴하는 우연적 잉크 물리 엔진을 설계하여 생성형 그래픽이 줄 수 없는 일그러짐의 미학을 전면에 내세웠다.",
+      "tags": [
+        "크리에이티브코딩",
+        "안티AI미학",
+        "디지털물성회복"
+      ],
+      "execution_techniques": [
+        "Procedural Ink Simulation",
+        "Imperfect Render Engine"
+      ],
+      "why": "모든 것이 정형화되는 디지털 환경에서 일부러 오차와 질감을 삽입하는 '불완전함의 기획'이 어떻게 브랜드 비주얼에 독보적인 차별점을 주는지 보여준다.",
+      "social_proof": "",
+      "depth": 0.87,
+      "image": "https://cdn-images-1.medium.com/max/2600/1*N8urut4a5zcyFgzpU-ZYAg.png",
+      "pub_date": "2026-12-24T08:00:00.000000"
+    },
+    {
+      "title": "BunkerZ: WW1 참호전과 클레이모션 미학이 결합한 아날로그 텍스처의 택티컬 슈터",
+      "content": "1차 세계대전 참호전과 진흙 찰흙 질감을 조합한 게임 'BunkerZ'의 트레일러 및 게임플레이가 80 Level을 통해 조명되었다. 전형적인 3D 렌더링 대신 클레이모션 특유의 둔탁하고 손으로 빚어낸 듯한 오브젝트 그래픽을 채택해 좀비 침공과 화염방사기 연출의 그로테스크함과 아날로그 감성을 극대화했다. 4인 코옵 클래스 시스템과 함정 설치 구조로 프레임 단위의 손맛을 시각화했다.",
+      "url": "https://80.lv/articles/defend-your-bunker-from-zombies-in-this-claymation-inspired-ww1-tactical-shooter/",
+      "source": "80 Level",
+      "domain": "Cinema & Narrative",
+      "category": "리뷰",
+      "creator_name": "BunkerZ Dev Team",
+      "creator_insight": "3D 그래픽 엔진 위에 손으로 빚은 클레이 애니메이션 프레임 노이즈를 입혀 미학적 텍스처의 독창성과 그로테스크한 분위기를 연출했다.",
+      "tags": [
+        "클레이모션",
+        "게임디렉팅",
+        "안티AI미학"
+      ],
+      "execution_techniques": [
+        "Stop-Motion Clay Rendering",
+        "Tactical Spatial Articulation"
+      ],
+      "why": "영상 및 영상 기반 프로젝트에서 흔해 빠진 CG 효과 대신 클레이 애니메이션의 아날로그 물리 질감을 덧입히는 연출 기법의 효용성을 증명한다.",
+      "social_proof": "",
+      "depth": 0.86,
+      "image": "https://cdn.80.lv/api/upload/post/42753/images/6b2bce506b3d2/cover_800x800.jpg",
+      "pub_date": "2026-12-24T08:00:00.000000"
+    }
+  ],
+  "popcorn": [
+    {
+      "title": "무료 대역별 스펙트럼 게이트 플러그인: BLEASS Spectral Gate",
+      "content": "주파수를 밴드별로 쪼개 정교하게 음색을 깎아내거나 파괴하는 무료 스펙트럼 처리 오디오 플러그인.",
+      "url": "https://cdm.link/free-bleass-spectral-gate/",
+      "source": "CDM",
+      "domain": "POPCORN",
+      "category": "스낵/바이럴",
+      "tags": [
+        "오디오DSP",
+        "무료플러그인"
+      ],
+      "why": "사운드 디자이너와 영상 아티스트에게 무료로 제공되는 강력한 주파수 텍스처 조율 도구.",
+      "depth": 0.5,
+      "image": "https://cdm.link/app/uploads/2026/12/02-grinder-delta-cuts.png",
+      "pub_date": "2026-12-24T08:00:00.000000"
+    },
+    {
+      "title": "Max/RNBO용 프리미엄 음향 라이브러리: evieve library",
+      "content": "모그와 코르크 필터의 비선형성을 재현해 사운드의 텍스처를 끌어올리는 Max용 무료 라이브러리.",
+      "url": "https://cdm.link/evieve-library-for-max/",
+      "source": "CDM",
+      "domain": "POPCORN",
+      "category": "스낵/바이럴",
+      "tags": [
+        "MaxDSP",
+        "사운드디자인"
+      ],
+      "why": "겉보기엔 수수하지만 영상 오디오의 질감을 프로페셔널 레벨로 단숨에 바꿔주는 사운드 시노그래피 툴.",
+      "depth": 0.5,
+      "image": "https://cdm.link/app/uploads/2026/12/CleanShot-2026-12-22-at-12.31.07.png",
+      "pub_date": "2026-12-24T08:00:00.000000"
+    },
+    {
+      "title": "웹 UI 라이브 마이크로인터랙션 코드 집합",
+      "content": "실제 적용 가능한 CSS 및 JS 기반의 미세 디테일 인터랙션 코드 모음집.",
+      "url": "https://sidebar.io/out/50266?ref=rss",
+      "source": "Sidebar.io",
+      "domain": "POPCORN",
+      "category": "스낵/바이럴",
+      "tags": [
+        "UIUX",
+        "마이크로인터랙션"
+      ],
+      "why": "인터랙티브 웹 브랜딩이나 랜딩페이지 기획 시 즉각 가져다 쓸 수 있는 인터랙션 레퍼런스.",
+      "depth": 0.5,
+      "image": "https://microinteractions.dev/social-preview.png",
+      "pub_date": "2026-12-24T08:00:00.000000"
+    }
+  ],
+  "macro_keywords": [
+    {
+      "word": "안티-AI 미학",
+      "is_hot": true
+    },
+    {
+      "word": "휴먼 크래프트",
+      "is_hot": true
+    },
+    {
+      "word": "디지털 물성 회복",
+      "is_hot": true
+    },
+    {
+      "word": "GEO 엔터테인먼트",
+      "is_hot": false
+    },
+    {
+      "word": "구조적 해체주의",
+      "is_hot": false
+    },
+    {
+      "word": "사운드 시노그래피",
+      "is_hot": false
+    }
+  ]
+}
