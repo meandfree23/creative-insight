@@ -33,7 +33,7 @@
     "name": "abduzeedo.com",
     "url": "https://abduzeedo.com/rss.xml",
     "category": "DESIGN",
-    "fail_count": 0
+    "fail_count": 1
   },
   {
     "name": "honestart.tistory.com",
@@ -267,7 +267,8 @@
     "name": "WePresent",
     "url": "https://wepresent.wetransfer.com/rss",
     "category": "DESIGN",
-    "fail_count": 2
+    "fail_count": 3,
+    "quarantined": true
   },
   {
     "url": "https://www.artinsight.co.kr/rss",
