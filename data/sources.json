@@ -794,5 +794,10 @@
     "category": "KOREAN_TREND",
     "fail_count": 3,
     "quarantined": true
+  },
+  {
+    "name": "Brand New by UnderConsideration",
+    "url": "https://www.underconsideration.com/brandnew/atom.xml",
+    "category": "BRANDING"
   }
 ]
