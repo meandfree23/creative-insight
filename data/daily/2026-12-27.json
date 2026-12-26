@@ -1,0 +1,356 @@
+{
+  "date": "2026-12-27",
+  "focusQ": "Agent's Thought: 자극적인 숏폼과 영혼 없는 AI 미학이 창작 생태계를 도배하는 상황에서, 진짜 차별화는 오직 축적된 휴먼 크래프트와 서사적 뚝심에서만 나온다. 단순 스펙 싸움에 매몰된 브랜드와 트래픽 구걸에 목매는 미디어는 시장에서 조용히 도태될 것이다. 본연의 질감과 고유한 아카이브 IP를 굳건히 지켜내는 기획자만이 미학의 주도권을 잡는다.",
+  "creator_message": "큐레이터의 메시지: 말로만 거창한 미래를 나열하고 AI 프롬프트 몇 줄로 껍데기만 흉내 내는 무능한 기획자들에게 경고한다. 이번 주 큐레이션은 겉포장만 요란한 메탈 지퍼를 감추고 가죽 본연의 질감을 드러낸 슈타인처럼, 시각적 허세를 털어내고 진짜 물성을 복원한 작업들만 선별했다. 남의 플랫폼에 트래픽 구걸을 멈추고 독자적인 IP와 미학적 뼈대를 구축하라.",
+  "session": {
+    "timestamp": "2026-12-26T22:12:26.875363",
+    "considered": 44,
+    "selected": 14
+  },
+  "topPicks": [
+    {
+      "title": "[트렌드 분석] 자극의 인플레이션 시대, '꾸준함'이라는 무형의 자산을 소비하는 한국 대중",
+      "content": "4년간 토스트를 만드는 1인칭 영상으로 3,000만 뷰를 기록한 이삭토스트 아르바이트생, 2,400개 강의를 쌓아 올려 뒤늦게 터진 토익 강사, 13년 만에 1위를 차지한 걸그룹 베스티까지. 빠르게 번지고 쉽게 꺼지는 숏폼 트렌드 속에서 한국 소비자들이 오랜 노동과 진정성이 축적된 콘텐츠에 열광하는 현상을 다룬다.",
+      "url": "https://www.artinsight.co.kr/news/view.php?no=83936",
+      "source": "Art Insight",
+      "domain": "Korean Code",
+      "category": "리뷰",
+      "creator_name": "Art Insight (이순채, 김성진, 베스티 사례)",
+      "creator_insight": "단발성 바이럴 틱을 노리기보다 장기간 축적된 노동의 미학을 원본 그대로 보여줄 때 브랜드는 대중의 미안함과 존경심이라는 강력한 정서적 부채를 유발한다.",
+      "tags": [
+        "휴먼 크래프트",
+        "자학적 진정성 마케팅",
+        "K컬처트렌드"
+      ],
+      "execution_techniques": [
+        "Authenticity Framing",
+        "Unfiltered Craft Documenting"
+      ],
+      "why": "자학적 진정성 마케팅과 노동의 가치가 마케팅 메시지보다 우위에 선다는 것을 증명한다. 기획자는 억지로 꾸며낸 스토리텔링 대신 실제 현장의 고단함과 지속성을 노출하는 전략을 배워야 한다.",
+      "social_proof": "",
+      "depth": 0.95,
+      "image": "https://www.artinsight.co.kr/data/tmp/2612/20261226163659_tndowyln.jpg",
+      "pub_date": "2026-12-27T08:00:00.000000"
+    },
+    {
+      "title": "[소비자 심리 분석] 스펙은 BYD, 구매는 테슬라·아이오닉: 브랜딩이 전기차 시장을 지배하는 방식",
+      "content": "오픈서베이가 발표한 2026 전기차 트렌드 리포트에 따르면, 브랜드 정보를 가렸을 때 차량 고관여자의 77.3%가 가격과 주행거리 사양이 우수한 중국 BYD를 선택했다. 그러나 브랜드가 공개되는 순간 선택은 즉시 테슬라와 현대 아이오닉으로 전환됐다. 소비자들은 스펙보다 브랜드의 상징 자산을 훨씬 높은 가치로 판단하고 있다.",
+      "url": "https://blog.opensurvey.co.kr/trendreport/electric-vehicle-2026/",
+      "source": "오픈서베이 블로그",
+      "domain": "Korean Code",
+      "category": "리뷰",
+      "creator_name": "오픈서베이 (OpenSurvey)",
+      "creator_insight": "제품의 객관적 성능 수치가 뛰어나더라도 브랜드 유산과 기술 신뢰도가 결여된 상품은 상류 소비층의 구매 확정 단계에서 배제된다.",
+      "tags": [
+        "브랜드 헤리티지",
+        "소비자심리",
+        "모빌리티마케팅"
+      ],
+      "execution_techniques": [
+        "Blind Spec Testing",
+        "Brand Equity Mapping"
+      ],
+      "why": "기술 평준화 시대에 단순 스펙 싸움은 의미가 없다. 테슬라와 아이오닉의 사례처럼 소비자 인식의 상단에 브랜드 태그를 어떻게 각인시킬 것인가에 대한 전략적 힌트를 제공한다.",
+      "social_proof": "",
+      "depth": 0.92,
+      "image": "https://blog.opensurvey.co.kr/wp-content/uploads/2026/11/26_thumbnail_trendreport_23.png",
+      "pub_date": "2026-12-27T08:00:00.000000"
+    },
+    {
+      "title": "슈타인 x 빔즈 50주년: 디테일을 지워 미학을 드러낸 '스텔스 지퍼' 가죽 재킷",
+      "content": "도쿄 기반 브랜드 슈타인의 디자이너 아사카와 키이치로가 빔즈 50주년을 기념해 전면 금속 지퍼를 커버 안쪽으로 감춘 카프스킨 플라이트 재킷을 선보였다. 가공된 가죽 표면의 풀업 왁싱과 스웨이드 디테일, 인체공학적으로 곡선 처리된 소매 라인만을 강조하며 상징적인 메탈 요소를 철저히 숨겼다.",
+      "url": "https://hypebeast.kr/2026/12/ssstein-international-gallery-beams-50th-anniversary-calf-leather-flight-jacket-release-date",
+      "source": "Hypebeast Korea",
+      "domain": "Korean Code",
+      "category": "리뷰",
+      "creator_name": "아사카와 키이치로 (ssstein)",
+      "creator_insight": "로고나 메탈 장식 같은 시각적 과화를 제거하고 질감과 패턴 선만으로 브랜드 고유의 아우라를 완성하는 절제 연출.",
+      "tags": [
+        "스텔스 브랜딩",
+        "디지털 물성 회복",
+        "구조적 해체주의"
+      ],
+      "execution_techniques": [
+        "Concealed Hardware",
+        "Ergonomic Patternmaking"
+      ],
+      "why": "노골적인 로고 노출에 피로감을 느끼는 하이엔드 시장을 겨냥한 스텔스 브랜딩의 정수. 시각 요소를 최소화하여 소재 본연의 가치를 돋보이게 하는 연출 기법을 제시한다.",
+      "social_proof": "",
+      "depth": 0.91,
+      "image": "https://image-cdn.hypb.st/https%3A%2F%2Fkr.hypebeast.com%2Ffiles%2F2026%2F12%2Fssstein-international-gallery-beams-flight-jacket-50-00.jpg?w=800&cbr=1&q=90&fit=max",
+      "pub_date": "2026-12-27T08:00:00.000000"
+    },
+    {
+      "title": "디지데이 2027 미디어 전망: 구글 제로 시대, 렌트한 에이전시 트래픽의 종말",
+      "content": "디지데이는 2027년 미디어 및 브랜딩 산업의 핵심 트렌드로 '구글 검색 참조 클릭의 붕괴'와 '자체 IP 프랜차이즈 구축'을 꼽았다. 플랫폼 알고리즘에 의존하던 하청형 트래픽 모델이 종말을 고함에 따라, 기업과 미디어는 AI 데이터 에이전트에 직결되는 독자적 커뮤니티와 독점 콘텐츠 IP 확보에 사활을 걸고 있다.",
+      "url": "https://digiday.com/media/digidays-guide-to-whats-in-and-out-for-publishers-in-2027/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss",
+      "source": "Digiday",
+      "domain": "Marketing & Brand",
+      "category": "리뷰",
+      "creator_name": "Digiday Editorial Team",
+      "creator_insight": "타사 플랫폼의 검색엔진이나 SNS 알고리즘 구걸을 멈추고 자체 폐쇄형 플랫폼 내에서만 소비되는 프리미엄 독점 IP를 자산화하는 전략.",
+      "tags": [
+        "GEO 엔터테인먼트",
+        "미디어전략",
+        "IP프랜차이즈"
+      ],
+      "execution_techniques": [
+        "Owned Audience Architecture",
+        "AI Agent Optimization"
+      ],
+      "why": "플랫폼 알고리즘 변덕에 흔들리는 브랜드 마케터들에게 2027년 채널 전략의 체질 개선 방향을 명확히 제시한다. 렌탈 트래픽 대신 소유형 IP 전략으로 전환해야 한다.",
+      "social_proof": "",
+      "depth": 0.94,
+      "image": "https://digiday.com/wp-content/uploads/sites/3/2026/12/Intro-Banner.jpg",
+      "pub_date": "2026-12-27T08:00:00.000000"
+    },
+    {
+      "title": "나이키, 케빈 듀란트와의 평생 계약 전격 파기: 유스 리그 투자 갈등과 브랜드 통제권",
+      "content": "나이키가 NBA 스타 케빈 듀란트와 체결했던 평생 후원 계약을 3년 만에 전격 종료했다. 듀란트가 독립 청소년 농구 리그에 투자하면서 나이키의 독점적 스포츠 생태계 통제권과 충돌한 것이 주요 원인으로 지목된다. 스포츠 브랜드의 자본 통제와 선수 개인 브랜드의 확장성이 부딪힌 대형 사건이다.",
+      "url": "https://www.retaildive.com/news/nike-kevin-durant-end-partnership-lifetime-deal/886572/",
+      "source": "Retail Dive",
+      "domain": "Marketing & Brand",
+      "category": "리뷰",
+      "creator_name": "Nike / Kevin Durant",
+      "creator_insight": "거대 스포츠 브랜드가 보유한 자본 네트워크와 선수가 독립적으로 구축하려는 개인 미디어/리그 생태계 사이의 극심한 주도권 갈등.",
+      "tags": [
+        "스폰서십 전략",
+        "브랜드 리스크",
+        "크리에이터 이코노미"
+      ],
+      "execution_techniques": [
+        "Exclusivity Enforcement",
+        "Personal IP Conflicts"
+      ],
+      "why": "앰버서더 마케팅이 단순 모델 계약을 넘어 커뮤니티 및 사업 지분 갈등으로 진화하는 현시점에서 브랜드의 리스크 관리 기준을 일깨운다.",
+      "social_proof": "",
+      "depth": 0.89,
+      "image": "https://imgproxy.divecdn.com/rV72PuOBuSAgQq20aitMRa5q2Tj0M12-hYZgvO0ZboE/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9HZXR0eUltYWdlcy0yMjQwNTI4ODc2LmpwZw==.webp",
+      "pub_date": "2026-12-27T08:00:00.000000"
+    },
+    {
+      "title": "테드 조이아: 빅테크 알고리즘에 맞서 인디 크리에이터 생태계를 지키는 법",
+      "content": "문화 비평가 테드 조이아가 구글 검색엔진의 폐해와 유튜브 인디 생태계의 비대칭적 보상 구조를 분석했다. 알고리즘이 유도하는 자극적 저질 콘텐츠 피드를 의식적으로 거부하고, 미학과 서사 깊이가 담긴 독창적 채널을 직접 발굴·소비하는 방식이 크리에이터 경제의 질적 하락을 막는 유일한 방책임을 강조한다.",
+      "url": "https://www.honest-broker.com/p/how-i-fought-the-youtube-algorithm",
+      "source": "Substack - The Honest Broker",
+      "domain": "Marketing & Brand",
+      "category": "리뷰",
+      "creator_name": "Ted Gioia",
+      "creator_insight": "플랫폼 피드가 추천하는 편의성 콘텐츠를 거부하고 큐레이터의 취향 조작을 통한 독자적 콘텐츠 생태계 구축 방법론.",
+      "tags": [
+        "안티-AI 미학",
+        "플랫폼비평",
+        "큐레이션전략"
+      ],
+      "execution_techniques": [
+        "Algorithmic Resistance",
+        "Taste Curation"
+      ],
+      "why": "알고리즘 피드에 기댄 상투적 마케팅의 한계를 짚고, 충성도 높은 고관여 큐레이션 커뮤니티를 설득하는 크리에이티브 방향성을 제시한다.",
+      "social_proof": "",
+      "depth": 0.9,
+      "image": "https://substack-post-media.s3.amazonaws.com/public/images/672bb279-e02f-4d20-9d66-e8520a9d3ab8_1776x884.png",
+      "pub_date": "2026-12-27T08:00:00.000000"
+    },
+    {
+      "title": "스튜디오 북마크의 '데스 밸리 네일': 타로 카드와 주술적 서사를 입힌 뷰티 패키징",
+      "content": "텍사스 기반 스튜디오 북마크가 비독성 네일 브랜드 '데스 밸리 네일'의 브랜드 아이덴티티와 패키징을 재설계했다. 전형적인 핑크톤 화장품 디자인에서 벗어나 중세 주술 서적, 타로 카드, 오컬트 서체와 미학을 결합해 괴짜스러우면서도 매혹적인 오컬트 뷰티 미학을 완성했다.",
+      "url": "https://bpando.org/2026/12/10/studio-bookmark-death-valley-nails-brand-identity-design/",
+      "source": "BP&O",
+      "domain": "Design & Space",
+      "category": "리뷰",
+      "creator_name": "Studio Bookmark",
+      "creator_insight": "뷰티 카테고리의 뻔한 여성적 미학을 파괴하고 흑마술 책이나 주술서의 타이포그래피와 일러스트를 결합해 압도적인 시각적 판타지 구축.",
+      "tags": [
+        "노스탤지어 재맥락화",
+        "패키지디자인",
+        "오컬트미학"
+      ],
+      "execution_techniques": [
+        "Esoteric Typography",
+        "Spellbook Packaging Concept"
+      ],
+      "why": "동종 업계의 천편일률적인 브랜딩 공식을 깨고 심오한 서브컬처 요소를 메인스트림 뷰티 디자인에 적용하는 과감한 차별화 기법을 보여준다.",
+      "social_proof": "",
+      "depth": 0.93,
+      "image": "https://bpando.org/wp-content/uploads/Studio-Bookmark-Death-Valley-nails-brand-identity-design-bpo-review-body-lotion-1024x682.jpg",
+      "pub_date": "2026-12-27T08:00:00.000000"
+    },
+    {
+      "title": "플랫 디자인의 종말과 '리퀴드 글래스': 반투명 층위와 입체적 인터랙션의 부활",
+      "content": "애플 iOS 26의 '리퀴드 글래스' 디자인 언어 도입 이후, 10여 년간 디지털 화면을 지배했던 플랫 디자인이 후퇴하고 스큐어모피즘의 입체적 질감과 반투명 유리의 광학 연출이 다시 전면에 등장했다. 화면 속 버튼과 레이어가 빛과 움직임에 맞춰 실시간 반사되며 시각적 물성을 복원하고 있다.",
+      "url": "https://smashingmagazine.com/2026/12/moving-beyond-flat-design-interactive-experiences/",
+      "source": "Smashing Magazine",
+      "domain": "Design & Space",
+      "category": "리뷰",
+      "creator_name": "Soumyo Chaki",
+      "creator_insight": "평면적인 2D 그래픽 요소에서 벗어나 굴절, 반사, 투과율을 조절하는 3D 시각 레이어를 결합해 미분화된 화면에 현실적 질감 부여.",
+      "tags": [
+        "디지털 물성 회복",
+        "UIUX트렌드",
+        "광학적시각 연출"
+      ],
+      "execution_techniques": [
+        "Translucent Glassmorphism",
+        "Dynamic Optical Depth"
+      ],
+      "why": "UI/UX 디자이너뿐만 아니라 모션 및 3D 아트 디렉터에게도 디지털 화면 위에 입체적 물성을 구현하는 시각적 힌트를 제시한다.",
+      "social_proof": "",
+      "depth": 0.92,
+      "image": "http://files.smashing.media/articles/moving-beyond-flat-design-interactive-experiences/moving-beyond-flat-design-interactive-experiences.jpg",
+      "pub_date": "2026-12-27T08:00:00.000000"
+    },
+    {
+      "title": "메이삼 모타제디 포트폴리오: 흑백 타이포그래피와 모션 레이어링이 만든 감독의 서사 공간",
+      "content": "비스포크 웹 디자이너 엔니 홉세피안이 영화감독이자 사진가인 메이삼 모타제디의 포트폴리오 웹사이트를 연출했다. Neue Haas Grotesk 폰트와 흑백 컬러만을 사용해 정제된 절제미를 연출하였으며, 배경에는 유년 시절의 홈비디오 영상을 3중 레이어로 상이하게 겹쳐 배치해 공간감을 조성했다.",
+      "url": "https://mindsparklemag.com/website/meysam-motazedi",
+      "source": "Mindsparkle Mag",
+      "domain": "Design & Space",
+      "category": "리뷰",
+      "creator_name": "Enni Hovsepyan / Meysam Motazedi",
+      "creator_insight": "웹 캔버스 전체를 모션 아카이브 공간으로 전환하고, 대담한 흑백 타이포그래피와 아날로그 영상의 3중 레이아웃으로 시각적 묵직함 형성.",
+      "tags": [
+        "구조적 해체주의",
+        "모션디자인",
+        "웹시노그래피"
+      ],
+      "execution_techniques": [
+        "Triple Footage Layering",
+        "Monochrome Typography Focus"
+      ],
+      "why": "디지털 포트폴리오나 브랜드 런딩 페이지 제작 시 텍스트와 아카이브 영상을 어떻게 배치해야 고급스러운 아우라를 만드는지 입증한다.",
+      "social_proof": "",
+      "depth": 0.88,
+      "image": "https://mindsparklemag.com/storage/media/34258/meysam-motazedi-filmmaker-photographer-portfolio-website-design-hero-mindsparkle-mag-1.jpg",
+      "pub_date": "2026-12-27T08:00:00.000000"
+    },
+    {
+      "title": "단편 영화 <붐 벌룬 머신>: 아동기의 순수성과 성인기의 상실을 다룬 미학적 연출",
+      "content": "대학 졸업 직후 마주한 성인기의 혼란과 두려움을 담아낸 연출작 <붐 벌룬 머신>은 갑작스럽게 꼬마 길동무를 맡게 된 23세 주인공의 동화적 순간을 그린다. 어른이 되는 과정에서 희생되는 호기심과 거친 진정성을 풍선이라는 시각적 오브제와 절제된 톤앤매너로 서정적으로 포착했다.",
+      "url": "https://filmshortage.com/dailyshortpicks/boom-balloon-machine/",
+      "source": "Film Shortage",
+      "domain": "Cinema & Narrative",
+      "category": "리뷰",
+      "creator_name": "Film Shortage Daily Short Picks",
+      "creator_insight": "감정적 전이를 일으키는 일상의 작은 오브제를 상징물로 설정하고, 렌즈의 미세한 심도 변화와 톤 조절로 내면의 성장통을 시각화.",
+      "tags": [
+        "노스탤지어 재맥락화",
+        "단편영화 연출",
+        "미장센"
+      ],
+      "execution_techniques": [
+        "Visual Metaphor Framing",
+        "Shallow Depth Emotion Focus"
+      ],
+      "why": "멜로드라마의 과잉 연출 없이 상징적 미장센과 미니멀한 서사 구조만으로 관객의 정서적 공감을 이끌어내는 영상 연출의 모범 사례다.",
+      "social_proof": "",
+      "depth": 0.9,
+      "image": "https://filmshortage.com/wp-content/uploads/2026/12/shortpicks-boom-balloon-machine.jpg",
+      "pub_date": "2026-12-27T08:00:00.000000"
+    },
+    {
+      "title": "쇼트오브더위크 2026 큐레이션: 대중적 흥행과 개인적 취향 사이, 독창적 연출의 발견",
+      "content": "영화 프로그래밍 플랫폼 쇼트오브더위크 팀이 2026년 가장 인상 깊었던 단편 영화 큐레이션을 발표했다. 평단이나 대중적 공식에 연연하지 않고 연출자의 개성이 고스란히 살아 숨 쉬는 대안적 서사 구조의 작품들을 집중 분석하며 독립 영상 제작자들의 나침반 역할을 자처한다.",
+      "url": "https://www.shortoftheweek.com/2026/12/26/favorite-short-films-of-2026/",
+      "source": "Short of the Week",
+      "domain": "Cinema & Narrative",
+      "category": "리뷰",
+      "creator_name": "Rob Munday & Short of the Week Curators",
+      "creator_insight": "관습적 상업 영화의 구조를 탈피하고 연출자 개인의 극도로 사적인 경험과 시선을 프레임 속에 투영하는 큐레이션 관점.",
+      "tags": [
+        "안티-AI 미학",
+        "시네마틱 연출",
+        "독립영화 큐레이션"
+      ],
+      "execution_techniques": [
+        "Personal Narrative Framing",
+        "Unconventional Story Structure"
+      ],
+      "why": "상업성과 예술성 사이에서 갈등하는 비디오 디렉터들에게 정형화된 트렌드를 좇기보다 지극히 독창적인 프레이밍과 서사를 고수할 가치가 있음을 역설한다.",
+      "social_proof": "",
+      "depth": 0.91,
+      "image": "https://s.w.org/images/core/emoji/17.0.2/72x72/25b6.png",
+      "pub_date": "2026-12-27T08:00:00.000000"
+    }
+  ],
+  "popcorn": [
+    {
+      "title": "스웨덴 아티스트와 만든 명품 뮤직박스 가상악기 'Speldosa' 한시적 무료 전환",
+      "content": "아쿠스틱 기타 울림통에 뮤직박스 핑거 핀을 결합한 스웨덴 듀오 윈터가탄과 클레브그랜드의 정교한 앰비언트 VST 악기가 내년 1월 6일까지 무료로 풀린다.",
+      "url": "https://cdm.link/klevgrand-wintergatan-music-box-free/",
+      "source": "CDM",
+      "domain": "POPCORN",
+      "category": "스낵/바이럴",
+      "tags": [
+        "사운드 시노그래피",
+        "사운드디자인"
+      ],
+      "why": "영상의 톤앤매너를 일순간 동화적이거나 기괴하게 반전시킬 수 있는 독특한 질감의 사운드 소스를 무료로 확보할 수 있는 기회.",
+      "depth": 0.5,
+      "image": "https://cdm.link/app/uploads/2026/12/CleanShot-2026-12-25-at-17.00.25.jpg",
+      "pub_date": "2026-12-27T08:00:00.000000"
+    },
+    {
+      "title": "인터랙티브 아트의 필수 툴: Max/Jitter 전용 실시간 모션·제스처 추적 라이브러리 'Vision'",
+      "content": "얼굴, 손가락, 전신 추적부터 모노큘러 깊이 측정까지 다양한 컴퓨터 비전 모델을 Max 환경에서 무료로 손쉽게 구현할 수 있는 패키지가 출시됐다.",
+      "url": "https://cdm.link/vision-for-max/",
+      "source": "CDM",
+      "domain": "POPCORN",
+      "category": "스낵/바이럴",
+      "tags": [
+        "인터랙티브아트",
+        "모션패치"
+      ],
+      "why": "전시 공간이나 미디어 아트 팝업에서 관객의 움직임에 반응하는 무대 및 영상 시노그래피를 코딩 부담 없이 즉시 설계할 수 있다.",
+      "depth": 0.5,
+      "image": "https://cdm.link/app/uploads/2026/12/iambecomecat.jpg",
+      "pub_date": "2026-12-27T08:00:00.000000"
+    },
+    {
+      "title": "마이클 잭슨 '빌리 진' 뮤직비디오에서 영감을 얻은 파리 두비스(Doobie's)의 천장 조명 시노그래피",
+      "content": "파리의 신개념 바 두비스는 흑색 거울 패널 뒤에 백열구를 촘촘히 배치하여 음악템포에 맞춰 빛이 공간을 질주하는 Michael Jackson식 인터랙티브 조명 연출을 선보였다.",
+      "url": "https://thecoolhunter.net/doobies-paris/",
+      "source": "The Cool Hunter",
+      "domain": "POPCORN",
+      "category": "스낵/바이럴",
+      "tags": [
+        "공간시노그래피",
+        "조명연출"
+      ],
+      "why": "브랜드 팝업이나 오프라인 공간 기획 시, 단순 인테리어가 아닌 음악과 조명의 동기화를 통해 극적인 공간 경험을 창출하는 아이디어를 제공한다.",
+      "depth": 0.5,
+      "image": "http://thecoolhunter.net/wp-content/uploads/2026/12/Restaurant_Doobie-1024x576.webp",
+      "pub_date": "2026-12-27T08:00:00.000000"
+    }
+  ],
+  "macro_keywords": [
+    {
+      "word": "안티-AI 미학",
+      "is_hot": true
+    },
+    {
+      "word": "휴먼 크래프트",
+      "is_hot": true
+    },
+    {
+      "word": "디지털 물성 회복",
+      "is_hot": true
+    },
+    {
+      "word": "스텔스 브랜딩",
+      "is_hot": true
+    },
+    {
+      "word": "구조적 해체주의",
+      "is_hot": false
+    },
+    {
+      "word": "사운드 시노그래피",
+      "is_hot": false
+    },
+    {
+      "word": "자학적 진정성 마케팅",
+      "is_hot": true
+    }
+  ]
+}
