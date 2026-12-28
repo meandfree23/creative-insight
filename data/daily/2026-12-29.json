@@ -1,0 +1,274 @@
+{
+  "date": "2026-12-29",
+  "focusQ": "생성형 AI 툴의 범용화가 가속될수록 디렉션의 본질은 기술 자랑이 아닌 미학적 결단과 고유한 비주얼 구조화 능력으로 귀결된다. 게으른 템플릿 제작을 벗어나 아날로그 질감과 서사적 완성도를 결합한 실전 기획만이 브랜딩의 전선에서 생존한다.",
+  "creator_message": "뻔한 AI 미사여구와 양산형 콘텐츠가 넘쳐나는 시장에서 엉성한 메커니즘은 즉각 외면받는다. 이번 큐레이션은 픽셀의 3D 재해석부터 실측 사운드 연출, 물리적 질감의 재구축까지 디자이너와 비디오 디렉터가 당장 카피하고 응용해야 할 날카로운 실전 레퍼런스만 엄선했다.",
+  "session": {
+    "timestamp": "2026-12-28T23:43:40.925147",
+    "considered": 44,
+    "selected": 8
+  },
+  "topPicks": [
+    {
+      "title": "국립현대미술관 서울 <읽기의 기술>: 한국 그래픽 디자인 50년의 물성 및 타이포그래피 기록",
+      "content": "국립현대미술관 서울에서 개최되는 <읽기의 기술>은 1970년대 이후 한국 그래픽 디자인, 편집 출판의 변화를 읽기라는 매체적 관점에서 재조명한다. 글꼴 원도, 편집 대지, 교정지부터 타자기와 사진식자기 등 약 500점의 아카이브 자료를 3개 부문으로 나누어 전시하며, 종이 매체에서 모바일 스크린으로 확장된 글자와 이미지의 물리적 배치 방식을 시각적으로 탐색한다.",
+      "url": "https://blog.naver.com/designpress2016/224524389494?fromRss=true&trackingCode=rss",
+      "source": "디자인프레스 (Design Press)",
+      "domain": "Korean Code",
+      "category": "리뷰",
+      "creator_name": "국립현대미술관 디자인 학예팀",
+      "creator_insight": "디지털 폰트 이전 아날로그 수작업 대지와 원도 아카이브를 통해 글자의 그래픽적 파괴와 질감 형성을 레이아웃 시스템으로 직관 제시한다.",
+      "tags": [
+        "한국그래픽디자인",
+        "타이포그래피",
+        "디지털 물성 회복",
+        "전시디렉팅"
+      ],
+      "execution_techniques": [
+        "Typography Archive System",
+        "Analog Grid Deconstruction"
+      ],
+      "why": "디지털 화면 안에서 격자 구조와 폰트를 다루는 UI/UX 디자이너 및 브랜드 디렉터에게 한국적 타이포그래피의 시각적 역사와 아날로그적 뼈대를 재인식하게 만드는 기획 레퍼런스다.",
+      "social_proof": "",
+      "depth": 0.95,
+      "image": "https://blogthumb.pstatic.net/MjAyNjEyMjBfMTgx/MDAxNzk3Nzc3NjA3MjIy.uY6r7NzSzD3PBPS6l9x1JdzXObhaKvN0xMZJof3PVPIg.La7YVbjr7owtzTipeUCOI4p9Nu93kYbDD4dmtAUVYiEg.JPEG/%C0%FC%BD%C3%B0%F8%B0%A3_009.jpg?type=s3",
+      "pub_date": "2026-12-29T08:00:00.000000"
+    },
+    {
+      "title": "Stash 2026 패션 프로젝트: 클라이언트 제약을 탈피한 모션 디렉팅과 스펙 광고 모음",
+      "content": "Stash 퍼머넌트 컬렉션이 2026년을 결산하며 상업적 제약을 벗어난 모션 디자인 디렉터들의 스펙 광고와 개인 프로젝트들을 공개했다. 카림 다베슈의 'Overload'는 오토마톤의 정체성 과부하를 고난도 CG 연출로 풀었으며, 베를린 크럼 스튜디오의 스펙 핀테크 광고는 '운과 자본의 조화'라는 금기적 화두를 룰 파괴적 미학으로 담아냈다.",
+      "url": "https://www.stashmedia.tv/best-of-stash-2026-passion-projects/",
+      "source": "Stash Media",
+      "domain": "Cinema & Narrative",
+      "category": "리뷰",
+      "creator_name": "Karim Dabbèche, Stanko Stupar (Crumb Studio)",
+      "creator_insight": "클라이언트 브리프의 정형화된 틀을 깨고 정체성 붕괴 및 자본의 불확실성을 시각적 메타포와 강렬한 3D 프레임으로 극대화했다.",
+      "tags": [
+        "모션디자인",
+        "스펙광고",
+        "3D디렉팅",
+        "시네마틱미학"
+      ],
+      "execution_techniques": [
+        "3D Automaton Modeling",
+        "Unconventional Kinetic Framing"
+      ],
+      "why": "브랜드 영상 디렉터와 모션 그래퍼에게 뻔한 상업성 콘티에서 벗어나 대담한 콘셉트와 프레이밍으로 시각적 압도감을 주는 기획 방식을 보여준다.",
+      "social_proof": "",
+      "depth": 0.93,
+      "image": "http://www.stashmedia.tv/wp-content/uploads/Best-of-Stash-2025-SHORT-FILMS-_-STASH-MAGZINE10.jpg",
+      "pub_date": "2026-12-29T08:00:00.000000"
+    },
+    {
+      "title": "파이널 판타지 VI HD-2D 프로젝트: 2D 픽셀을 입체 디오라마로 재구성한 팬 렌더링 디렉팅",
+      "content": "개발자 사이에노(Saieno)가 고전 SNES 게임 파이널 판타지 6의 미학을 훼손하지 않고 실시간 3D 디오라마로 전환하는 'FF6 HD-2D' 팬 렌더러를 공개했다. 원작의 에뮬레이션 엔진 위에 레이어드 3D 렌더러를 결합하여 픽셀 스프라이트는 유지하되 동적 가스등 조명, 수면 반사, 그리고 보스전 입체 메카닉 구조를 실시간 구현했다.",
+      "url": "https://80.lv/articles/this-fan-project-finally-lets-you-play-the-original-final-fantasy-vi-in-hd-2d/",
+      "source": "80 Level",
+      "domain": "Cinema & Narrative",
+      "category": "리뷰",
+      "creator_name": "Saieno",
+      "creator_insight": "스프라이트 고유의 도트 미학을 건드리지 않으면서 조명 셰이더와 깊이감 있는 실시간 3D 카메라 뷰로 노스탤지어를 현대적으로 재 맥락화했다.",
+      "tags": [
+        "HD-2D",
+        "노스탤지어 재맥락화",
+        "게임디렉팅",
+        "픽셀미학"
+      ],
+      "execution_techniques": [
+        "Layered 3D Diorama Rendering",
+        "Retro-Pixel Light Shading"
+      ],
+      "why": "레트로 IP를 현대적 비주얼 캠페인으로 재창작하려는 아트 디렉터와 게임 연출가에게 전통적 자산과 현대 기술의 날카로운 조율 방식을 제시한다.",
+      "social_proof": "",
+      "depth": 0.92,
+      "image": "https://cdn.80.lv/api/upload/post/42783/images/6b32b9f84a5f1/cover_800x800.jpg",
+      "pub_date": "2026-12-29T08:00:00.000000"
+    },
+    {
+      "title": "발레리아 두케의 자수 사진: 디지털 픽셀 위에 수놓은 아날로그 입체 물성",
+      "content": "콜롬비아 메데인 기반의 상업 사진가 발레리아 두케(Valeria Duque)가 인쇄된 사진 위에 직접 바느질을 가하는 섬유 미학 결합 프로젝트를 전개한다. 20년 이상 상업 사진을 다뤄온 저력을 바탕으로 수영하는 사람들의 물살과 자연의 패턴을 실의 질감과 십자수 기법으로 변환하여 평면 사진을 실물 촉감이 느껴지는 입체 오브제로 완성했다.",
+      "url": "https://www.creativeboom.com/inspiration/how-valeria-duque-turns-photographs-into-embroidered-works-of-art/",
+      "source": "Creative Boom",
+      "domain": "Design & Space",
+      "category": "리뷰",
+      "creator_name": "Valeria Duque",
+      "creator_insight": "차가운 매끈함에 머무는 2D 그래픽 프린트 표면에 실과 바늘의 비정형적 질감을 직조해 시각적 촉각성을 부여했다.",
+      "tags": [
+        "휴먼 크래프트",
+        "디지털 물성 회복",
+        "사진미학",
+        "패브릭아트"
+      ],
+      "execution_techniques": [
+        "Tactile Embroidery Overlay",
+        "Mixed-Media Photographic Craft"
+      ],
+      "why": "AI가 1초 만에 쏟아내는 매끄러운 이미지 시대에 브랜드 화보나 패키지 디자인에서 인간의 손길이 개입된 물리적 깊이감을 연출하는 힌트를 제공한다.",
+      "social_proof": "",
+      "depth": 0.9,
+      "image": "https://media.creativeboom.com/cdc1d9eb-f387-47a8-98f8-a6f9f209b682/conversions/87f59a79366368866cb1456cd69c54c6ea7ea3fa-medium.webp",
+      "pub_date": "2026-12-29T08:00:00.000000"
+    },
+    {
+      "title": "오픈AI, 'ChatGPT for Marketing' 출시: 통합 워크플로우와 브랜드 가이드라인 오토메이션",
+      "content": "오픈AI가 Canva, Adobe, Figma, HubSpot 등 주요 디자인 및 마케팅 애플리케이션을 단일 대화형 인터페이스로 연동하는 'ChatGPT for Marketing' 플러그인을 발표했다. 브랜드 가이드라인과 과거 캠페인 데이터베이스를 기반으로 에셋 생성, 빌보드 비교 분석, 소셜 영상 컷 편집, 데이터 분석까지 대화 하나로 처리하는 일체형 시스템을 구축했다.",
+      "url": "https://www.campaignlive.com/article/openai-launches-chatgpt-marketing/1978174",
+      "source": "Campaign Live",
+      "domain": "Marketing & Brand",
+      "category": "리뷰",
+      "creator_name": "OpenAI Product Engineering Team",
+      "creator_insight": "단순 텍스트 생성을 넘어 디자인 실무 앱과의 API 직결을 통해 브랜딩 오토메이션의 실질적 실행 체계를 완성했다.",
+      "tags": [
+        "마케팅오토메이션",
+        "AI크리에이티브",
+        "브랜드전략",
+        "디지털워크플로우"
+      ],
+      "execution_techniques": [
+        "Multi-App API Direct Integration",
+        "Brand Asset Contextual Analysis"
+      ],
+      "why": "마케터와 디렉터는 오토메이션 툴로 절약된 실행 시간을 단순 작업 대신 오직 독창적 기획 뼈대와 정밀한 미학적 검증에 집중해야 한다.",
+      "social_proof": "",
+      "depth": 0.89,
+      "image": "https://www.campaignlive.com/img/logo-default-og.png",
+      "pub_date": "2026-12-29T08:00:00.000000"
+    },
+    {
+      "title": "야마하 엘렉톤으로 재해석된 류이치 사카모토: 오케스트라 연주의 입체적 사운드 시노그래피",
+      "content": "1993년 캐나다 토론토에서 맥스 타카노가 야마하 ELX-1 엘렉톤 키보드로 연주한 류이치 사카모토의 'Merry Christmas, Mr. Lawrence' 연주가 디지털 시대의 인간 퍼포먼스 귀감으로 재조명받고 있다. 복수의 키보드 매뉴얼과 페달보드를 한 인물이 오케스트라적 다층 구조로 통제하는 무대 연출은 라이브 사운드 디자인의 진수를 보여준다.",
+      "url": "https://cdm.link/a-very-electone-xmas/",
+      "source": "CDM (Create Digital Motion & Music)",
+      "domain": "Cinema & Narrative",
+      "category": "리뷰",
+      "creator_name": "Max Takano (Original Score by Ryuichi Sakamoto)",
+      "creator_insight": "단 한 명의 연주자가 거대 오케스트라 레이어를 실시간 신체적 퍼포먼스로 통제하며 극적 음향 시노그래피를 완성했다.",
+      "tags": [
+        "사운드 시노그래피",
+        "류이치사카모토",
+        "퍼포먼스미학",
+        "사운드디렉팅"
+      ],
+      "execution_techniques": [
+        "Multitrack Manual Performance",
+        "Acoustic-Digital Organ Scenography"
+      ],
+      "why": "공간 팝업이나 영상 사운드트랙을 기획할 때 단순 음원 재생을 넘어 신체적 연주와 사운드 레이어가 결합된 무대적 몰입감을 어떻게 연출할지 일깨워준다.",
+      "social_proof": "",
+      "depth": 0.88,
+      "image": "https://cdm.link/app/uploads/2026/12/electone-cover.jpg",
+      "pub_date": "2026-12-29T08:00:00.000000"
+    },
+    {
+      "title": "월마트, Vizio 및 Vibe.co 인수 통해 아마존 adtech 생태계 위협",
+      "content": "월마트가 스마트 TV 제조업체 Vizio 인수에 이어 커넥티드 TV(CTV) 광고 플랫폼 Vibe.co를 14억 달러에 인수하며 리테일 미디어 네트워크 시장에서 아마존의 입지를 턱밑까지 추격하고 있다. 이번 획득으로 비디오 스크린 인벤토리를 확장한 월마트는 미국 광고 매출이 전년 대비 37% 급증하며 커머스 기반 미디어 시장의 패러다임을 전환시켰다.",
+      "url": "https://digiday.com/marketing/as-amazon-towers-over-retail-media-walmart-is-closing-in-with-a-bigger-ad-tech-arsenal-for-2027/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss",
+      "source": "Digiday",
+      "domain": "Marketing & Brand",
+      "category": "리뷰",
+      "creator_name": "Walmart Connect Strategy Team",
+      "creator_insight": "오프라인 유통 데이터와 CTV 미디어 인벤토리를 집요하게 결합하여 구매 시점과 시청 시점의 경계를 무너뜨렸다.",
+      "tags": [
+        "리테일미디어",
+        "CTV광고",
+        "브랜드전략",
+        "아마존vs월마트"
+      ],
+      "execution_techniques": [
+        "Retail Data to CTV Integration",
+        "Omnichannel Ad-Tech Ecosystem"
+      ],
+      "why": "글로벌 캠페인을 기획하는 브랜드 스트래티지스트에게 단순 매체 집행이 아닌 커머스 데이터 기반의 CTV 미디어 타겟팅 판도를 파악하게 돕는다.",
+      "social_proof": "",
+      "depth": 0.87,
+      "image": "https://digiday.com/wp-content/uploads/sites/3/2024/11/walmart-commerce-digiday.png",
+      "pub_date": "2026-12-29T08:00:00.000000"
+    },
+    {
+      "title": "디렉터스 노트 선정 2026 올해의 장편 영화: 시대적 절망을 뚫는 시네마틱 프레이밍",
+      "content": "디렉터스 노트의 닐 폭스가 2026년 한 해를 관통한 최고의 장편 영화 10편을 발표했다. 유발 아브라함의 <NAZA>가 보여준 세심한 시네마틱 구도부터 클레베르 멘돈사 필류의 <The Secret Agent>, 제인 숀브런의 <Teenage Sex and Death at Camp Miasma> 등 대중적 컨벤션을 탈피하고 인간 경험을 날카롭게 해부한 작가주의 영화들의 서사 구조를 정밀 조명했다.",
+      "url": "https://directorsnotes.com/2026/12/28/neil-fox-top-ten-2026/",
+      "source": "Directors Notes",
+      "domain": "Cinema & Narrative",
+      "category": "리뷰",
+      "creator_name": "Neil Fox, Kleber Mendonça Filho, Jane Schoenbrun",
+      "creator_insight": "참혹한 서사 속에서도 절망에 침몰하지 않고 미학적 프레이밍과 정밀한 편집 호흡으로 관객에게 쉴 곳과 충격을 동시에 안기는 연출력.",
+      "tags": [
+        "영화디렉팅",
+        "시네마틱서사",
+        "2026결산",
+        "작가주의연출"
+      ],
+      "execution_techniques": [
+        "Structural Contrast Framing",
+        "Rhythmic Narrative Editing"
+      ],
+      "why": "영상 브랜드 캠페인과 단편 영화를 기획하는 감독들에게 자극적 숏폼 트렌드에 휘둘리지 않는 톤앤매너와 서사 고유의 뼈대를 어떻게 다질지 알려준다.",
+      "social_proof": "",
+      "depth": 0.86,
+      "image": "https://directorsnotes.com/wp-content/uploads/2026/12/teenage_sex_and_death_at_camp_miasma_01.jpg",
+      "pub_date": "2026-12-29T08:00:00.000000"
+    }
+  ],
+  "popcorn": [
+    {
+      "title": "NBA 코트에 등장한 컨버스 척 테일러: 재럿 알런의 16득점 더블더블 기행",
+      "content": "클리블랜드 캐벌리어스의 센터 재럿 알런이 정규 농구화 대신 클래식 블랙 컨버스 척 테일러 하이탑을 신고 출전해 16득점 10리바운드를 기록하는 해프닝을 연출했다.",
+      "url": "https://hypebeast.kr/2026/12/jarrett-allen-converse-chuck-taylor-all-star-cavaliers-wizards",
+      "source": "Hypebeast Korea",
+      "domain": "POPCORN",
+      "category": "스낵/바이럴",
+      "tags": [
+        "스니커즈",
+        "NBA",
+        "컨버스"
+      ],
+      "why": "고성능 하이테크 농구화의 규격을 비웃듯 일상적인 캔버스화를 신고 프로 코트를 지배한 노스탤지어 바이럴 숏폼 소스다.",
+      "depth": 0.5,
+      "image": "https://image-cdn.hypb.st/https%3A%2F%2Fkr.hypebeast.com%2Ffiles%2F2026%2F12%2Fjarrett-allen-converse-chucks-00.jpg?w=800&cbr=1&q=90&fit=max",
+      "pub_date": "2026-12-29T08:00:00.000000"
+    },
+    {
+      "title": "출시 22년 만에 완성된 '그란 투리스모 4' 32인 온라인 관전 커뮤니티 모드",
+      "content": "PS2 시절 고전 레이싱 게임 GT4의 팬들이 R-Spec 프로젝트를 통해 최대 32명이 방송용 TV 카메라 시점으로 레이스를 관전할 수 있는 팬 제작 릴레이 서버 모드를 개발했다.",
+      "url": "https://hypebeast.kr/2026/12/gran-turismo-4-r-spec-online-spectator-mode-replays",
+      "source": "Hypebeast Korea",
+      "domain": "POPCORN",
+      "category": "스낵/바이럴",
+      "tags": [
+        "그란투리스모",
+        "팬해킹",
+        "게임미학"
+      ],
+      "why": "공식 개발사도 포기한 22년 전 명작에 팬덤이 직접 시네마틱 관전 연출 시스템을 이식해낸 기묘한 서브컬처 레퍼런스다.",
+      "depth": 0.5,
+      "image": "https://image-cdn.hypb.st/https%3A%2F%2Fkr.hypebeast.com%2Ffiles%2F2026%2F12%2Fgran-turismo-4-r-spec-spectators-00.jpg?w=800&cbr=1&q=90&fit=max",
+      "pub_date": "2026-12-29T08:00:00.000000"
+    }
+  ],
+  "macro_keywords": [
+    {
+      "word": "디지털 물성 회복",
+      "is_hot": true
+    },
+    {
+      "word": "휴먼 크래프트",
+      "is_hot": true
+    },
+    {
+      "word": "사운드 시노그래피",
+      "is_hot": false
+    },
+    {
+      "word": "노스탤지어 재맥락화",
+      "is_hot": true
+    },
+    {
+      "word": "안티-AI 미학",
+      "is_hot": false
+    },
+    {
+      "word": "리테일 미디어 재편",
+      "is_hot": false
+    }
+  ]
+}
