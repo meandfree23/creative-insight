@@ -1,0 +1,332 @@
+{
+  "date": "2026-12-30",
+  "focusQ": "Agent's Thought: 생성형 AI의 맹목적 도입에 반기를 든 어도비의 스위치와 인간 직관을 사수하는 브랜딩의 반격이 시작됐다. 뻔한 템플릿과 슬롭(Slop) 텍스처로 도배된 시장에서 오직 디테일과 날카로운 시각 언어만이 생존을 보증한다. 진짜 크리에이터들은 기술의 과잉이 아닌 본질적 연출과 제약 속의 감각을 다시 설계하고 있다.",
+  "creator_message": "큐레이터의 메시지: 모두가 버튼 하나로 1초 만에 결과물을 뱉어내는 AI 환상에 도취해 있을 때, 정작 명민한 브랜드들과 연출가들은 '오프 스위치'를 누르고 있다. 매끄럽기만 한 가짜 질감은 쳐내고, 날것의 구조와 인간적 고집을 담은 미학만이 소비자의 눈을 찌른다. 남들이 다 쓰는 무의미한 툴 조작을 멈추고 시각적 주도권을 어떻게 확보할지 고민하라.",
+  "session": {
+    "timestamp": "2026-12-29T23:43:22.372729",
+    "considered": 44,
+    "selected": 10
+  },
+  "topPicks": [
+    {
+      "title": "어도비, 포토샵과 라이트룸에 ‘생성형 AI 일괄 비활성화’ 옵션 도입",
+      "content": "어도비가 포토샵과 라이트룸에 생성형 AI 기능을 클릭 한 번으로 완전히 끌 수 있는 ‘오프 스위치’ 설정 지점을 추가했다. 일러스트레이터와 인디자인에도 내년 1월 적용될 예정이다. 지난 10년간 전문 크리에이터 대신 단순 콘텐츠 제작자 편향 정책으로 비판받아온 어도비가 마침내 하이엔드 디자이너들의 피드백을 수용한 전략적 변화다.",
+      "url": "https://www.creativeboom.com/news/adobe-gives-creative-pros-an-off-switch-for-generative-ai/",
+      "source": "Creative Boom",
+      "domain": "Design & Space",
+      "category": "리뷰",
+      "creator_name": "Adobe Design Team",
+      "creator_insight": "기술 스펙을 시끄럽게 과시하는 대신 작업자의 프라이버시와 순수한 작업 권한을 되돌려줌으로써 최상위 크리에이터 클라이언트를 방어하는 반전 기획이다.",
+      "tags": [
+        "안티-AI 미학",
+        "디자인툴",
+        "크리에이티브서킷"
+      ],
+      "execution_techniques": [
+        "Anti-AI UI System",
+        "Professional Preference Architecture"
+      ],
+      "why": "생성형 툴의 무분별한 남용이 브랜드의 미학적 독자성을 해치는 시점에, 안티-AI 미학을 내세워 디자이너의 독자적 연출 지배력을 회복할 타이밍이다.",
+      "social_proof": "",
+      "depth": 0.95,
+      "image": "https://media.creativeboom.com/2ad67d13-5001-4d83-820f-ba9c10256961/conversions/d8e5a0808f7452abc8f17b97d7e098fac8d67247-medium.webp",
+      "pub_date": "2026-12-30T08:00:00.000000"
+    },
+    {
+      "title": "핀터레스트 2027 트렌드 보고서: 데이터가 포착한 감각의 재편",
+      "content": "디자인프레스가 분석한 핀터레스트의 2027년 트렌드 리포트 'Pinterest Predicts'는 수억 명 이용자의 실제 검색 및 저장 데이터를 바탕으로 다가올 문화적 흐름을 예측한다. 단순한 추측이 아닌 행동 데이터를 기반으로 하며, 과도한 디지털 피로감에 대응하는 정서적 미학 및 소비 패턴의 이동을 체계적으로 도식화했다.",
+      "url": "https://blog.naver.com/designpress2016/224523282640?fromRss=true&trackingCode=rss",
+      "source": "디자인프레스 (Design Press)",
+      "domain": "Korean Code",
+      "category": "리뷰",
+      "creator_name": "Pinterest Trends Insights & Design Press",
+      "creator_insight": "겉으로 드러나는 정량적 매출 지표 뒤에 숨은 검색 어휘의 변화를 분석해 1년 앞선 시각적 트렌드와 미학적 수요를 선제적으로 조망했다.",
+      "tags": [
+        "Korean Code",
+        "트렌드예측",
+        "소비자심리"
+      ],
+      "execution_techniques": [
+        "Search-Behavior Mapping",
+        "Visual Data Forecasting"
+      ],
+      "why": "뻔한 마케팅 리포트의 수식어에 속지 않고 소비자들의 자발적 이미지 저장 행동에서 차세대 브랜딩의 힌트를 얻을 수 있는 데이터 축이다.",
+      "social_proof": "",
+      "depth": 0.92,
+      "image": "https://blogthumb.pstatic.net/MjAyNjEyMTlfMTgx/MDAxNzk3Njg4Mjk5NzU2.lNH0huT-CgbXU259cmh1XwRt8Om9JRBHXHbINzYa3HUg.Rpor6kiL7OqufSf09-kjnibR1wdaSPHmmiyHkLqpSdIg.JPEG/Pinterest_Predicts_2027_Trend_Report_%C6%E4%C0%CC%C1%F6_01.jpg?type=s3",
+      "pub_date": "2026-12-30T08:00:00.000000"
+    },
+    {
+      "title": "베스트 오브 스태시 2026: 모션 디자인과 타이틀 시퀀스의 최전선",
+      "content": "스태시 미디어는 2026년을 빛낸 최고의 타이틀 시퀀스 리스트를 공개했다. 아테네 YETI Pictures의 토니 자고라이오스는 모션 플러스 디자인 페스티벌 뉴욕을 위해 뉴욕의 도시 경관을 필름 누아르의 어둡고 대비 강한 프레임으로 재해석했다. 또한 Laundry 스튜디오는 OFFF 바르셀로나 파사드를 활용한 거대한 시각 경험을 연출했다.",
+      "url": "https://www.stashmedia.tv/best-of-stash-2026-title-design/",
+      "source": "Stash Media",
+      "domain": "Cinema & Narrative",
+      "category": "리뷰",
+      "creator_name": "Tony Zagoraios (YETI Pictures) & PJ Richardson (Laundry)",
+      "creator_insight": "타이틀 시퀀스를 단순한 인트로가 아니라 관객의 시선을 강제로 박살 내는 고선명 스케일의 필름 누아르 시각 언어로 격상시켰다.",
+      "tags": [
+        "타이틀디자인",
+        "필름누아르",
+        "모션그래픽"
+      ],
+      "execution_techniques": [
+        "High-Contrast Film Noir",
+        "Architectural Facade Projection"
+      ],
+      "why": "영상 초반 3초 안에 시청자를 몰입시켜야 하는 상업 영상 연출자들에게 고밀도 프레임 구성과 대담한 타이포그래피 활용법을 제시한다.",
+      "social_proof": "",
+      "depth": 0.94,
+      "image": "http://www.stashmedia.tv/wp-content/uploads/Best-of-Stash-2026-Title-Design-STASH-MAGZINE.jpg",
+      "pub_date": "2026-12-30T08:00:00.000000"
+    },
+    {
+      "title": "올리(Ollie) CMO 앨리슨 스태드: 브랜딩의 혼란스러운 핵심은 인간이 지킨다",
+      "content": "반려견 프레시 푸드 브랜드 올리의 CMO 앨리슨 스태드가 애드위크 파드캐스트에서 AI 시대의 브랜드 리스크와 감성 마케팅 전략을 논했다. 올리는 성능 중심의 기능적 제품 설명 대신 '반려견에 집착하는 보호자의 감정적 진실'에 집중했다. AI는 단순 작업 보조로 제한하고 정밀한 브랜드 톤앤매너 설정은 인간의 감각에 맡겼다.",
+      "url": "https://www.adweek.com/brand-marketing/keep-the-messy-middle-human-ft-ollies-allison-stadd/",
+      "source": "Adweek",
+      "domain": "Marketing & Brand",
+      "category": "리뷰",
+      "creator_name": "Allison Stadd (Ollie CMO)",
+      "creator_insight": "기능적 스펙 나열이라는 카테고리 습관을 버리고 소비자의 깊은 애착 심리를 찌르는 감성적 마케팅 구조를 구축했다.",
+      "tags": [
+        "휴먼 크래프트",
+        "브랜드전략",
+        "감성마케팅"
+      ],
+      "execution_techniques": [
+        "Emotional Narrative Strategy",
+        "Human-Driven Brand Tone"
+      ],
+      "why": "AI로 범람하는 자동화 마케팅 메시지 사이에서 휴먼 크래프트 기반의 날카로운 톤앤매너가 브랜드의 진정성을 어떻게 사수하는지 증명한다.",
+      "social_proof": "",
+      "depth": 0.91,
+      "image": "https://static-www.adweek.com/wp-content/uploads/2026/12/marketing-vanguard-allison-stadd-ollie.png?w=600&h=315&crop=1",
+      "pub_date": "2026-12-30T08:00:00.000000"
+    },
+    {
+      "title": "SF 연극 <해수면 8천미터 지평선에서>: 기후 재난 이후의 디스토피아 시노그래피",
+      "content": "동아연극상 신인연출상을 수상한 이태린 연출과 최양현 작가의 SF 연극이 서울 무대에 오른다. 2040년 이상기후로 육지가 잠긴 세계에서 히말라야, 우주정거장, 안데스산맥으로 고립된 가족의 전파 신호 교신을 다룬다. 기술 발달과 기후 재난 속에서 파편화된 인간 관계와 미디어의 역할을 거칠고 시적인 무대언어로 구현했다.",
+      "url": "https://www.artinsight.co.kr/news/view.php?no=83991",
+      "source": "Art Insight",
+      "domain": "Korean Code",
+      "category": "리뷰",
+      "creator_name": "이태린 (연출) & 최양현 (작가) / 예술창작공장 콤마앤드",
+      "creator_insight": "거대한 기후 위기 담론을 거창하게 포장하지 않고, 단절된 공간 사이의 통신 잡음과 조명 연출을 통해 감정적 결핍의 실체를 각인시킨다.",
+      "tags": [
+        "Korean Code",
+        "SF공연",
+        "공간연출"
+      ],
+      "execution_techniques": [
+        "Dystopian Spatial Lighting",
+        "Acoustic Signal Staging"
+      ],
+      "why": "SF 공간 연출 및 시공간을 넘나드는 연극적 장치를 통해 연출가와 프로덕션 디자이너에게 강렬한 서사적 프레이밍 힌트를 제공한다.",
+      "social_proof": "",
+      "depth": 0.93,
+      "image": "https://www.artinsight.co.kr/data/tmp/2612/20261230072432_uyyhcrdl.jpg",
+      "pub_date": "2026-12-30T08:00:00.000000"
+    },
+    {
+      "title": "후루하시 테이지와 덤 타입의 <LOVERS>: 미디어 아트 거장의 30년 무빙 이미지 미학",
+      "content": "국립국제미술관 50주년 기념전으로 덤 타입(Dumb Type)의 중심 인물 고(故) 후루하시 테이지의 1994년 대표작 <LOVERS>가 전관 상영된다. 프로젝터 타워에서 벽면으로 투사되는 실물 크기의 등신대 헐벗은 신체들이 교차하고 겹쳐지나 결코 서로 닿지 않는 영사 연출로, 정보 사회 속 타자성과의 거리를 서늘하게 묘사한다.",
+      "url": "https://www.adfwebmagazine.jp/en/art/national-museum-of-art-osaka-50th-anniversary-lovers/",
+      "source": "ADF Web Magazine",
+      "domain": "Cinema & Narrative",
+      "category": "리뷰",
+      "creator_name": "Teiji Furuhashi (Dumb Type)",
+      "creator_insight": "멀티 프로젝션 비디오 맵핑 기술을 단순한 화려함이 아닌 인간 사이의 불가능한 접촉이라는 묵직한 메타포로 변환한 미디어 연출이다.",
+      "tags": [
+        "미디어아트",
+        "비디오인스톨레이션",
+        "무빙이미지"
+      ],
+      "execution_techniques": [
+        "Multi-Channel Projection Mapping",
+        "Monochrome Body Staging"
+      ],
+      "why": "비디오 아티스트와 영상 감독들에게 프로젝션 기술과 미디어 신체성이 어떻게 서사적 긴장감을 형성하는지 보여주는 클래식 레퍼런스다.",
+      "social_proof": "",
+      "depth": 0.96,
+      "image": "https://www.adfwebmagazine.jp/wp-content/uploads/2026/12/adf-web-magazine-nmao-lovers-1-300x200.jpg",
+      "pub_date": "2026-12-30T08:00:00.000000"
+    },
+    {
+      "title": "테드 조이아의 2027 문화 예측: AI 슬롭의 반발과 디지털 피로의 미래",
+      "content": "평론가 테드 조이아가 2027년을 겨냥한 문화 및 미디어 시장 예측을 발표했다. AI 기업들의 주가 거품 붕괴와 데이터 센터에 대한 대중적 반발, 구독료 인상에 저항하는 소비자의 스트리밍 이탈 현상을 짚어냈다. 유투브 등 대형 플랫폼조차 유저 이탈을 막기 위해 'AI 저질 콘텐츠(Slop)'를 강제로 차단하기 시작할 것이라 전망한다.",
+      "url": "https://www.honest-broker.com/p/forecast-whats-coming-in-2027",
+      "source": "Substack - The Honest Broker",
+      "domain": "Marketing & Brand",
+      "category": "리뷰",
+      "creator_name": "Ted Gioia",
+      "creator_insight": "기술 기업의 일방적 마케팅 구호에 낚이지 않고 저질 자동화 콘텐츠에 대항하는 소비자 반발 심리를 정확하게 파악해 냈다.",
+      "tags": [
+        "문화트렌드",
+        "안티-AI 미학",
+        "미디어예측"
+      ],
+      "execution_techniques": [
+        "Macro Culture Forecasting",
+        "Anti-Slop Trend Analysis"
+      ],
+      "why": "브랜드 기획자들과 전략가들에게 AI 슬롭 폭격 속에서 진짜 독창성을 가진 콘텐츠가 왜 더 비싼 프리미엄을 갖게 될지 알려주는 경고장이다.",
+      "social_proof": "",
+      "depth": 0.95,
+      "image": "https://substackcdn.com/image/fetch/$s_!hW6c!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fd406c6f1-bc72-4010-8040-beb10068bf36_780x735.jpeg",
+      "pub_date": "2026-12-30T08:00:00.000000"
+    },
+    {
+      "title": "마인드스파클 매그 픽: 뷰티 브랜드 획일화를 거부하는 10가지 패키지 브랜딩",
+      "content": "마인드스파클 매그가 수많은 브랜드로 과밀화된 뷰티 시장에서 천편일률적인 세리프 폰트와 베이지색 파스텔 톤을 거부한 Top 10 브랜딩 사례를 선정했다. 작은 튜브 용기 하나에서도 명확한 시각적 차별성을 획득하고 Commercial clarity를 확보한 디자인 솔루션을 다룬다. 겉모습 흉내가 아닌 브랜드의 서사를 시각 구조로 해체한 정교함이 돋보인다.",
+      "url": "https://mindsparklemag.com/designs/top-10-beauty-brand-identities",
+      "source": "Mindsparkle Mag",
+      "domain": "Design & Space",
+      "category": "리뷰",
+      "creator_name": "Mindsparkle Editorial Board",
+      "creator_insight": "트렌드를 무작정 복사하는 안일함을 버리고 그래픽 타이포그래피와 강렬한 폰트 대비로 0.5초 만에 매대 위에서 시선을 훔치는 형태를 완성했다.",
+      "tags": [
+        "패키지디자인",
+        "브랜드아이덴티티",
+        "타이포그래피"
+      ],
+      "execution_techniques": [
+        "Anti-Generic Typography",
+        "Structural Packaging Design"
+      ],
+      "why": "브랜드 패키지 디자이너들이 흔한 감성주의 템플릿에 타협하지 않고 어떻게 압도적인 시각적 미학을 세울 수 있는지 가이드를 제공한다.",
+      "social_proof": "",
+      "depth": 0.9,
+      "image": "https://mindsparklemag.com/storage/media/34403/top-10-beauty-brand-identities-cover-2.jpg",
+      "pub_date": "2026-12-30T08:00:00.000000"
+    },
+    {
+      "title": "노이즈와 데이터 오류를 예술로 바꾸는 맥스 포 라이브(Max for Live) 모듈",
+      "content": "사운드 디자이너 토마스 노이클링거가 사운드 버퍼를 조작하고 블루투스 음질 저하 및 데이터 붕괴 현상을 아날로그적 질감으로 변환하는 오디오 플러그인을 공개했다. 미세한 랜덤 오차를 활용해 규칙적인 루프에 균열을 내는 비선형적 오디오 디자인 툴로, 알바 노토와 미카 바이니오의 미학적 유산에 기반한다.",
+      "url": "https://cdm.link/data-glitches-free-max-for-live-creations-music/",
+      "source": "CDM (Create Digital Motion & Music)",
+      "domain": "Cinema & Narrative",
+      "category": "리뷰",
+      "creator_name": "Thomas Neulinger",
+      "creator_insight": "완벽하게 정제된 디지털 오디오를 고의적으로 오염시키고 불량 데이터를 추출해 특유의 차가운 물성을 획득하는 사운드 연출이다.",
+      "tags": [
+        "사운드 시노그래피",
+        "사운드디자인",
+        "디지털물성회복"
+      ],
+      "execution_techniques": [
+        "Audio Buffer Manipulation",
+        "Digital Glitch Degradation"
+      ],
+      "why": "영화 및 광고 오디오 감독들에게 사운드 시노그래피 구축을 위한 차별화된 노이즈 텍스처링 및 디지털 글리치 기법을 선사한다.",
+      "social_proof": "",
+      "depth": 0.92,
+      "image": "https://cdm.link/app/uploads/2026/12/collapse.png",
+      "pub_date": "2026-12-30T08:00:00.000000"
+    },
+    {
+      "title": "아크테릭스 세계 여성의 날 필름: 역류하는 자연과 인간의 내러티브",
+      "content": "아크테릭스 차이나가 세계 여성의 날을 맞아 제작한 브랜드 필름 'Yang Xiaohua'를 공개했다. 거친 자연을 오르는 인물의 고독한 움직임을 압도적인 시네마틱 앵글과 앰비언트 라이팅으로 담아냈다. 억지로 여성 서사를 교조적으로 주입하는 대신, 아웃도어 환경과 인간 의지가 부딪히는 현장의 감각을 과묵하게 전달한다.",
+      "url": "https://vimeo.com/channels/staffpicks/1187494142",
+      "source": "Vimeo",
+      "domain": "Marketing & Brand",
+      "category": "리뷰",
+      "creator_name": "Arc'teryx Creative Team",
+      "creator_insight": "상업적 메시지를 직접 웅변하지 않고 정교한 아날로그 텍스처의 렌즈 묘사와 필드 사운드로 브랜드의 고집스러운 철학을 입증했다.",
+      "tags": [
+        "브랜드필름",
+        "아웃도어미학",
+        "시네마토그래피"
+      ],
+      "execution_techniques": [
+        "Ambient Natural Lighting",
+        "Observational Cinematography"
+      ],
+      "why": "브랜드 필름 연출자들에게 메시지 과잉을 낮추고 웅장한 시각 미학만으로 소비자의 감정을 진압하는 하이엔드 캠페인 공식을 제시한다.",
+      "social_proof": "",
+      "depth": 0.93,
+      "image": "https://i.vimeocdn.com/video/2151530467-03581218ebb9f575ea78df6e49e6c718ec2eab89aa327ce5be09fc5423e38b6e-d_960?region=us",
+      "pub_date": "2026-12-30T08:00:00.000000"
+    }
+  ],
+  "popcorn": [
+    {
+      "title": "코카콜라의 기습 유출: 수직 로고와 슬림 캔으로 무장한 스프라이트 전해질 음료",
+      "content": "스프라이트가 스포츠 음료 시장을 타깃으로 240mg의 전해질을 더한 신제품 라인업을 얇은 슬림 캔과 수직 타이포그래피 디자인으로 준비 중이다.",
+      "url": "https://thedieline.com/sprite-bets-on-hydration-with-new-electrolyte-beverage/",
+      "source": "The Dieline",
+      "domain": "POPCORN",
+      "category": "스낵/바이럴",
+      "tags": [
+        "스프라이트",
+        "음료패키징"
+      ],
+      "why": "음료 시장의 패키징 그래픽 트렌드와 슬림 캔을 활용한 시각적 밸런스를 가볍게 참작할 수 있는 유출 정보.",
+      "depth": 0.5,
+      "image": "https://thedieline.com/wp-content/uploads/2026/12/4.png",
+      "pub_date": "2026-12-30T08:00:00.000000"
+    },
+    {
+      "title": "그림판과 노아르의 병맛 결합: 16개 엔딩의 비주얼 노블 'Man I Just Wanna Live'",
+      "content": "숙취 상태로 깨어나 욕실의 시체와 조우한 주인공의 탈출을 MS 그림판 스타일의 픽셀 아트와 노아르 톤으로 풀어낸 엽기적 게임 신작.",
+      "url": "https://80.lv/articles/man-i-just-wanna-go-home-mspaint-noir-is-getting-a-sequel-with-16-endings/",
+      "source": "80 Level",
+      "domain": "POPCORN",
+      "category": "스낵/바이럴",
+      "tags": [
+        "그림판미학",
+        "인디게임"
+      ],
+      "why": "B급 그래픽 텍스처와 잔혹한 코미디 서사를 믹스매치해 신선한 자극을 주는 인디 서사 레퍼런스.",
+      "depth": 0.5,
+      "image": "https://cdn.80.lv/api/upload/post/42655/images/6b2295a718f0b/cover_800x800.jpg",
+      "pub_date": "2026-12-30T08:00:00.000000"
+    },
+    {
+      "title": "슬랙(Slack) 128KB 제한을 찢은 48종의 점토 3D 애니메이션 이모티콘",
+      "content": "디스코드와 슬랙의 엄격한 용량 제한 속에서도 극강의 점토 애니메이션 질감을 구현한 2027 뉴이어 3D 모션 이모티콘 팩.",
+      "url": "https://medium.com/@gjsdly1/48-animated-3d-clay-emotes-for-new-year-2027-gaming-reactions-all-under-slacks-128-kb-limit-663c61a7d746?source=rss------design-5",
+      "source": "Medium Design Tag",
+      "domain": "POPCORN",
+      "category": "스낵/바이럴",
+      "tags": [
+        "3D이모티콘",
+        "점토애니메이션"
+      ],
+      "why": "초저용량 제약 조건 아래에서 3D 클레이 텍스처의 감성을 극대화한 모션 그래픽스 꿀팁.",
+      "depth": 0.5,
+      "image": "https://cdn-images-1.medium.com/max/1280/1*0DNUSbZW_VNVC5VOjeEIuQ.png",
+      "pub_date": "2026-12-30T08:00:00.000000"
+    }
+  ],
+  "macro_keywords": [
+    {
+      "word": "안티-AI 미학",
+      "is_hot": true
+    },
+    {
+      "word": "휴먼 크래프트",
+      "is_hot": true
+    },
+    {
+      "word": "사운드 시노그래피",
+      "is_hot": true
+    },
+    {
+      "word": "디지털 물성 회복",
+      "is_hot": false
+    },
+    {
+      "word": "구조적 해체주의",
+      "is_hot": false
+    },
+    {
+      "word": "감성적 모듈화",
+      "is_hot": true
+    },
+    {
+      "word": "스텔스 브랜딩",
+      "is_hot": false
+    }
+  ]
+}
