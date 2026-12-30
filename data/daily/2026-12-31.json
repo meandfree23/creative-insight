@@ -1,0 +1,368 @@
+{
+  "date": "2026-12-31",
+  "focusQ": "크리에이티브의 본질은 허세 섞인 AI 기술 과장이 아니라 철저히 계산된 연출력과 명확한 브랜딩 메시지에 있다. 기계적 자동화가 만연할수록 정교하게 가공된 무대 미술과 서사적 몰입감이 독보적인 가치를 발휘한다. 본질을 꿰뚫는 전략 없이 트렌드에 휩쓸린 기획은 소비자의 기억에서 순식간에 휘발된다.",
+  "creator_message": "안이한 AI 툴에 의존해 겉포장만 번지르르한 기획서를 들고 오지 마라. 매끄러운 텍스처 뒤에 숨은 서사의 빈곤함은 관객과 소비자에게 즉각 파탄 난다. 이번 주 피크는 오프라인 연극 공간의 집요한 무대 구성부터 날카로운 IP 재맥락화 전략까지, 창작자의 집요한 고집이 드러난 작업들로 채웠다.",
+  "session": {
+    "timestamp": "2026-12-30T23:52:44.850385",
+    "considered": 44,
+    "selected": 12
+  },
+  "topPicks": [
+    {
+      "title": "떡볶이집 사장과 회계사가 세운 56석의 무대, 연극 <1026-39번지>",
+      "content": "전업 배우가 아닌 회계사, 떡볶이집 사장, IT 개발자 등 평범한 직장인들이 모여 9년간 이어온 '극단 공간'이 여덟 번째 정기공연 <1026-39번지>를 관악구 틈새소극장 무대에 올린다. 지도에서 사라진 옛 주소지의 낡은 집을 배경으로 평범한 가족의 날선 일상과 그리움을 소극장 특유의 밀도 높은 호흡으로 연출해낸다.",
+      "url": "https://www.artinsight.co.kr/news/view2.php?no=84012",
+      "source": "Art Insight",
+      "domain": "Korean Code",
+      "category": "리뷰",
+      "creator_name": "이현 연출 (극단 공간)",
+      "creator_insight": "화려한 무대 장치나 거대 자본 없이 상업적 거품을 완전히 뺀 '휴먼 크래프트' 연극. 생활인의 실제 삶에서 묻어나오는 날것의 연기와 미학적 장식성을 배제한 56석 밀착형 스케노그라피가 특징이다.",
+      "tags": [
+        "휴먼 크래프트",
+        "독립연극",
+        "공간연출"
+      ],
+      "execution_techniques": [
+        "밀착형 스케노그라피",
+        "자연광 미학"
+      ],
+      "why": "거대 자본의 팝업스토어나 전시가 놓치기 쉬운 오프라인 공간 특유의 정서적 밀도감과 진정성을 마케터들이 어떻게 다루어야 하는지 보여주는 날카로운 사례다.",
+      "social_proof": "",
+      "depth": 0.95,
+      "image": "https://www.artinsight.co.kr/data/news/2612/20261231070804_ec0eac6a3816.jpg",
+      "pub_date": "2026-12-31T08:00:00.000000"
+    },
+    {
+      "title": "무의식을 시각화한 수많은 서랍과 미니멀 조명, 뮤지컬 '샤이닝'",
+      "content": "프로이트와 융의 학문적 갈등을 다룬 뮤지컬 '샤이닝'이 무대 조명과 회색 시멘트 외벽, 무수한 서랍 레이아웃을 활용해 인간의 무의식 아카이브를 연출했다. 암전 상태에서 조명의 각도에 따라 공간이 확장되는 구조적 연출과 객석 동선을 적극 활용한 스케치로 심리적 긴장감을 배가시켰다.",
+      "url": "https://www.artinsight.co.kr/news/view.php?no=83987",
+      "source": "Art Insight",
+      "domain": "Korean Code",
+      "category": "리뷰",
+      "creator_name": "뉴프로덕션 무대 연출팀",
+      "creator_insight": "체계적으로 정렬되지 않은 서랍 구조물을 배치해 억압된 기억의 다층성을 시각화했다. 좁은 직사각형 무대를 조명 연출로 가변적으로 확장하는 구조적 해체주의 프레임이 돋보인다.",
+      "tags": [
+        "구조적 해체주의",
+        "무대디자인",
+        "심리서사"
+      ],
+      "execution_techniques": [
+        "가변적 미장센",
+        "섀도우 조명 프레임"
+      ],
+      "why": "공간의 가변성과 조명 컨트롤을 통해 무대 위 개별 오브제에 입체적 상징성을 부여하는 영상 및 공간 연출가의 기획력을 참고할 만하다.",
+      "social_proof": "",
+      "depth": 0.93,
+      "image": "https://www.artinsight.co.kr/data/tmp/2612/20261230185021_eptbzghp.jpg",
+      "pub_date": "2026-12-31T08:00:00.000000"
+    },
+    {
+      "title": "광고 경쟁 PT의 잔혹한 이면을 다룬 블랙 코미디, 단편 영화 'The Pitch'",
+      "content": "세계 최고 수준의 크리에이티브 디렉터 2인이 펩시(Pepsi) 임원진 앞에서 신규 광고 캠페인을 프레젠테이션하는 과정을 그린 풍자 단편 연극 영화다. 겉으로는 화려한 아이디어를 팔아치우지만, 그 이면에서 창작자가 치러야 하는 심리적 파탄과 아이디어 착취의 구조를 신랄하게 꼬집는다.",
+      "url": "https://vimeo.com/channels/staffpicks/1257685567",
+      "source": "Vimeo",
+      "domain": "Cinema & Narrative",
+      "category": "리뷰",
+      "creator_name": "Vimeo Staff Pick 선출 감독군",
+      "creator_insight": "밀폐된 회의실 안에서 오가는 인물 간의 팽팽한 핑퐁 대사와 쇼트/반대쇼트의 날카로운 컷 편집을 통해 클라이언트와 대리점 간의 위계적 비극을 극대화했다.",
+      "tags": [
+        "블랙코미디",
+        "광고기획",
+        "내러티브 연출"
+      ],
+      "execution_techniques": [
+        "밀폐공간 컷편집",
+        "대사 핑퐁 연출"
+      ],
+      "why": "광고 기획자와 필름 디렉터에게 현업 경쟁 PT장의 심리전과 자학적 진정성 마케팅의 비하인드를 가장 통렬하게 각인시키는 단편이다.",
+      "social_proof": "",
+      "depth": 0.94,
+      "image": "https://i.vimeocdn.com/video/2241654484-2372ebcd4047b2aaed025d4ec78677cf47218960540d3635174ea46e1f25751d-d_960?region=us",
+      "pub_date": "2026-12-31T08:00:00.000000"
+    },
+    {
+      "title": "식물의 조각적 변형과 자연 물성의 관찰, NOWNESS 단편 'STEM'",
+      "content": "감독 발렌티나 호드네비치(Valentina Khodnevich)가 제작한 단편 영화 'STEM'은 꽃과 줄기 사이의 수평적 상호의존성을 관찰한다. 인간의 손길로 자연물이 인위적으로 잘려 나가고 조각적 연출 형태로 재조합되는 과정을 정적인 오디오와 섬세한 카메라 앵글로 기록했다.",
+      "url": "https://www.nowness.com/films/stem-valentina-khodnevich/",
+      "source": "NOWNESS",
+      "domain": "Cinema & Narrative",
+      "category": "리뷰",
+      "creator_name": "Valentina Khodnevich",
+      "creator_insight": "설명적 자막을 배제하고 인위적 조형물과 식물 원형의 텍스처 차이를 줌인 클로즈업으로 정밀 포착했다. 여백이 강조된 정물 스틸컷 위주의 감각적 미장센이 특징이다.",
+      "tags": [
+        "디지털 물성 회복",
+        "자연오브제",
+        "시네마틱클로즈업"
+      ],
+      "execution_techniques": [
+        "매크로 클로즈업",
+        "절제된 정적 오디오"
+      ],
+      "why": "제품 브랜드나 뷰티 필름에서 비주얼 텍스처를 과장 없이 고혹적으로 끌어올리는 스틸니스 카메라 워크의 기준점을 제안한다.",
+      "social_proof": "",
+      "depth": 0.92,
+      "image": "https://www.nowness.com/media/wb3j4fh2/screenshot-2026-08-10-at-133757-1.png",
+      "pub_date": "2026-12-31T08:00:00.000000"
+    },
+    {
+      "title": "친밀함 연기 워크숍에서 붕괴되는 현실의 경계, 'The Intimacy Between Us'",
+      "content": "과거를 공유한 두 배우가 연극 동의 워크숍에서 재회하여 강사의 압박 아래 연출된 연습을 진행하다 감정이 폭발하는 단편 영화다. 연기된 친밀함과 실제 본능의 경계가 무너지며 발생하는 서스펜스를 세밀한 연기 지도와 고밀도 프레임으로 포착했다.",
+      "url": "https://filmshortage.com/dailyshortpicks/the-intimacy-between-us/",
+      "source": "Film Shortage",
+      "domain": "Cinema & Narrative",
+      "category": "리뷰",
+      "creator_name": "Film Shortage 선정 연출진",
+      "creator_insight": "배우의 미세한 동공 변화와 호흡 소리를 집요하게 추적하는 핸드헬드 카메라 연출을 적용해 긴장감을 극한으로 몰아붙였다.",
+      "tags": [
+        "서스펜스",
+        "휴먼크래프트",
+        "인물중심연출"
+      ],
+      "execution_techniques": [
+        "밀착 핸드헬드",
+        "익스트림 클로즈업"
+      ],
+      "why": "인물 간 갈등과 심리 변화를 짧은 시간 안에 밀도 있게 끌어올려야 하는 상업 광고 및 드라마 연출가들에게 매서운 영감을 준다.",
+      "social_proof": "",
+      "depth": 0.91,
+      "image": "https://filmshortage.com/wp-content/uploads/2026/12/shortpicks-intimacy-between-us.jpg",
+      "pub_date": "2026-12-31T08:00:00.000000"
+    },
+    {
+      "title": "칸 라이언즈 골드 수상 후 글로벌 계정 통합, 코텍스의 WPP 파트너십",
+      "content": "킴벌리-클라크의 여성용품 브랜드 코텍스(Kotex)가 별도의 경쟁 입찰 없이 WPP를 글로벌 크리에이티브 파트너로 최종 선임했다. 오길비 싱가포르가 제작해 칸 라이언즈 2026 헬스&웰니스 부문 금상을 수상한 'Art’s missing period' 캠페인의 성공이 계정 통합의 핵심 동력이 되었다.",
+      "url": "https://www.campaignlive.com/article/kotex-appoints-wpp-global-creative-account/1978093",
+      "source": "Campaign Live",
+      "domain": "Marketing & Brand",
+      "category": "리뷰",
+      "creator_name": "Ogilvy Singapore / David London",
+      "creator_insight": "예술 작품 속 금기시되던 월경 서사를 문화적 담론으로 전환한 대담한 브랜딩. 제품 기능성 소구에 그치지 않고 브랜드 가치관을 진정성 있게 설파했다.",
+      "tags": [
+        "스텔스 브랜딩",
+        "브랜드캠페인",
+        "문화이슈기획"
+      ],
+      "execution_techniques": [
+        "문화적 금기 해체",
+        "아카이빙 캠페인"
+      ],
+      "why": "소비자 관념을 뒤흔드는 대담한 문화적 캠페인 하나가 브랜드 글로벌 대행사 대형 계약으로 이어지는 비즈니스적 파급력을 보여준다.",
+      "social_proof": "",
+      "depth": 0.95,
+      "image": "https://www.campaignlive.com/img/logo-default-og.png",
+      "pub_date": "2026-12-31T08:00:00.000000"
+    },
+    {
+      "title": "'머펫'부터 '프렌즈'까지, 클래식 IP를 활용한 홀리데이 광고의 정교한 설계",
+      "content": "월마트, 퀸즈, 홈어웨이 등 대형 브랜드들이 올겨울 '머펫 크리스마스 캐롤', '프렌즈', '페리스의 매력' 등 명작 컬처 IP 라이선스를 활용한 홀리데이 캠페인을 대거 선보였다. 세대 간 공감대를 형성하기 위해 옛 영화와 TV 쇼 장면을 현대적 상업 메시지로 재해석하는 전략적 메커니즘을 다룬다.",
+      "url": "https://www.marketingbrew.com/stories/nostalgic-ip-holiday-ads-strategy-walmart-quince-home-away",
+      "source": "Marketing Brew",
+      "domain": "Marketing & Brand",
+      "category": "리뷰",
+      "creator_name": "Walmart & Quince 크리에이티브 디렉터진",
+      "creator_insight": "단순한 추억 팔이에 그치지 않고 기존 명작의 아이코닉 장면을 자사 서비스 및 브랜드 톤앤매너와 정교하게 결합하는 노스탤지어 재맥락화 기법을 적용했다.",
+      "tags": [
+        "노스탤지어 재맥락화",
+        "IP콜라보",
+        "캠페인전략"
+      ],
+      "execution_techniques": [
+        "IP 라이선싱 믹스",
+        "컬처 클래식 재해석"
+      ],
+      "why": "대중적 레거시 IP를 끌어와 브랜드 혜택과 결합할 때 어디까지 오리지널리티를 유지하고 변형해야 하는지 가이드를 제시한다.",
+      "social_proof": "",
+      "depth": 0.93,
+      "image": "https://morningbrew.com/cdn-cgi/image/fit=cover,format=jpeg,width=1600,height=900,quality=80,trim=0;20;0;22/https://storage.morningbrew.com/image/2026-12-18/image-47b3897268c78a46dfd8cb18bf8800465fac94e7-4017x2236-png/Scrooge_Ghosts_Final.png",
+      "pub_date": "2026-12-31T08:00:00.000000"
+    },
+    {
+      "title": "언리얼 엔진 6에서 블루프린트 폐기? 에픽게임즈 팀 스위니의 강경 선언",
+      "content": "에픽게임즈 CEO 팀 스위니가 차세대 언리얼 엔진 6에서 기존 블루프린트와 엑터 게임플레이 프레임워크를 전면 제외하고 AI 기반 워크플로우를 대폭 도입할 것임을 시사했다. 개발자들이 단 몇 달 안에 AI 중심 스튜디오 시스템으로 전환하지 않으면 경쟁에서 도태될 것임을 경고했다.",
+      "url": "https://80.lv/articles/tim-sweeney-says-game-developers-have-a-few-months-to-adapt-to-ai-not-years/",
+      "source": "80 Level",
+      "domain": "Marketing & Brand",
+      "category": "리뷰",
+      "creator_name": "Tim Sweeney (CEO, Epic Games)",
+      "creator_insight": "저품질 AI 게임이 범람하는 시장에서 독보적 제작 파이프라인으로 생산성을 10배 이상 올리지 못하는 스튜디오는 살아남지 못한다는 신랄한 기술적 경고.",
+      "tags": [
+        "안티-AI 미학",
+        "게임개발전략",
+        "언리얼엔진6"
+      ],
+      "execution_techniques": [
+        "엔진 파이프라인 재편",
+        "AI 프로세스 자동화"
+      ],
+      "why": "게임 및 영상 프로덕션 디렉터가 AI 도구를 수용하는 방식에 있어 어중간한 프로토타이핑을 넘어 제작 프로세스를 어떻게 재설계해야 하는지 시사한다.",
+      "social_proof": "",
+      "depth": 0.96,
+      "image": "https://cdn.80.lv/api/upload/post/42789/images/6b35808b6c05b/cover_800x800.jpg",
+      "pub_date": "2026-12-31T08:00:00.000000"
+    },
+    {
+      "title": "타이포그래피 3D 입체화 웹 인터랙션, Tree.Arecibo.Studio",
+      "content": "아레시보 스튜디오(Arecibo Studio)의 디렉터 그레이엄 앤더슨이 일러스트레이터의 3D 회전 툴과 Three.js, WebGL을 조합해 텍스트 입력만으로 3D 크리스마스트리를 생성하는 웹사이트를 공개했다. 글자의 길이에 따라 형태가 변형되는 미니멀 인터랙티브 그래픽 구조를 완성했다.",
+      "url": "https://mindsparklemag.com/website/treearecibostudio",
+      "source": "Mindsparkle Mag",
+      "domain": "Design & Space",
+      "category": "리뷰",
+      "creator_name": "Graham Anderson (Arecibo Studio)",
+      "creator_insight": "타이포그래피 자모의 입체적 곡선을 3D 오브젝트 제너레이티브 코드로 변환하고, 불필요한 레이아웃 요소를 철저히 배제해 블랙 스크린 위 인터랙션에 집중시켰다.",
+      "tags": [
+        "감성적 모듈화",
+        "타이포그래피",
+        "WebGL"
+      ],
+      "execution_techniques": [
+        "3D 제너레이티브 타입",
+        "Three.js 렌더링"
+      ],
+      "why": "단순한 홀리데이 카드 제작을 넘어 브랜드 마이크로사이트 인터랙티브 그래픽을 심플하면서도 독창적으로 풀어나가는 유연성을 보여준다.",
+      "social_proof": "",
+      "depth": 0.91,
+      "image": "https://mindsparklemag.com/storage/media/34246/tree-arecibo-studio-typographic-christmas-tree-generator-website-design-mindsparkle-mag-1.jpg",
+      "pub_date": "2026-12-31T08:00:00.000000"
+    },
+    {
+      "title": "이분법적 건강 스낵 패키징의 해체, 스튜디오 나리의 'Graze' 리브랜딩",
+      "content": "디자인 스튜디오 나리(Studio Nari)가 건강한 식품과 즐거운 스낵 사이의 이분법적 선입견을 깨부수는 스낵 브랜드 'Graze'의 신규 브랜딩 프로젝트를 공개했다. 'We Think. You Eat'이라는 슬로건 아래 선명한 컬러 블록과 직관적인 타이포그래피 시스템을 도입했다.",
+      "url": "https://bpando.org/2026/12/29/we-think-you-eat-studio-nari-snack-brand-graze/",
+      "source": "BP&O",
+      "domain": "Design & Space",
+      "category": "리뷰",
+      "creator_name": "Studio Nari",
+      "creator_insight": "소비자에게 과도한 영양 정보 선택의 피로감을 주지 않고, 미니멀한 패키지 레이아웃과 감성적 모듈화 컬러 팔레트로 신뢰와 시각적 즐거움을 동시에 전달했다.",
+      "tags": [
+        "감성적 모듈화",
+        "패키지디자인",
+        "브랜드아이덴티티"
+      ],
+      "execution_techniques": [
+        "컬러 블록 시스템",
+        "직관적 타이포그래피"
+      ],
+      "why": "복잡한 세일즈 포인트 대신 직관적 그래픽과 선명한 문구로 매대 위에서 시선을 사로잡는 차별화 패키지 아이덴티티 전략이다.",
+      "social_proof": "",
+      "depth": 0.94,
+      "image": "https://bpando.org/wp-content/uploads/studio-nari-graze-brand-identity-design-bpo-review-packaging-1024x576.webp",
+      "pub_date": "2026-12-31T08:00:00.000000"
+    },
+    {
+      "title": "2026년 대중을 경악하게 만든 가장 논란의 포스터 디자인 5선",
+      "content": "2026년 화제를 모은 오심과 파격의 영화 포스터 디자인을 분석했다. 엘론 머스크 다큐멘터리의 성의 없는 스톡 이미지 텍스처 조합부터 크리스토퍼 놀란의 <오디세이> 포스터 속 합성 실수 논란까지, 그래픽 디자이너들의 과감한 시도와 대중 반응의 격차를 정밀 조명했다.",
+      "url": "https://www.creativebloq.com/features/5-controversial-movie-posters-that-went-viral-in-2026",
+      "source": "Creative Bloq",
+      "domain": "Design & Space",
+      "category": "리뷰",
+      "creator_name": "Creative Bloq 기획 편집진",
+      "creator_insight": "AI 생성 조악함에 피로해진 팬들이 포스터의 타이포그래피 파손, 이미지 해상도, 대역 합성 디테일 하나하나까지 날카롭게 검증함을 보여주는 리포트.",
+      "tags": [
+        "안티-AI 미학",
+        "포스터디자인",
+        "그래픽비평"
+      ],
+      "execution_techniques": [
+        "타이포그래피 왜곡",
+        "로우파이 텍스처 믹스"
+      ],
+      "why": "키 비주얼을 기획할 때 어설픈 AI 합성이나 디테일의 허점이 브랜드 신뢰도에 어떤 치명적 노이즈를 일으키는지 경각심을 준다.",
+      "social_proof": "",
+      "depth": 0.92,
+      "image": "https://cdn.mos.cms.futurecdn.net/2Ssr4o3rBd8qMXcSVoHaQ7-1920-80.jpg",
+      "pub_date": "2026-12-31T08:00:00.000000"
+    },
+    {
+      "title": "설명 가능성을 넘어 책임성을 설계하는 에이전틱 AI UX 디자인",
+      "content": "UX 연구자 빅터 요코(Victor Yocco) 박사가 AI 추천 시스템의 단순한 설명성을 넘어 사용자가 최종 책임감을 갖고 의사결정을 내릴 수 있도록 돕는 인터페이스 설계 가이드를 제시했다. 자동화 제안 카드, 요약본 전달, 승인 워크플로우에서의 화면 설계 방식이다.",
+      "url": "https://smashingmagazine.com/2026/12/designing-ai-recommendations-users-can-own/",
+      "source": "Smashing Magazine",
+      "domain": "Design & Space",
+      "category": "리뷰",
+      "creator_name": "Victor Yocco (UX Researcher)",
+      "creator_insight": "AI 제안을 인간이 '소유'하고 검증할 수 있도록 정황적 데이터 근거를 명확히 제시하고, 승인 인터랙션에 적절한 마찰감을 설계하는 사용자 경험 원칙.",
+      "tags": [
+        "UIUX",
+        "에이전틱AI",
+        "인터랙션디자인"
+      ],
+      "execution_techniques": [
+        "책임형 승인 인터페이스",
+        "컨텍스트 데이터 그라운딩"
+      ],
+      "why": "AI 기능을 프로덕트나 서비스 웹에 통합할 때 유저가 단순 수동 소비자가 아닌 주체적 판단자로 일하게 만드는 고급 UX 설계를 안내한다.",
+      "social_proof": "",
+      "depth": 0.93,
+      "image": "http://files.smashing.media/articles/designing-ai-recommendations-users-can-own/designing-ai-recommendations-users-can-own.jpg",
+      "pub_date": "2026-12-31T08:00:00.000000"
+    }
+  ],
+  "popcorn": [
+    {
+      "title": "액체 한 방울로 일 년의 시간을 돌려보는 3D 웹 인터랙션",
+      "content": "손 안에서 액체방울을 만지작거리듯 지난 일 년의 시간을 돌려보게 만든 감각적인 크리에이티브 코딩 토이 프로젝트.",
+      "url": "https://medium.com/@hello_90510/drawing-a-whole-year-as-one-drop-of-liquid-c8d66990e698?source=rss------creative_coding-5",
+      "source": "Medium Creative Coding Tag",
+      "domain": "POPCORN",
+      "category": "스낵/바이럴",
+      "tags": [
+        "크리에이티브코딩",
+        "웹키네틱"
+      ],
+      "why": "연말연시 브랜딩 인터랙션 요소로 가볍게 참고하기 좋은 물리 엔진 기반의 유쾌한 마이크로 웹 아트.",
+      "depth": 0.5,
+      "image": "https://cdn-images-1.medium.com/max/2600/1*ExZlQNeCpcs-GlwaWLwH1w.jpeg",
+      "pub_date": "2026-12-31T08:00:00.000000"
+    },
+    {
+      "title": "서로 번지고 눌리는 자아의 초상, 종이 위의 수채화 인물 연작 'Egos'",
+      "content": "수채화 물감이 인접한 얼굴 캐릭터들 사이로 서로 밀쳐지고 흘러넘치는 제너레이티브 알고리즘 시각화 작업.",
+      "url": "https://medium.com/@chistacode/egos-2f91bdd24e14?source=rss------creative_coding-5",
+      "source": "Medium Creative Coding Tag",
+      "domain": "POPCORN",
+      "category": "스낵/바이럴",
+      "tags": [
+        "수채화텍스처",
+        "디지털물성회복"
+      ],
+      "why": "아날로그적인 아쿠아렐 질감과 디지털 코드를 결합할 때 완성되는 오묘한 아트 디렉팅 레퍼런스.",
+      "depth": 0.5,
+      "image": "https://cdn-images-1.medium.com/max/900/1*KnejoBsa6rrWLK3iAgvcrA.jpeg",
+      "pub_date": "2026-12-31T08:00:00.000000"
+    }
+  ],
+  "macro_keywords": [
+    {
+      "word": "안티-AI 미학",
+      "is_hot": true
+    },
+    {
+      "word": "휴먼 크래프트",
+      "is_hot": true
+    },
+    {
+      "word": "구조적 해체주의",
+      "is_hot": false
+    },
+    {
+      "word": "디지털 물성 회복",
+      "is_hot": true
+    },
+    {
+      "word": "노스탤지어 재맥락화",
+      "is_hot": true
+    },
+    {
+      "word": "감성적 모듈화",
+      "is_hot": false
+    },
+    {
+      "word": "스텔스 브랜딩",
+      "is_hot": false
+    },
+    {
+      "word": "자학적 진정성 마케팅",
+      "is_hot": true
+    }
+  ]
+}
