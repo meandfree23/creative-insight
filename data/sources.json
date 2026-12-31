@@ -40,7 +40,7 @@
     "name": "honestart.tistory.com",
     "url": "https://honestart.tistory.com/rss",
     "category": "ART",
-    "fail_count": 0
+    "fail_count": 1
   },
   {
     "name": "maxgoldmandp.com",
@@ -70,7 +70,7 @@
     "name": "levineleavitt.com",
     "url": "https://levineleavitt.com/feed/",
     "category": "DESIGN",
-    "fail_count": 0
+    "fail_count": 1
   },
   {
     "name": "strba.ch",
@@ -81,7 +81,7 @@
     "name": "uglyd.com",
     "url": "https://uglyd.com/index.php/feed/",
     "category": "DESIGN",
-    "fail_count": 0
+    "fail_count": 1
   },
   {
     "name": "silvanderwoerd.com",
@@ -196,7 +196,7 @@
     "url": "http://graymonster.tistory.com/feed",
     "category": "DESIGN",
     "name": "그레이몬스터의 포토일러",
-    "fail_count": 0
+    "fail_count": 1
   },
   {
     "url": "https://www.andrew-townsend.com/rss/",
@@ -313,7 +313,7 @@
     "name": "ADF Web Magazine",
     "url": "https://adfwebmagazine.jp/en/feed",
     "category": "DESIGN",
-    "fail_count": 0
+    "fail_count": 1
   },
   {
     "name": "ART iT",
@@ -364,13 +364,13 @@
     "name": "Base Elements Blog",
     "url": "https://baseelements.net/blog/feed",
     "category": "DESIGN",
-    "fail_count": 0
+    "fail_count": 1
   },
   {
     "name": "Very Private Gallery",
     "url": "https://veryprivategallery.com/feed",
     "category": "ART",
-    "fail_count": 0
+    "fail_count": 1
   },
   {
     "name": "Arquitectura Viva",
@@ -430,7 +430,8 @@
   {
     "name": "Design Observer",
     "url": "https://designobserver.com/feed",
-    "category": "DESIGN"
+    "category": "DESIGN",
+    "fail_count": 1
   },
   {
     "name": "Highsnobiety",
@@ -550,7 +551,7 @@
     "name": "Substack - Dense Discovery",
     "url": "https://www.densediscovery.com/feed",
     "category": "TECH_ART",
-    "fail_count": 0
+    "fail_count": 1
   },
   {
     "name": "Sidebar.io",
@@ -641,7 +642,7 @@
     "name": "The Cool Hunter",
     "url": "https://www.thecoolhunter.net/feed/",
     "category": "TREND_RESEARCH",
-    "fail_count": 0
+    "fail_count": 1
   },
   {
     "name": "오픈서베이 블로그",
@@ -739,7 +740,7 @@
     "name": "UX Movement",
     "url": "https://uxmovement.com/feed/",
     "category": "UIUX",
-    "fail_count": 0
+    "fail_count": 1
   },
   {
     "name": "Codrops",
