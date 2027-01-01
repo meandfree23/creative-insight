@@ -1,0 +1,327 @@
+{
+  "date": "2027-01-02",
+  "focusQ": "생성형 AI 렌더링 폭주 속에서 진짜 차별성은 도구의 화려함이 아닌 초단위 프레임 설계와 명확한 맥락 재정의에서 나온다. 브랜드와 창작자 모두 기술적 잔재주를 거둬내고 사용자 행동 데이터와 직관적 크래프트에 집착해야 한다. 본질이 부재한 기획은 결국 요란한 소음에 불과하다.",
+  "creator_message": "AI 버튼 몇 번 눌러 나온 결과물을 창의성이라 착각하는 시대다. 연출 프레임 하나, 데이터 수집 시점 하나 제대로 설계하지 못하면서 트렌드를 논하지 마라. 이번 주 큐레이션은 날카로운 연출 스킬과 계산된 브랜드 전략으로 무장한 작업물만 추렸다. 기본부터 다시 점검해라.",
+  "session": {
+    "timestamp": "2027-01-01T23:43:29.215500",
+    "considered": 44,
+    "selected": 11
+  },
+  "topPicks": [
+    {
+      "title": "언어 브랜딩 베테랑의 생성형 AI 단편 연출: 프롬프트가 카메라 프레임이 될 때",
+      "content": "브라질의 언어 브랜딩 전문가 페드로 펠리페 발레리오는 미드저니 9과 클링 4.5 텍스처를 활용해 단편 영화 'GASP'를 연출했다. 그는 각본을 초 단위로 분해하고 카메라 이동, 조명, 트랜지션을 상세 문장으로 지정하여 연속된 생성 컷의 어색함을 제어했다. 사운드 디자인 역시 프롬프트 음성에 레이어드 오디오를 합성해 실험적인 톤앤매너를 완성했다.",
+      "url": "https://www.stashmedia.tv/writer-felipe-valerio-discovers-hes-also-a-filmmaker/",
+      "source": "Stash Media",
+      "domain": "Cinema & Narrative",
+      "category": "리뷰",
+      "creator_name": "Felipe Valério",
+      "creator_insight": "프롬프트를 단순 명령어가 아닌 타임라인 프레임으로 다루며 미드저니 9 텍스처와 클링 4.5 카메라이동을 초 단위로 규격화했다.",
+      "tags": [
+        "AIfilmmaking",
+        "Kling4.5",
+        "Midjourney",
+        "VisualPrompting"
+      ],
+      "execution_techniques": [
+        "Generative Frame Control",
+        "Prompt-driven Directing"
+      ],
+      "why": "AI 영상 제작 시 연출의 정밀도를 높이려면 텍스트 연출안을 콘티 수준으로 잘게 쪼개는 구조화 작업이 필수다.",
+      "social_proof": "",
+      "depth": 0.95,
+      "image": "http://www.stashmedia.tv/wp-content/uploads/GASP-Short-Film-by-Felipe-Valerio-STASH-MAGAZINE4-1920x1080.jpg",
+      "pub_date": "2027-01-02T08:00:00.000000"
+    },
+    {
+      "title": "단편 영화 '슬럼버 파티': 클리셰를 뒤엎는 리얼리티 캐릭터 연출",
+      "content": "갱스터의 저택을 털러 간 2인조 좀도둑이 뜻밖에 10대 소녀들의 파자마 파티 현장에 침입하면서 벌어지는 잔혹 코미디다. 연출을 맡은 이의 기획은 황당한 상황 속에서도 브라이튼 비치 지역 실사 로케이션과 실제 착장 스타일을 반영해 현실적 질감을 유지하는 데 집중했다. 캐릭터의 어설픈 열망이 상황을 악화시키는 구도로 블랙 유머의 밀도를 높였다.",
+      "url": "https://filmshortage.com/dailyshortpicks/slumber-party/",
+      "source": "Film Shortage",
+      "domain": "Cinema & Narrative",
+      "category": "리뷰",
+      "creator_name": "Ilya & Oceanna Pak",
+      "creator_insight": "황당한 코미디 서사일수록 캐릭터의 복장과 로케이션의 현실적 디테일을 극대화해 코미디의 톤앤매너를 시각적으로 지탱한다.",
+      "tags": [
+        "ShortFilm",
+        "CrimeComedy",
+        "CharacterDirecting"
+      ],
+      "execution_techniques": [
+        "Realistic Mise-en-scène",
+        "Contrast Framing"
+      ],
+      "why": "장르물 기획 시 상황의 과장성을 보완하기 위해 로케이션과 미장센의 리얼리티를 어떻게 배치해야 하는지 보여준다.",
+      "social_proof": "",
+      "depth": 0.9,
+      "image": "https://filmshortage.com/wp-content/uploads/2026/12/shortpicks-slumber-party.jpg",
+      "pub_date": "2027-01-02T08:00:00.000000"
+    },
+    {
+      "title": "다큐멘터리 '더 뮤즈': 예술가와 뮤즈 관계의 전복과 시각적 프레이밍",
+      "content": "캐나다 국립영화위원회(NFB)의 완다 놀란 감독 작품으로 70대 뉴펀들랜드 노인과 중국 출신 신진 사진가 팅팅 첸의 우정을 다룬다. 전통적인 예술가-뮤즈의 성별 및 연령 구도를 뒤집고, 노인이 젊은 여성 작가의 시각적 뮤즈가 되는 과정을 담담한 카메라 워크로 담았다. 피사체의 인격성을 조명하는 다큐멘터리 연출의 좋은 예다.",
+      "url": "https://www.shortoftheweek.com/2026/12/29/the-muse/",
+      "source": "Short of the Week",
+      "domain": "Cinema & Narrative",
+      "category": "리뷰",
+      "creator_name": "Wanda Nolan",
+      "creator_insight": "관습적인 대상화 구도를 파기하고 카메라이동과 인물 인터랙션을 통해 평등한 시각적 호흡을 재구성했다.",
+      "tags": [
+        "Documentary",
+        "VisualFraming",
+        "NFB"
+      ],
+      "execution_techniques": [
+        "Inverted Framing",
+        "Subject Centricity"
+      ],
+      "why": "인물 브랜딩이나 다큐멘터리 연출 시 고정관념을 깨는 상호작용 프레이밍이 어떻게 진정성을 만드는지 증명한다.",
+      "social_proof": "",
+      "depth": 0.92,
+      "image": "https://www.shortoftheweek.com/wp-content/uploads/2026/12/TheMuse_4K_TC10081615-scaled.jpg",
+      "pub_date": "2027-01-02T08:00:00.000000"
+    },
+    {
+      "title": "언리얼 엔진과 실물 세트의 융합: 다크 판타지 단편 '카오스갓'",
+      "content": "앨리엇 곤조 감독이 연출한 다크 판타지 단편 'CHAOSGOD'은 실물 세트 제작과 언리얼 엔진 가상 환경을 융합한 프로덕션 디자인을 선보인다. 특수효과와 라이팅을 가상과 현실 사이에서 세밀하게 조율하여 독자적인 세계관을 구현했다. 상업 브랜드 연출 경험을 바탕으로 그로테스크한 미학을 밀도 높게 완성했다.",
+      "url": "https://80.lv/articles/building-the-world-of-chaosgod-a-dark-fantasy-short-film/",
+      "source": "80 Level",
+      "domain": "Cinema & Narrative",
+      "category": "리뷰",
+      "creator_name": "Elliott Gonzo",
+      "creator_insight": "프로덕션 디자인 아카이브를 바탕으로 실물 세트 질감과 언리얼 엔진의 실시간 조명을 조화시키는 하이브리드 연출 기법.",
+      "tags": [
+        "UnrealEngine",
+        "ProductionDesign",
+        "DarkFantasy"
+      ],
+      "execution_techniques": [
+        "Virtual Production Integration",
+        "Hybrid Lighting"
+      ],
+      "why": "버추얼 프로덕션 도입 시 오프라인 세트와의 질감 이질감을 줄이는 조명 기획 체계를 배울 수 있다.",
+      "social_proof": "",
+      "depth": 0.94,
+      "image": "https://cdn.80.lv/api/upload/post/42733/images/6b2e3cdc60eae/cover_800x800.jpg",
+      "pub_date": "2027-01-02T08:00:00.000000"
+    },
+    {
+      "title": "리테일 미디어와 머천다이징의 결합: 새롭게 재편되는 커머스 마케팅",
+      "content": "애드위크 라이브 세션에서 알버트슨 미디어 콜렉티브와 레이저피시는 미디어 집행과 재고 머천다이징의 일체화 전략을 논했다. 미디어 예산과 매장 재고 현황이 불일치할 때 발생하는 비용 낭비를 막기 위해 미디어-마케팅-머천다이징의 3축 구조 개편을 제안한다. 단순 퍼포먼스 광고를 넘어 CTV와 오프라인 이벤트를 아우르는 통합 측정 체계가 핵심이다.",
+      "url": "https://www.adweek.com/brand-marketing/retail-media-meets-merchandising-how-albertsons-media-collective-and-razorfish-are-driving-sales/",
+      "source": "Adweek",
+      "domain": "Marketing & Brand",
+      "category": "리뷰",
+      "creator_name": "Dani Mariano & Julian Mintz",
+      "creator_insight": "미디어 구매와 실물 매장 머천다이징 데이터를 실시간 연동해 풀파널 구매 전환 효율을 최적화하는 통합 운용 모델.",
+      "tags": [
+        "RetailMedia",
+        "Merchandising",
+        "BrandStrategy"
+      ],
+      "execution_techniques": [
+        "Cross-Channel Integration",
+        "Full-Funnel Analytics"
+      ],
+      "why": "브랜드 마케터는 단순 매체 집행이 아닌 커머스 현장의 데이터 체계와 연동된 캠페인 설계를 우선해야 한다.",
+      "social_proof": "1개 매체 포착: 리테일 미디어 재편",
+      "depth": 0.91,
+      "image": "https://static-www.adweek.com/wp-content/uploads/2025/10/adspeak-article-image-1.webp?w=600&h=315&crop=1",
+      "pub_date": "2027-01-02T08:00:00.000000"
+    },
+    {
+      "title": "제너럴 밀스의 향수 마케팅: 레거시 자산의 현대적 재맥락화",
+      "content": "제너럴 밀스는 '필즈베리 베이크오프'와 '거셔스' 같은 고전 브랜드 자산을 최신 소비자 인사이트와 플랫폼 매체 실험을 통해 재해석하고 있다. 과거의 레트로 이미지를 단순 복각하는 데 그치지 않고 현대 밈 문화 및 미디어 타깃팅과 결합해 Z세대의 반응을 끌어낸다. 레거시 미디어 자산의 수명을 연장하는 정교한 브랜드 브랜딩 기법이다.",
+      "url": "https://www.marketingdive.com/news/inside-general-mills-strategy-for-keeping-nostalgic-marketing-fresh/886256/",
+      "source": "Marketing Dive",
+      "domain": "Marketing & Brand",
+      "category": "리뷰",
+      "creator_name": "General Mills Brand Strategy Team",
+      "creator_insight": "노스탤지어 요소를 현대 미디어 포맷에 맞춰 재맥락화함으로써 기성 세대와 신규 타깃을 동시에 포섭하는 팬덤 기획.",
+      "tags": [
+        "NostalgiaMarketing",
+        "BrandHeritage",
+        "ConsumerInsight"
+      ],
+      "execution_techniques": [
+        "Cultural Contextualization",
+        "Heritage Modernization"
+      ],
+      "why": "오래된 브랜드 아카이브를 소환할 때 단순 추억 팔이가 아닌 현대적 미디엄 구조로 재구성하는 법을 제시한다.",
+      "social_proof": "1개 매체 포착: 노스탤지어 재맥락화",
+      "depth": 0.89,
+      "image": "https://imgproxy.divecdn.com/WgwZIafP2vfur6m0rv4nWXkcrfP8ip_ZuaoxuexUdYI/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9HdXNoZXJzX0ZydWl0X0hlYWRfMTkyMHgxMDgwX0ZJTkFMLmpwZw==.webp",
+      "pub_date": "2027-01-02T08:00:00.000000"
+    },
+    {
+      "title": "위키피디아 25주년 굿즈로 본 '럭셔리 너드 머치' 팬덤 마케팅",
+      "content": "위키피디아 25주년을 맞아 스트리트 브랜드 온라인 세라믹스, 아젤리스 갤러리와 협업한 굿즈 라인업이 화제를 모았다. 지적 자산과 서브컬처 팬덤을 럭셔리 스트리트 웨어의 완성도로 재해석해 브랜드 고유의 학술적 이미지를 유쾌한 패션 자산으로 변환했다. 니치한 팬덤 소속감을 고품질 의류로 가시화한 전략이다.",
+      "url": "https://www.highsnobiety.com/p/luxury-nerd-merch/",
+      "source": "Highsnobiety",
+      "domain": "Marketing & Brand",
+      "category": "리뷰",
+      "creator_name": "Online Ceramics x Wikipedia",
+      "creator_insight": "서브컬처 IP의 마이너한 텍스트성을 고품질 장인정신과 결합하여 감각적인 스트리트 웨어로 재정의했다.",
+      "tags": [
+        "MerchDesign",
+        "Subculture",
+        "BrandCollaboration"
+      ],
+      "execution_techniques": [
+        "IP Recontextualization",
+        "High-End Streetwear Craft"
+      ],
+      "why": "타깃 팬덤의 자부심을 자극하는 고감도 커머스 굿즈 기획 시 브랜드 고유 톤앤매너를 유지하는 노하우를 제공한다.",
+      "social_proof": "1개 매체 포착: 스텔스 브랜딩",
+      "depth": 0.93,
+      "image": "https://www.highsnobiety.com/static-assets/dato/1798650186-kith-lord-of-the-rings-nerd-merch-01-1.jpg",
+      "pub_date": "2027-01-02T08:00:00.000000"
+    },
+    {
+      "title": "카카오 알림톡 기반 데이터 수집: 성남문화재단의 공연 기획 전환",
+      "content": "성남문화재단은 공연 직후 로비 QR 조사 방식에서 카카오 알림톡 자동 발송 시스템으로 전환해 관람객 만족도 응답률을 획기적으로 개선했다. 공연 종료 30분 후 발송되는 알림톡을 통해 모바일 1페이지 1문항 방식 표준 설문을 진행하여 장르별 비교 데이터를 확보했다. 이 데이터는 다음 연도 공공 예술 기획과 예산 배분의 핵심 근거로 활용된다.",
+      "url": "https://blog.opensurvey.co.kr/customer-stories/snart/",
+      "source": "오픈서베이 블로그",
+      "domain": "Korean Code",
+      "category": "리뷰",
+      "creator_name": "성남문화재단 공연기획부",
+      "creator_insight": "관객 이탈 시점을 고려한 알림톡 타임슬롯 설계와 장르 간 비교가 가능한 표준화 설문 프레임워크 구축.",
+      "tags": [
+        "성남문화재단",
+        "데이터스페이스",
+        "알림톡설문",
+        "공공기획"
+      ],
+      "execution_techniques": [
+        "Automated Mobile Funnel",
+        "Standardized Data Framework"
+      ],
+      "why": "고객 경험(CX) 조사 시 데이터 수집 시점과 유저 인터페이스 경로를 최적화하는 실질적인 인터페이스 설계를 보여준다.",
+      "social_proof": "1개 매체 포착: 행동 편향 인터페이스",
+      "depth": 0.96,
+      "image": "https://blog.opensurvey.co.kr/wp-content/uploads/2026/11/26_thumbnail_cs_06-1400x1400.png",
+      "pub_date": "2027-01-02T08:00:00.000000"
+    },
+    {
+      "title": "마감 없는 프리랜서를 위한 실행서: 김소희 작가 《혼자서 끝내는 법》",
+      "content": "브런치 김소희 작가가 프리랜서 크리에이터의 자가 관리와 업무 완결성을 다룬 전자책 《혼자서 끝내는 법》을 출간했다. 회계 장부, 이자, 결산 등 정량적 계산 비유를 활용해 마감과 상사가 없는 환경에서 프로젝트를 끝내는 7가지 행동 지침을 제시한다. 6,900원의 가벼운 EPUB 포맷으로 크리에이터 생태계의 셀프 브랜딩과 규율을 강조한다.",
+      "url": "https://www.artinsight.co.kr/news/view2.php?no=84043",
+      "source": "Art Insight",
+      "domain": "Korean Code",
+      "category": "리뷰",
+      "creator_name": "김소희",
+      "creator_insight": "크리에이터의 모호한 감정적 노동을 정량적 회계 개념으로 비유해 프로젝트 완료를 유도하는 구조화 기법.",
+      "tags": [
+        "독립출판",
+        "전자책",
+        "셀프브랜딩",
+        "크리에이터"
+      ],
+      "execution_techniques": [
+        "Quantitative Metaphor",
+        "Action-Oriented Structuring"
+      ],
+      "why": "1인 크리에이터 및 디렉터가 스스로 마감을 설정하고 프로젝트를 완결 짓는 셀프 매니지먼트 프레임워크를 제공한다.",
+      "social_proof": "1개 매체 포착: 자학적 진정성 마케팅",
+      "depth": 0.88,
+      "image": "https://www.artinsight.co.kr/data/tmp/2701/20270101183050_wqirmhkz.jpg",
+      "pub_date": "2027-01-02T08:00:00.000000"
+    },
+    {
+      "title": "유시 푸이코넨 사진집 'Cruise': 핀란드 자동차 서브컬처의 비주얼 기록",
+      "content": "사진가 유시 푸이코넨은 핀란드 변두리 청소년들의 정처 없는 드라이빙 문화인 '필루랄리(Pilluralli)'를 다룬 사진집 'Cruise'를 출간했다. 이동 수단이 아닌 고립 탈출과 자유의 상징으로서의 자동차 내부 풍경을 어두운 플래시 조명과 묵직한 컬러감으로 담아냈다. 소외 지역 서브컬처의 독립적 정체성을 감각적으로 기록한 작품이다.",
+      "url": "https://www.creativeboom.com/inspiration/jussi-puikkonen-captures-the-peculiar-independence-of-finlands-car-culture/",
+      "source": "Creative Boom",
+      "domain": "Design & Space",
+      "category": "리뷰",
+      "creator_name": "Jussi Puikkonen",
+      "creator_insight": "현장 접근성을 높이기 위해 전제 스토리 없이 집단 내부로 들어간 다큐멘터리식 조명과 플래시 컷 연출.",
+      "tags": [
+        "Subculture",
+        "PhotoBook",
+        "VisualStorytelling"
+      ],
+      "execution_techniques": [
+        "Direct Flash Photography",
+        "Raw Documentary Framing"
+      ],
+      "why": "특정한 문화적 현상이나 브랜드 서브컬처를 기록할 때 대상과의 거리를 조율하는 시각적 스토리텔링 방식을 제시한다.",
+      "social_proof": "1개 매체 포착: 휴먼 크래프트",
+      "depth": 0.91,
+      "image": "https://media.creativeboom.com/728297d6-470e-4208-bb2c-108585e27d91/conversions/63f336418210050e657e3f1fdc31240ccba1d7f0-medium.webp",
+      "pub_date": "2027-01-02T08:00:00.000000"
+    },
+    {
+      "title": "캐릭터 아티스트를 위한 블렌더 Parting Placer Tool: 가르마 매핑 최적화",
+      "content": "3D 아티스트 에보니체(Ebonix)가 개발한 'Parting Placer Tool'은 블렌더 4.4 환경에서 캐릭터 두상 메쉬에 브레이드, 콘로 등 정교한 가르마 패턴을 직접 투사하는 플러그인이다. UV 변형 없이 두상 곡면 위에 자석처럼 밀착되며 게임 엔진용 컬러, 러프니스, 노멀 맵으로 즉시 베이킹할 수 있다. 3D 캐릭터 제작 공정을 대폭 단축한다.",
+      "url": "https://80.lv/articles/create-custom-hair-partings-with-ease-in-blender/",
+      "source": "80 Level",
+      "domain": "Design & Space",
+      "category": "리뷰",
+      "creator_name": "Ebonix",
+      "creator_insight": "UV 의존성을 제거하고 메쉬 표면 직접 투사 방식을 도입해 3D 워크플로우 생산성을 극대화한 인터랙션 설계.",
+      "tags": [
+        "Blender",
+        "3DCharacter",
+        "PluginTool"
+      ],
+      "execution_techniques": [
+        "Direct Mesh Projection",
+        "Texture Baking Workflow"
+      ],
+      "why": "3D 그래픽 연출 및 캐릭터 디자인 제작 속도를 대폭 개선하는 효율적인 플러그인 활용법을 제시한다.",
+      "social_proof": "",
+      "depth": 0.87,
+      "image": "https://cdn.80.lv/api/upload/post/42712/images/6b291a41a755c/cover_800x800.jpg",
+      "pub_date": "2027-01-02T08:00:00.000000"
+    }
+  ],
+  "popcorn": [
+    {
+      "title": "지울수록 온순해지는 하악질 고양이 지우개",
+      "content": "문구 브랜드 선스타가 사용함에 따라 뾰족한 털 모양이 마모되어 성난 고양이가 점차 순해지는 고양이 지우개를 선보였다.",
+      "url": "https://spoon-tamago.com/hissing-cat-eraser/?utm_source=rss&utm_medium=rss&utm_campaign=hissing-cat-eraser",
+      "source": "Spoon & Tamago",
+      "domain": "POPCORN",
+      "category": "스낵/바이럴",
+      "tags": [
+        "ProductDesign",
+        "Stationery"
+      ],
+      "why": "제품 사용 행위 자체를 서사의 변화 과정으로 다룬 위트 있는 물리 인터페이스 레퍼런스.",
+      "depth": 0.5,
+      "image": "https://spoon-tamago.com/wp-content/uploads/2026/12/hissing-cat-eraser-1-200x200.jpeg",
+      "pub_date": "2027-01-02T08:00:00.000000"
+    }
+  ],
+  "macro_keywords": [
+    {
+      "word": "안티-AI 미학",
+      "is_hot": true
+    },
+    {
+      "word": "휴먼 크래프트",
+      "is_hot": true
+    },
+    {
+      "word": "노스탤지어 재맥락화",
+      "is_hot": true
+    },
+    {
+      "word": "리테일 미디어 재편",
+      "is_hot": true
+    },
+    {
+      "word": "행동 편향 인터페이스",
+      "is_hot": true
+    },
+    {
+      "word": "스텔스 브랜딩",
+      "is_hot": false
+    },
+    {
+      "word": "자학적 진정성 마케팅",
+      "is_hot": false
+    }
+  ]
+}
